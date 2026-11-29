@@ -10,8 +10,8 @@ OUT = "agentstva-po-postupleniyu-v-kitay.html"
 SLUG = "agentstva-po-postupleniyu-v-kitay"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/agn-hero.png"
-FIG = "assets/agn-info.png"
+HERO = "https://static.tildacdn.com/tila6365-6232-4037-b666-363062333963/agn-hero.png"
+FIG = "https://static.tildacdn.com/tila3536-3138-4939-b735-653638303466/agn-info.png"
 HERO_ALT = ("Две равные стопки: слева то, что можно передать исполнителю — "
             "переводы, сроки, проверка пакета; справа то, что остаётся вам — "
             "выбор темы, разговор с научным руководителем и уровень языка")
