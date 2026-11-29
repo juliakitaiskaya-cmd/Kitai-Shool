@@ -12,8 +12,8 @@ OUT = "granty-na-yazykovye-kursy-v-kitae-kakie-byvayut.html"
 SLUG = "granty-na-yazykovye-kursy-v-kitae-kakie-byvayut"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/yazgod-hero.png"
-FIG = "assets/yazgod-info.png"
+HERO = "https://static.tildacdn.com/tila3630-6432-4136-b961-326463646136/yazgod-hero.png"
+FIG = "https://static.tildacdn.com/tila6432-3638-4137-b337-336433636563/yazgod-info.png"
 HERO_ALT = ("Лестница требований по языку: пять направлений одной стипендии "
             "от четырёхнедельной программы до филологии, где у каждой "
             "ступени свой порог по экзамену")
