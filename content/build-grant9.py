@@ -11,8 +11,8 @@ OUT = "grant-na-uchebu-v-kitae-posle-9-klassa.html"
 SLUG = "grant-na-uchebu-v-kitae-posle-9-klassa"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/grant9-hero.png"
-FIG = "assets/grant9-info.png"
+HERO = "https://static.tildacdn.com/tila6538-3963-4163-a564-336563633831/grant9-hero.png"
+FIG = "https://static.tildacdn.com/tila3861-3935-4639-b266-373965626536/grant9-info.png"
 HERO_ALT = ("Пять ступеней обучения в Китае: у четырёх графа гранта "
             "перечёркнута, и только у языковой программы она открыта "
             "с шестнадцати лет")
