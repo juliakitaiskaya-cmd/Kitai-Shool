@@ -10,8 +10,8 @@ OUT = "grant-na-magistraturu-v-kitae.html"
 SLUG = "grant-na-magistraturu-v-kitae"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/magrant-hero.png"
-FIG = "assets/magrant-info.png"
+HERO = "https://static.tildacdn.com/tila6237-3863-4666-b138-323335626664/magrant-hero.png"
+FIG = "https://static.tildacdn.com/tila3963-3638-4165-a131-346236353761/magrant-info.png"
 HERO_ALT = ("Две заявки рядом: слева бакалаврская, справа магистерская — "
             "одинаковые строки заполнены по-разному, и первым читают "
             "не оценки, а тему")
