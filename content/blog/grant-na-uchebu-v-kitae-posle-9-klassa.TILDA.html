@@ -1,0 +1,441 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&display=swap');
+
+#ks-wrap{
+  --brick:#A41E3A;--brick-deep:#841630;--brick-soft:#F7E6EB;
+  --ink:#2C2420;--ink-2:#5A4F45;--taupe:#8B7D6B;--taupe-soft:#B8AC9C;
+  --cream:#FAF7F2;--cream-2:#F3EDE3;--surface:#FFFFFF;--highlight:#FCF6E2;
+  --hairline:#EAE3D8;--hairline-2:#DED5C6;--shadow-card:0 2px 14px rgba(44,36,32,.06);
+  --r-sm:12px;--r-md:16px;--r-lg:22px;--r-btn:14px;--r-pill:999px;
+  --fd:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --fs:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --fh:'Noto Serif SC','Songti SC','SimSun',serif;
+  max-width:1120px;margin:0 auto;padding:28px 22px 48px;
+  display:flex;gap:44px;align-items:flex-start;background:var(--cream);
+  font-family:var(--fs)!important;color:var(--ink-2);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;
+}
+#ks-wrap *{box-sizing:border-box}
+#ks-art{flex:1 1 auto;min-width:0}
+#ks-side{flex:0 0 300px;align-self:flex-start;height:fit-content;position:sticky!important;top:90px;padding-top:12px}
+#ks-side .side-card{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);padding:20px 22px;margin-bottom:18px;box-shadow:var(--shadow-card)}
+#ks-side .side-h{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe)!important;margin:0 0 12px}
+#ks-side .side-note{font-family:var(--fs)!important;font-size:13px;line-height:1.45;color:var(--taupe)!important;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--hairline)}
+#ks-side .side-link{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--hairline);color:var(--ink)!important;text-decoration:none;font-family:var(--fs)!important;font-size:14.5px;font-weight:500}
+#ks-side .side-link:last-of-type{border-bottom:0}
+#ks-side .side-link:hover{color:var(--brick)!important}
+#ks-side .side-link svg{flex:0 0 auto;width:15px;height:15px;color:var(--brick)}
+#ks-side .side-btn{display:block!important;text-align:center;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:14.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:12px 18px!important;margin-top:14px}
+#ks-side .side-btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .crumbs{font-size:13px;color:var(--taupe);margin-bottom:26px}
+#ks-art .crumbs a{color:var(--taupe);text-decoration:none}#ks-art .crumbs a:hover{color:var(--brick)}
+#ks-art .eyebrow{font-family:var(--fs)!important;font-size:12.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 12px}
+#ks-art h1{font-family:var(--fd)!important;font-weight:600;font-size:44px;line-height:1.1;letter-spacing:-.01em;color:var(--ink)!important;margin:0 0 20px}
+#ks-art h2{font-family:var(--fd)!important;font-weight:600;font-size:33px;line-height:1.14;color:var(--ink)!important;margin:52px 0 16px;padding-top:30px;border-top:1px solid var(--hairline)}
+#ks-art h3{font-family:var(--fd)!important;font-weight:600;font-size:23px;line-height:1.22;color:var(--ink)!important;margin:30px 0 8px}
+#ks-art .italic{font-style:italic!important;font-weight:600;color:var(--brick)!important}
+#ks-art p{font-family:var(--fs)!important;margin:0 0 16px;color:var(--ink-2)}
+#ks-art a{color:var(--brick)}
+#ks-art .passport{font-size:19px;line-height:1.55;color:var(--ink)!important}
+#ks-art .hanline{font-family:var(--fh)!important;color:var(--brick);font-weight:500}
+#ks-art .ks-hero{margin:6px 0 8px}
+#ks-art .ks-hero img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig{margin:30px 0}
+#ks-art figure.ks-fig img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig figcaption{font-size:13.5px;line-height:1.5;color:var(--taupe)!important;margin:12px 0 0;text-align:center}
+
+#ks-art .byline{display:flex;align-items:center;gap:14px;margin:0 0 30px;padding:14px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+#ks-art .byline img{width:52px;height:52px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .byline>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .byline>div{min-width:0}
+#ks-art .byline .n{font-weight:600;color:var(--ink)!important;font-size:15.5px}
+#ks-art .byline .r{font-size:13px;color:var(--taupe)!important;line-height:1.4}
+#ks-art .byline time{font-size:13px;color:var(--taupe)!important}
+
+#ks-art .tldr{background:var(--brick-soft);border-left:4px solid var(--brick);padding:20px 24px;margin:28px 0;border-radius:0 var(--r-md) var(--r-md) 0}
+#ks-art .tldr>b{display:block;font-family:var(--fs)!important;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin-bottom:8px}
+#ks-art .tldr p{margin:0;color:var(--ink)!important}
+#ks-art .tldr p b{font-weight:700;color:var(--ink)!important}
+
+#ks-art .ks-quote{margin:24px 0;padding:20px 24px;background:var(--surface);border:1px solid var(--hairline);border-left:4px solid var(--brick);border-radius:0 var(--r-md) var(--r-md) 0;font-family:var(--fd)!important;font-size:22px;line-height:1.35;color:var(--ink)!important}
+#ks-art .ks-quote p{margin:0 0 10px;font-family:var(--fd)!important;color:var(--ink)!important}
+#ks-art .ks-quote cite{display:block;font-family:var(--fs)!important;font-style:normal;font-size:13.5px;color:var(--taupe)!important}
+
+#ks-art .table-wrap{overflow-x:auto;margin:20px 0}
+#ks-art table{border-collapse:separate;border-spacing:0;width:100%;font-size:15.5px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+#ks-art caption{text-align:left;font-family:var(--fs)!important;font-size:13.5px;color:var(--taupe)!important;margin-bottom:10px;line-height:1.45}
+#ks-art th,#ks-art td{border-bottom:1px solid var(--hairline);padding:11px 15px;text-align:left;vertical-align:top}
+#ks-art thead th{background:var(--cream-2);color:var(--ink)!important;font-weight:600;font-size:13px;border-bottom:1px solid var(--hairline-2)}
+#ks-art thead th:first-child{border-top-left-radius:var(--r-md)}#ks-art thead th:last-child{border-top-right-radius:var(--r-md)}
+#ks-art tbody tr:last-child td{border-bottom:0}
+#ks-art tbody tr:last-child td:first-child{border-bottom-left-radius:var(--r-md)}#ks-art tbody tr:last-child td:last-child{border-bottom-right-radius:var(--r-md)}
+#ks-art tbody td:first-child{font-weight:600;color:var(--ink)!important}
+#ks-art .han-cell{font-family:var(--fh)!important;font-size:19px;color:var(--brick)!important;font-weight:700}
+#ks-art .note{font-size:14.5px;line-height:1.55;color:var(--ink-2)!important;background:var(--highlight);border:1px solid var(--hairline);border-radius:var(--r-sm);padding:14px 18px;margin:18px 0}
+#ks-art .han-big{font-family:var(--fh)!important;color:var(--brick)!important;font-weight:700}
+
+#ks-art .story{background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:24px 28px;margin:28px 0}
+#ks-art .story .lbl{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 10px}
+#ks-art .story p:last-child{margin:0}
+
+#ks-art .ksfaq__list{margin:8px 0 0;padding:0}
+#ks-art .ksfaq-item{border-top:1px solid var(--hairline)}#ks-art .ksfaq-item:last-child{border-bottom:1px solid var(--hairline)}
+#ks-art .ksfaq-q{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;padding:20px 4px;font-family:var(--fd)!important;font-weight:600;font-size:21px;line-height:1.3;color:var(--ink)!important}
+#ks-art .ksfaq-q::-webkit-details-marker{display:none}#ks-art .ksfaq-q:hover{color:var(--brick)!important}
+#ks-art .ksfaq-chev{flex:0 0 auto;width:9px;height:9px;margin:0 6px 4px 0;border-right:2px solid var(--taupe-soft);border-bottom:2px solid var(--taupe-soft);transform:rotate(45deg);transition:.22s}
+#ks-art .ksfaq-item[open] .ksfaq-chev{transform:rotate(225deg);border-color:var(--brick)}
+#ks-art .ksfaq-a{padding:0 4px 22px}#ks-art .ksfaq-a p{font-size:16px;line-height:1.7;color:var(--ink-2)!important;margin:0}
+
+#ks-art .cta{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:28px 30px;margin:34px 0;box-shadow:var(--shadow-card)}
+#ks-art .cta p{color:var(--ink-2)!important}#ks-art .cta p:last-child{margin:0}
+#ks-art .btn{display:inline-block!important;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:15.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:13px 26px!important;margin:6px 0 2px}
+#ks-art .btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .sources{margin:34px 0 0;padding:22px 24px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md)}
+#ks-art .sources h2{font-size:22px;margin:0 0 12px;padding:0;border:0}
+#ks-art .sources ol{margin:0;padding-left:20px}#ks-art .sources li{font-size:14px;line-height:1.6;color:var(--ink-2)!important;margin-bottom:8px}
+#ks-art .sources a{color:var(--brick);text-decoration:none;border-bottom:1px solid rgba(164,30,58,.3)}
+
+#ks-art .sign{font-family:var(--fd)!important;font-style:italic;font-size:21px;color:var(--ink)!important;margin-top:32px}
+#ks-art .sign .han{font-family:var(--fh)!important;font-style:normal;color:var(--brick)}
+#ks-art .tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+#ks-art .tags span{font-size:12.5px;color:var(--taupe)!important;background:var(--surface);border:1px solid var(--hairline-2);border-radius:var(--r-pill);padding:5px 13px}
+
+#ks-art .author-card{display:flex;gap:20px;align-items:flex-start;margin-top:40px;padding:26px 28px;background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg)}
+#ks-art .author-card img{width:88px;height:88px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .author-card>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .author-card>div{min-width:0}
+#ks-art .author-card .lbl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);margin:0 0 6px}
+#ks-art .author-card h3{font-family:var(--fd)!important;font-size:24px;margin:0 0 8px;color:var(--ink)!important}
+#ks-art .author-card p{font-size:14.5px;line-height:1.6;color:var(--ink-2)!important;margin:0 0 10px}
+#ks-art .author-card a{color:var(--brick);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(164,30,58,.35)}
+
+#ks-art .ok{color:#1E7A46!important;font-weight:700}
+#ks-art .bad{color:var(--brick)!important;font-weight:700;text-decoration:line-through}
+@media(max-width:900px){#ks-wrap{flex-direction:column;gap:0;padding:24px 16px 44px;overflow-x:hidden;align-items:stretch}#ks-art{width:100%;max-width:100%}#ks-side{position:static!important;top:auto;flex:1 1 auto;width:100%;order:2;margin-top:8px;padding-top:0}}
+@media(max-width:600px){#ks-art h1{font-size:29px}#ks-art h2{font-size:24px}#ks-art .author-card{flex-direction:column}}
+#ks-art .han{font-family:var(--fh)!important;white-space:nowrap;font-weight:600}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kitai-school.ru/article/grant-na-uchebu-v-kitae-posle-9-klassa#article",
+      "headline": "Грант на учёбу в Китае после 9 класса: какой существует и почему на колледж его нет",
+      "description": "Разбор того, почему гранта на колледж и школу в Китае после девятого класса не существует и какие деньги доступны на самом деле. Правительственная стипендия поддерживает пять категорий, и все пять относятся к высшему образованию, поэтому отказ на школьной и колледжной ступени формальный, а не конкурсный. Отдельно разобрана путаница трёх слов: грант выдаёт государство или фонд, скидку даёт само учреждение из своих денег, квота — это место в наборе, а не деньги. Единственное открытое окно до совершеннолетия — языковая программа с шестнадцати лет. Названий учреждений, цен и перечней школ со стипендией в статье нет намеренно.",
+      "image": "assets/grant9-hero.png",
+      "inLanguage": "ru",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {"@id": "https://kitai-school.ru/#yulia-goryaina"},
+      "publisher": {"@id": "https://kitai-school.ru/#org"},
+      "mainEntityOfPage": "https://kitai-school.ru/article/grant-na-uchebu-v-kitae-posle-9-klassa",
+      "about": {
+        "@type": "Thing",
+        "name": "Стипендии и гранты для несовершеннолетних в Китае"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kitai-school.ru/#yulia-goryaina",
+      "name": "Юлия Горяина",
+      "url": "https://kitai-school.ru/about",
+      "jobTitle": "Китаист, лингвокоуч, основатель Kitai School",
+      "worksFor": {"@id": "https://kitai-school.ru/#org"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Шаньдунский университет (山东大学)"},
+      "description": "Китаист и лингвокоуч, докторант Шаньдунского университета (山大), преподаватель МГУ ВШБ, более 20 лет практики. Основатель международной лицензированной онлайн-школы Kitai School.",
+      "image": "https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://kitai-school.ru/#org",
+      "name": "Kitai School",
+      "url": "https://kitai-school.ru",
+      "description": "Международная лицензированная онлайн-школа китайского языка: групповые и индивидуальные занятия, подготовка к HSK и HSKK.",
+      "sameAs": ["https://t.me/kitai_school"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://kitai-school.ru/article/grant-na-uchebu-v-kitae-posle-9-klassa#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "Можно ли получить грант на обучение в Китае после 9 класса?", "acceptedAnswer": {"@type": "Answer", "text": "На колледж и школу — нет. Правительственная стипендия поддерживает пять категорий, и все пять относятся к высшему образованию: среднего профессионального в перечне нет вовсе. Один грант в шестнадцать лет доступен, и он языковой: международная стипендия на изучение китайского берёт заявки начиная с этого возраста."}},
+        {"@type": "Question", "name": "Можно ли получить грант в колледж Китая?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, и причина формальная, а не конкурсная. Колледж — это среднее профессиональное образование, которого нет в перечне категорий правительственной стипендии. Отдельной программы для иностранцев на эту ступень тоже не существует, поэтому учёбу в колледже оплачивает семья."}},
+        {"@type": "Question", "name": "Какую школу выбрать для поступления в Китай по гранту?", "acceptedAnswer": {"@type": "Answer", "text": "Списка школ со стипендией я не приведу: такого списка нет. Приём иностранцев на школьную ступень идёт по правилам провинции, а не по общему порядку, и деньги там если и бывают, то в виде скидки от самой школы. Проверять нужно страницу приёма конкретного учреждения — другого надёжного источника нет."}},
+        {"@type": "Question", "name": "Есть ли университеты в Гуанчжоу, которые берут после 9 класса со стипендией?", "acceptedAnswer": {"@type": "Answer", "text": "Город ответа не меняет: ни в Гуанчжоу, ни в любом другом городе университет не примет сразу после девятого класса. Условие ставит не география, а ступень и возраст — нужен документ о полном среднем образовании, а нижняя возрастная граница для бакалавриата обычно восемнадцать лет."}},
+        {"@type": "Question", "name": "Чем грант отличается от скидки, которую предлагает школа?", "acceptedAnswer": {"@type": "Answer", "text": "Источником денег и тем, что покрывается. Грант выдаёт государство или фонд по общей программе, и он обычно закрывает обучение, жильё и содержание. Скидку даёт само учреждение из своих денег, и она уменьшает счёт за учёбу, не трогая жильё и питание. Квота — третье слово из этого ряда: это место в наборе, а не деньги."}},
+        {"@type": "Question", "name": "С какого возраста вообще можно уехать учиться по гранту?", "acceptedAnswer": {"@type": "Answer", "text": "С шестнадцати и только на языковую программу: раньше этого возраста не открыта ни одна. Всё остальное начинается с восемнадцати и с документом о полном среднем образовании. Условия пересматривают, поэтому проверяйте их на странице программы в год подачи."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kitai-school.ru/article/grant-na-uchebu-v-kitae-posle-9-klassa#breadcrumbs",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://kitai-school.ru"},
+        {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://kitai-school.ru/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Грант на учёбу в Китае после 9 класса: какой существует и почему на колледж его нет", "item": "https://kitai-school.ru/article/grant-na-uchebu-v-kitae-posle-9-klassa"}
+      ]
+    }
+  ]
+}
+</script>
+<div id="ks-wrap">
+<main id="ks-art">
+<article>
+<p class="eyebrow">Образование в Китае</p>
+<h1>Грант на учёбу в Китае после 9 класса: <span class="italic">какой существует и почему на колледж его нет</span></h1>
+
+<div class="byline">
+  <a href="https://kitai-school.ru/about" target="_blank" rel="noopener"><img src="https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg" alt="Юлия Горяина, основатель Kitai School"></a>
+  <div>
+    <div class="n">Юлия Горяина</div>
+    <div class="r">Китаист, докторант Шаньдунского университета (山大), основатель Kitai School</div>
+    <time datetime="2026-11-30">30 ноября 2026</time>
+  </div>
+</div>
+
+<figure class="ks-hero"><img src="assets/grant9-hero.png" alt="Пять ступеней обучения в Китае: у четырёх графа гранта перечёркнута, и только у языковой программы она открыта с шестнадцати лет" width="1200" height="630"></figure>
+
+<p class="lead"><b>Гранта на колледж или школу после девятого класса не существует</b>, и дело не в конкурсе. Правительственная стипендия поддерживает пять категорий, и все пять относятся к высшему образованию: среднего профессионального в перечне нет вовсе.</p>
+
+<p>Но деньги на этом этапе всё-таки бывают — просто называются они по-разному и дают не то, что обещают объявления. Разберу, как устроено финансирование по ступеням, чем грант отличается от скидки и квоты, какое окно открывается в шестнадцать лет и почему город в запросе ничего не меняет.</p>
+
+<h2>Короткий ответ: <span class="italic">такого гранта нет</span></h2>
+
+<p>Запрос звучит одинаково у всех: «грант на колледж после девятого класса». Ответ тоже один, и лучше услышать его сразу:</p>
+
+<ul class="ks-list">
+  <li><b>На колледж гранта нет.</b> Эта ступень не входит в перечень категорий правительственной стипендии.</li>
+  <li><b>На школу гранта нет.</b> Приём иностранцев туда вообще идёт по правилам провинции, а не по общему порядку.</li>
+  <li><b>На бакалавриат грант есть</b>, но открывается он с 18 лет и с документом о полном среднем образовании.</li>
+  <li><b>Одно окно открыто с 16 лет</b> — языковая программа, и только она.</li>
+  <li><b>То, что называют «школой со стипендией»</b>, чаще всего скидка от самого учреждения, а это другая вещь.</li>
+</ul>
+
+<p>Почему отказ формальный, а не конкурсный, стоит объяснить отдельно. Конкурс — это когда заявку рассматривают и выбирают лучших. Здесь заявку не рассматривают вовсе: ступень не подходит под условия программы, и дальше первой проверки дело не идёт.</p>
+
+<p>Сразу скажу и о том, чего в этой статье нет: возраста, опекуна и плана на два года до выпуска. Всё это разобрано у нас отдельно и подробно: <a href="https://kitai-school.ru/article/obuchenie-v-kitae-posle-9-klassa-chto-realno-vozmozhno" target="_blank" rel="noopener">что реально возможно в пятнадцать и шестнадцать лет</a>. Здесь только деньги.</p>
+
+<h2>Как устроены деньги <span class="italic">по ступеням</span></h2>
+
+<p>Удобнее смотреть не на программы, а на ступени: кто обычно платит за иностранца на каждой и открыт ли там грант сразу после девятого класса.</p>
+
+<table class="ks-tab ks-stages">
+  <caption>Кто платит за иностранного учащегося на каждой ступени.</caption>
+  <thead><tr><th>Ступень</th><th>Кто обычно платит</th><th>Грант после 9 класса</th></tr></thead>
+  <tbody>
+    <tr><td><b>Старшие классы школы</b></td><td>семья, правила ставит провинция</td><td class="no">нет</td></tr>
+    <tr><td><b>Среднее профучилище</b></td><td>рассчитано на местных учащихся</td><td class="no">нет</td></tr>
+    <tr><td><b>Колледж</b></td><td>семья</td><td class="no">нет</td></tr>
+    <tr><td><b>Бакалавриат</b></td><td>семья или правительственная стипендия</td><td>с 18 лет и с аттестатом</td></tr>
+    <tr class="open"><td><b>Языковая программа</b></td><td>семья или языковая стипендия</td><td>да, с 16 лет</td></tr>
+  </tbody>
+</table>
+
+<p><b>Три верхние строки закрыты наглухо</b>, и причина у них общая: государственные деньги для иностранцев идут на высшее образование. Школьная и колледжная ступени в эту логику не попадают.</p>
+
+<p>Четвёртая строка — та, ради которой стоит доучиться до одиннадцатого класса. Бакалавриат открывает и правительственную стипендию, и собственные программы вузов, но до совершеннолетия и аттестата обе недоступны.</p>
+
+<p>Пятая строка и есть единственное окно. О ней подробно ниже, а пока важно, что она про язык, а не про специальность.</p>
+
+<p>Что именно вуз просит вместо экзаменов и почему аттестат решает так много, разобрано отдельно: <a href="https://kitai-school.ru/article/postuplenie-v-kitaj-bez-egeh-chto-trebuet-vuz" target="_blank" rel="noopener">что китайский вуз требует вместо ЕГЭ</a>. Если одиннадцатый класс уже заканчивается, ситуация другая и вполне решаемая: <a href="https://kitai-school.ru/article/obuchenie-v-kitae-dlya-russkikh-posle-11-klassa" target="_blank" rel="noopener">что подавать, пока аттестата ещё нет на руках</a>.</p>
+
+<h2>Грант, скидка и квота: <span class="italic">три разные вещи</span></h2>
+
+<p>Половина путаницы в этой теме держится на словах. В объявлениях все три называют грантом, а различаются они источником денег и тем, что покрывают.</p>
+
+<table class="ks-tab ks-words">
+  <caption>Чем различаются три слова, которые путают.</caption>
+  <thead><tr><th>Слово</th><th>Кто даёт</th><th>Что именно даёт</th><th>Кому</th></tr></thead>
+  <tbody>
+    <tr><td><b>Грант</b></td><td>государство или фонд по общей программе</td><td>обучение, жильё и деньги на жизнь</td><td>подходит по ступени, возрасту и уровню языка</td></tr>
+    <tr><td><b>Скидка</b></td><td>само учреждение из своих денег</td><td>уменьшает счёт, но не покрывает жизнь</td><td>кого учреждение решит, правила свои</td></tr>
+    <tr><td><b>Квота</b></td><td>принимающая сторона по договорённости</td><td>место в наборе, а не деньги</td><td>чаще всего участников конкретной программы</td></tr>
+  </tbody>
+</table>
+
+<p><b>Проверка простая.</b> Если деньги даёт то же учреждение, куда вы платите за учёбу, это скидка. Грант приходит со стороны: от государства или фонда, и учреждение в нём получатель наравне с вами.</p>
+
+<p>Квота стоит особняком, потому что это вообще не деньги. Место в наборе бывает ценным, но счёт за обучение оно не закрывает, и путать его со стипендией не стоит.</p>
+
+<figure class="ks-fig"><img src="assets/grant9-info.png" alt="Три карточки рядом — грант, скидка и квота — с ответами на одинаковые вопросы: кто даёт, что именно даёт и кому" width="1200" height="520"><figcaption>Три слова, которые в объявлениях звучат одинаково. Разводит их один вопрос: кто выдаёт деньги.</figcaption></figure>
+
+<p>Отсюда вопрос, который стоит задавать первым при любом разговоре о деньгах: <b>кто выдаёт и что покрывает.</b> Два ответа на него расставляют всё по местам быстрее, чем изучение условий.</p>
+
+<p>Скидка при этом вещь нормальная и честная, если её так и называют. Проблема начинается там, где её называют стипендией, а читатель слышит «обучение, жильё и содержание».</p>
+
+<h2>Единственный грант, <span class="italic">доступный в шестнадцать</span></h2>
+
+<p>Теперь хорошая часть. Одна программа всё-таки открыта раньше восемнадцати: <b>международная стипендия на изучение китайского берёт заявки начиная с 16 лет.</b> Других таких программ нет — ни на колледж, ни на школу.</p>
+
+<p>Она даёт деньги на язык, а не на специальность, и в шестнадцать это ровно то, что нужно: к восемнадцати язык уже готов, и подавать на бакалавриат можно не с нуля.</p>
+
+<p>Внутри программы несколько форматов разной длины — от коротких поездок до года, и покрытие у них разное. Устройство заявки, пороги по языку и сроки подачи мы разобрали подробно: <a href="https://kitai-school.ru/article/granty-na-yazykovye-kursy-v-kitae-kakie-byvayut" target="_blank" rel="noopener">как устроены гранты на языковые программы</a>.</p>
+
+<p>Что важно помнить про возраст: шестнадцать — это нижняя граница самой стипендии, и принимающий вуз может поставить свою, выше. Условия пересматривают, поэтому проверяйте их на странице программы в год подачи.</p>
+
+<p>Общий обзор того, какие стипендии вообще бывают и что покрывает каждая: <a href="https://kitai-school.ru/article/stipendii-v-kitae-dlya-inostrancev" target="_blank" rel="noopener">какие стипендии бывают и что они покрывают</a>.</p>
+
+<div class="story">
+  <b>Из личного опыта</b>
+  <p>Мне прислали объявление: школа в Китае, обучение по стипендии, приём с пятнадцати лет. Родители просили посмотреть, успеет ли дочь подтянуть язык к подаче.</p>
+  <p>Я открыла страницу приёма самой школы. Слова «стипендия» там не было вовсе — была скидка на обучение для тех, кто приходит на второй год, и выдавала её сама школа из своих денег.</p>
+  <p><b>Разница оказалась существенной.</b> Скидка уменьшала счёт за учёбу, а жильё, питание и перелёт оставались на семье целиком. В объявлении всё это называлось одним словом.</p>
+  <p>Мы сели и посчитали, что именно покрывается, а что нет. Вышло, что «стипендия» закрывала меньше половины расходов, и вторая половина была та, о которой родители не думали.</p>
+  <p>Решение они приняли сами и, по-моему, правильное: отложили поездку, а деньги потратили на язык дома.</p>
+  <p><b>С тех пор я советую один простой приём:</b> искать на странице учреждения само слово — «грант», «стипендия» или «скидка» — и смотреть, кто его выдаёт. Если выдаёт то же учреждение, куда вы платите, это почти всегда скидка.</p>
+  <p>Второй случай был обратный и приятный. Мальчику исполнилось шестнадцать, и языковая программа для него открылась — та самая, единственная.</p>
+  <p>Заявку он подавал на язык, а не на колледж, и это оказалось не компромиссом, а удачей: год в языковой среде он прошёл до того, как начал выбирать специальность.</p>
+</div>
+
+<h2>Школьная ступень: <span class="italic">решает провинция, а не стипендия</span></h2>
+
+<p>Запрос «какую школу выбрать по гранту» встречается часто, а ответа на него нет, и это стоит объяснить по существу.</p>
+
+<p>Приём иностранцев в школы идёт не по общему порядку, а по правилам провинции. Единого перечня школ, которые берут иностранцев, не существует, и тем более нет перечня школ со стипендией.</p>
+
+<p><b>Деньги на школьной ступени бывают</b> — но это скидка от самого учреждения, по его собственным правилам. Иногда она привязана к успеваемости, иногда к тому, что учащийся остаётся на второй год.</p>
+
+<p>Поэтому и списка школ я не привожу: он устарел бы к следующему набору, а решение принимает конкретная школа. Надёжный источник здесь один — страница приёма выбранного учреждения и ответ его приёмной комиссии.</p>
+
+<p>Как устроены сами ступени китайского образования и чем колледж отличается от профучилища, разобрано отдельно: <a href="https://kitai-school.ru/article/est-li-v-kitae-kolledji" target="_blank" rel="noopener">как устроены колледжи в Китае</a>.</p>
+
+<h2>Гуанчжоу и другие города: <span class="italic">меняет ли география ответ</span></h2>
+
+<p>Этот вопрос задают почти всегда и обычно про конкретный город: Гуанчжоу, реже другой. Отвечаю прямо: <b>город ответа не меняет.</b></p>
+
+<ul class="ks-list">
+  <li><b>Возраст</b> — нижнюю границу ставит учреждение, и она одинакова по стране.</li>
+  <li><b>Документ об образовании</b> — аттестат о полном среднем требуется везде, независимо от города.</li>
+  <li><b>Ступень</b> — колледж остаётся колледжем в любой провинции.</li>
+  <li><b>Школьный приём</b> — вот здесь провинции и правда расходятся, но расходятся они в допуске, а не в деньгах.</li>
+</ul>
+
+<p>Университет в Гуанчжоу не примет пятнадцатилетнего без аттестата ровно так же, как не примет университет в любом другом городе. Разница между городами появляется позже — в наборе специальностей, языке программ и стоимости жизни, но не в допуске.</p>
+
+<p>Названий конкретных университетов я не называю ни здесь, ни дальше: перечни меняются от набора к набору, а решение всё равно принимает приёмная комиссия выбранного вуза.</p>
+
+<h2>Что оплачивает семья, <span class="italic">пока грант недоступен</span></h2>
+
+<p>Эта часть обычно остаётся за кадром, а планировать её нужно заранее. Пока грант недоступен, своими остаются:</p>
+
+<ul class="ks-list">
+  <li>обучение на той ступени, куда поступает подросток;</li>
+  <li>проживание и питание;</li>
+  <li>перелёт, виза и оформление документов;</li>
+  <li>перевод и легализация документа об образовании;</li>
+  <li>медицинская страховка на время учёбы.</li>
+</ul>
+
+<p><b>Перевод и легализация документа</b> удивляют чаще остального. Это не формальность на один день: процедура занимает время и деньгами не ускоряется.</p>
+
+<p>Сумм я не называю: они зависят от города, ступени и конкретного учреждения, а «средние цены» в таких подсчётах вводят в заблуждение сильнее, чем помогают.</p>
+
+<p>Зато скажу, куда эти два года выгоднее вложить. Язык дома стоит заметно меньше, чем язык в Китае, а к восемнадцати он даёт и право на грант, и выбор программ. Как меняются требования от ступени к ступени: <a href="https://kitai-school.ru/article/ot-hsk-1-do-hsk-4-kak-menyautsya-trebovaniya-k-kolichestvu" target="_blank" rel="noopener">сколько слов и иероглифов нужно на каждой ступени</a>.</p>
+
+<p>Если хочется посмотреть страну до совершеннолетия, короткая поездка решает эту задачу дешевле учебного года: <a href="https://kitai-school.ru/article/lager-v-kitae-s-izucheniem-kitajskogo-chem-on-otlichaetsya" target="_blank" rel="noopener">чем лагерь отличается от курсов</a>.</p>
+
+<h2>Чего в этой статье нет <span class="italic">намеренно</span></h2>
+
+<ul class="ks-list">
+  <li><b>Названий университетов, колледжей и школ.</b> Перечни меняются от набора к набору, а решение принимает приёмная комиссия.</li>
+  <li><b>Цен и «средних сумм» на учёбу.</b> Они зависят от ступени, города и учреждения, и усреднять их бессмысленно.</li>
+  <li><b>Списка школ со стипендией.</b> Такого списка не существует: деньги на школьной ступени даёт само учреждение по своим правилам.</li>
+  <li><b>Обещаний результата.</b> Условия ставит учреждение и пересматривает их ежегодно.</li>
+</ul>
+
+<p>Отдельно про запрос «как получить грант на обучение после девятого класса». Я понимаю, откуда он берётся: тема бесплатной учёбы в Китае обсуждается широко, и возрастную границу в этих разговорах обычно не упоминают.</p>
+
+<p>Но честный ответ короткий: до шестнадцати лет не открыта ни одна программа, а до восемнадцати открыта только языковая. Всё остальное — вопрос двух лет, а не поиска нужной стипендии.</p>
+
+<p>И последнее, что скажу от себя. Эти два года решают гораздо больше, чем любой грант: с готовым языком в восемнадцать выбор программ шире, а конкуренция за стипендию уже не выглядит страшной. Если хотите понять, что реально успеть до подачи, <a href="#popup:zayavka">приходите на бесплатный урок</a>: посмотрим уровень и посчитаем сроки.</p>
+
+<h2>Частые вопросы <span class="italic">(FAQ)</span></h2>
+
+<div class="ksfaq">
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Можно ли получить грант на обучение в Китае после 9 класса?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>На колледж и школу — нет. Правительственная стипендия поддерживает пять категорий, и все пять относятся к высшему образованию: среднего профессионального в перечне нет вовсе. Один грант в шестнадцать лет доступен, и он языковой: международная стипендия на изучение китайского берёт заявки начиная с этого возраста.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Можно ли получить грант в колледж Китая?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Нет, и причина формальная, а не конкурсная. Колледж — это среднее профессиональное образование, которого нет в перечне категорий правительственной стипендии. Отдельной программы для иностранцев на эту ступень тоже не существует, поэтому учёбу в колледже оплачивает семья.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Какую школу выбрать для поступления в Китай по гранту?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Списка школ со стипендией я не приведу: такого списка нет. Приём иностранцев на школьную ступень идёт по правилам провинции, а не по общему порядку, и деньги там если и бывают, то в виде скидки от самой школы. Проверять нужно страницу приёма конкретного учреждения — другого надёжного источника нет.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Есть ли университеты в Гуанчжоу, которые берут после 9 класса со стипендией?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Город ответа не меняет: ни в Гуанчжоу, ни в любом другом городе университет не примет сразу после девятого класса. Условие ставит не география, а ступень и возраст — нужен документ о полном среднем образовании, а нижняя возрастная граница для бакалавриата обычно восемнадцать лет.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Чем грант отличается от скидки, которую предлагает школа?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Источником денег и тем, что покрывается. Грант выдаёт государство или фонд по общей программе, и он обычно закрывает обучение, жильё и содержание. Скидку даёт само учреждение из своих денег, и она уменьшает счёт за учёбу, не трогая жильё и питание. Квота — третье слово из этого ряда: это место в наборе, а не деньги.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>С какого возраста вообще можно уехать учиться по гранту?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>С шестнадцати и только на языковую программу: раньше этого возраста не открыта ни одна. Всё остальное начинается с восемнадцати и с документом о полном среднем образовании. Условия пересматривают, поэтому проверяйте их на странице программы в год подачи.</p></div>
+  </details>
+</div>
+
+<p>Если ребёнку сейчас меньше пятнадцати, смотреть стоит не на гранты, а на маршрут по возрастам — он собран у нас отдельно: <a href="https://kitai-school.ru/article/kitayskiy-yazyk-dlya-detey-marshrut-po-vozrastam" target="_blank" rel="noopener">маршрут по возрастам для детей</a>.</p>
+
+<h2>Источники</h2>
+
+<ul class="ks-list ks-src">
+  <li><b>Условия стипендии китайского правительства:</b> пять категорий получателей, и все они относятся к высшему образованию.</li>
+  <li><b>Условия международной стипендии на изучение китайского</b> — нижняя возрастная граница приёма.</li>
+  <li><b>Порядок приёма и обучения иностранных учащихся:</b> приём в школы начального и среднего образования идёт по правилам провинций, а не по общему порядку.</li>
+  <li><b>Практика Kitai School</b> — разговоры с семьями о деньгах на учёбу и разбор присланных объявлений.</li>
+  <li><b>Названий учреждений, перечней школ и сумм не привожу:</b> условия ставит каждое учреждение отдельно и пересматривает ежегодно. Проверяйте на странице приёма выбранной программы в год подачи.</li>
+</ul>
+
+<p class="ks-end">Пусть ожидание окажется коротким! <span class="han">加油</span>！</p>
+
+</article>
+<aside id="ks-side">
+  <div class="side-card">
+    <div class="side-h">Разделы</div>
+    <a class="side-link" href="https://kitai-school.ru/onlayn-kursy-kitayskogo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Онлайн-курсы</a>
+    <a class="side-link" href="https://kitai-school.ru/hsk-exam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>Экзамены HSK</a>
+    <a class="side-link" href="https://kitai-school.ru/kitayskiy-dlya-detey" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M8.5 15a4 4 0 0 0 7 0"/></svg>Китайский детям</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-indiv" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>Индивидуально</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-university" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>Учёба в Китае</a>
+    <p class="side-note">Гранта на колледж после девятого класса нет. Открыт язык с шестнадцати</p>
+    <a class="side-btn" href="#popup:zayavka">Пробный урок →</a>
+  </div>
+</aside>
+</main>
+<script>
+/* Kitai School — sticky-сайдбар (как на «Сроки», но самовосстанавливающийся):
+   снимаем overflow/transform/filter у ВСЕХ предков (до <html>), которые ломают
+   position:sticky. Повторяем несколько раз, т.к. Tilda применяет стили после
+   загрузки. Работает только на ПК; на мобиле сайдбар обычный. */
+(function(){
+  function fix(){
+    if (window.innerWidth <= 900) return;
+    var side = document.getElementById('ks-side'); if (!side) return;
+    var el = side.parentElement;
+    while (el) {
+      var s = getComputedStyle(el);
+      if (/(auto|hidden|scroll|clip)/.test(s.overflow + s.overflowX + s.overflowY)) {
+        el.style.setProperty('overflow','visible','important');
+        el.style.setProperty('overflow-x','visible','important');
+        el.style.setProperty('overflow-y','visible','important');
+      }
+      if (s.transform !== 'none') el.style.setProperty('transform','none','important');
+      if (s.filter !== 'none') el.style.setProperty('filter','none','important');
+      if (s.perspective !== 'none') el.style.setProperty('perspective','none','important');
+      el = el.parentElement;
+    }
+  }
+  fix();
+  document.addEventListener('DOMContentLoaded', fix);
+  window.addEventListener('load', fix);
+  [150,500,1200,2500].forEach(function(t){ setTimeout(fix, t); });
+  window.addEventListener('resize', fix);
+})();
+</script>
+</div>
