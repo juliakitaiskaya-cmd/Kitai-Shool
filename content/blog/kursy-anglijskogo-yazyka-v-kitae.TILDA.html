@@ -1,0 +1,444 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&display=swap');
+
+#ks-wrap{
+  --brick:#A41E3A;--brick-deep:#841630;--brick-soft:#F7E6EB;
+  --ink:#2C2420;--ink-2:#5A4F45;--taupe:#8B7D6B;--taupe-soft:#B8AC9C;
+  --cream:#FAF7F2;--cream-2:#F3EDE3;--surface:#FFFFFF;--highlight:#FCF6E2;
+  --hairline:#EAE3D8;--hairline-2:#DED5C6;--shadow-card:0 2px 14px rgba(44,36,32,.06);
+  --r-sm:12px;--r-md:16px;--r-lg:22px;--r-btn:14px;--r-pill:999px;
+  --fd:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --fs:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --fh:'Noto Serif SC','Songti SC','SimSun',serif;
+  max-width:1120px;margin:0 auto;padding:28px 22px 48px;
+  display:flex;gap:44px;align-items:flex-start;background:var(--cream);
+  font-family:var(--fs)!important;color:var(--ink-2);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;
+}
+#ks-wrap *{box-sizing:border-box}
+#ks-art{flex:1 1 auto;min-width:0}
+#ks-side{flex:0 0 300px;align-self:flex-start;height:fit-content;position:sticky!important;top:90px;padding-top:12px}
+#ks-side .side-card{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);padding:20px 22px;margin-bottom:18px;box-shadow:var(--shadow-card)}
+#ks-side .side-h{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe)!important;margin:0 0 12px}
+#ks-side .side-note{font-family:var(--fs)!important;font-size:13px;line-height:1.45;color:var(--taupe)!important;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--hairline)}
+#ks-side .side-link{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--hairline);color:var(--ink)!important;text-decoration:none;font-family:var(--fs)!important;font-size:14.5px;font-weight:500}
+#ks-side .side-link:last-of-type{border-bottom:0}
+#ks-side .side-link:hover{color:var(--brick)!important}
+#ks-side .side-link svg{flex:0 0 auto;width:15px;height:15px;color:var(--brick)}
+#ks-side .side-btn{display:block!important;text-align:center;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:14.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:12px 18px!important;margin-top:14px}
+#ks-side .side-btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .crumbs{font-size:13px;color:var(--taupe);margin-bottom:26px}
+#ks-art .crumbs a{color:var(--taupe);text-decoration:none}#ks-art .crumbs a:hover{color:var(--brick)}
+#ks-art .eyebrow{font-family:var(--fs)!important;font-size:12.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 12px}
+#ks-art h1{font-family:var(--fd)!important;font-weight:600;font-size:44px;line-height:1.1;letter-spacing:-.01em;color:var(--ink)!important;margin:0 0 20px}
+#ks-art h2{font-family:var(--fd)!important;font-weight:600;font-size:33px;line-height:1.14;color:var(--ink)!important;margin:52px 0 16px;padding-top:30px;border-top:1px solid var(--hairline)}
+#ks-art h3{font-family:var(--fd)!important;font-weight:600;font-size:23px;line-height:1.22;color:var(--ink)!important;margin:30px 0 8px}
+#ks-art .italic{font-style:italic!important;font-weight:600;color:var(--brick)!important}
+#ks-art p{font-family:var(--fs)!important;margin:0 0 16px;color:var(--ink-2)}
+#ks-art a{color:var(--brick)}
+#ks-art .passport{font-size:19px;line-height:1.55;color:var(--ink)!important}
+#ks-art .hanline{font-family:var(--fh)!important;color:var(--brick);font-weight:500}
+#ks-art .ks-hero{margin:6px 0 8px}
+#ks-art .ks-hero img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig{margin:30px 0}
+#ks-art figure.ks-fig img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig figcaption{font-size:13.5px;line-height:1.5;color:var(--taupe)!important;margin:12px 0 0;text-align:center}
+
+#ks-art .byline{display:flex;align-items:center;gap:14px;margin:0 0 30px;padding:14px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+#ks-art .byline img{width:52px;height:52px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .byline>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .byline>div{min-width:0}
+#ks-art .byline .n{font-weight:600;color:var(--ink)!important;font-size:15.5px}
+#ks-art .byline .r{font-size:13px;color:var(--taupe)!important;line-height:1.4}
+#ks-art .byline time{font-size:13px;color:var(--taupe)!important}
+
+#ks-art .tldr{background:var(--brick-soft);border-left:4px solid var(--brick);padding:20px 24px;margin:28px 0;border-radius:0 var(--r-md) var(--r-md) 0}
+#ks-art .tldr>b{display:block;font-family:var(--fs)!important;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin-bottom:8px}
+#ks-art .tldr p{margin:0;color:var(--ink)!important}
+#ks-art .tldr p b{font-weight:700;color:var(--ink)!important}
+
+#ks-art .ks-quote{margin:24px 0;padding:20px 24px;background:var(--surface);border:1px solid var(--hairline);border-left:4px solid var(--brick);border-radius:0 var(--r-md) var(--r-md) 0;font-family:var(--fd)!important;font-size:22px;line-height:1.35;color:var(--ink)!important}
+#ks-art .ks-quote p{margin:0 0 10px;font-family:var(--fd)!important;color:var(--ink)!important}
+#ks-art .ks-quote cite{display:block;font-family:var(--fs)!important;font-style:normal;font-size:13.5px;color:var(--taupe)!important}
+
+#ks-art .table-wrap{overflow-x:auto;margin:20px 0}
+#ks-art table{border-collapse:separate;border-spacing:0;width:100%;font-size:15.5px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+#ks-art caption{text-align:left;font-family:var(--fs)!important;font-size:13.5px;color:var(--taupe)!important;margin-bottom:10px;line-height:1.45}
+#ks-art th,#ks-art td{border-bottom:1px solid var(--hairline);padding:11px 15px;text-align:left;vertical-align:top}
+#ks-art thead th{background:var(--cream-2);color:var(--ink)!important;font-weight:600;font-size:13px;border-bottom:1px solid var(--hairline-2)}
+#ks-art thead th:first-child{border-top-left-radius:var(--r-md)}#ks-art thead th:last-child{border-top-right-radius:var(--r-md)}
+#ks-art tbody tr:last-child td{border-bottom:0}
+#ks-art tbody tr:last-child td:first-child{border-bottom-left-radius:var(--r-md)}#ks-art tbody tr:last-child td:last-child{border-bottom-right-radius:var(--r-md)}
+#ks-art tbody td:first-child{font-weight:600;color:var(--ink)!important}
+#ks-art .han-cell{font-family:var(--fh)!important;font-size:19px;color:var(--brick)!important;font-weight:700}
+#ks-art .note{font-size:14.5px;line-height:1.55;color:var(--ink-2)!important;background:var(--highlight);border:1px solid var(--hairline);border-radius:var(--r-sm);padding:14px 18px;margin:18px 0}
+#ks-art .han-big{font-family:var(--fh)!important;color:var(--brick)!important;font-weight:700}
+
+#ks-art .story{background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:24px 28px;margin:28px 0}
+#ks-art .story .lbl{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 10px}
+#ks-art .story p:last-child{margin:0}
+
+#ks-art .ksfaq__list{margin:8px 0 0;padding:0}
+#ks-art .ksfaq-item{border-top:1px solid var(--hairline)}#ks-art .ksfaq-item:last-child{border-bottom:1px solid var(--hairline)}
+#ks-art .ksfaq-q{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;padding:20px 4px;font-family:var(--fd)!important;font-weight:600;font-size:21px;line-height:1.3;color:var(--ink)!important}
+#ks-art .ksfaq-q::-webkit-details-marker{display:none}#ks-art .ksfaq-q:hover{color:var(--brick)!important}
+#ks-art .ksfaq-chev{flex:0 0 auto;width:9px;height:9px;margin:0 6px 4px 0;border-right:2px solid var(--taupe-soft);border-bottom:2px solid var(--taupe-soft);transform:rotate(45deg);transition:.22s}
+#ks-art .ksfaq-item[open] .ksfaq-chev{transform:rotate(225deg);border-color:var(--brick)}
+#ks-art .ksfaq-a{padding:0 4px 22px}#ks-art .ksfaq-a p{font-size:16px;line-height:1.7;color:var(--ink-2)!important;margin:0}
+
+#ks-art .cta{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:28px 30px;margin:34px 0;box-shadow:var(--shadow-card)}
+#ks-art .cta p{color:var(--ink-2)!important}#ks-art .cta p:last-child{margin:0}
+#ks-art .btn{display:inline-block!important;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:15.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:13px 26px!important;margin:6px 0 2px}
+#ks-art .btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .sources{margin:34px 0 0;padding:22px 24px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md)}
+#ks-art .sources h2{font-size:22px;margin:0 0 12px;padding:0;border:0}
+#ks-art .sources ol{margin:0;padding-left:20px}#ks-art .sources li{font-size:14px;line-height:1.6;color:var(--ink-2)!important;margin-bottom:8px}
+#ks-art .sources a{color:var(--brick);text-decoration:none;border-bottom:1px solid rgba(164,30,58,.3)}
+
+#ks-art .sign{font-family:var(--fd)!important;font-style:italic;font-size:21px;color:var(--ink)!important;margin-top:32px}
+#ks-art .sign .han{font-family:var(--fh)!important;font-style:normal;color:var(--brick)}
+#ks-art .tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+#ks-art .tags span{font-size:12.5px;color:var(--taupe)!important;background:var(--surface);border:1px solid var(--hairline-2);border-radius:var(--r-pill);padding:5px 13px}
+
+#ks-art .author-card{display:flex;gap:20px;align-items:flex-start;margin-top:40px;padding:26px 28px;background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg)}
+#ks-art .author-card img{width:88px;height:88px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .author-card>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .author-card>div{min-width:0}
+#ks-art .author-card .lbl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);margin:0 0 6px}
+#ks-art .author-card h3{font-family:var(--fd)!important;font-size:24px;margin:0 0 8px;color:var(--ink)!important}
+#ks-art .author-card p{font-size:14.5px;line-height:1.6;color:var(--ink-2)!important;margin:0 0 10px}
+#ks-art .author-card a{color:var(--brick);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(164,30,58,.35)}
+
+#ks-art .ok{color:#1E7A46!important;font-weight:700}
+#ks-art .bad{color:var(--brick)!important;font-weight:700;text-decoration:line-through}
+@media(max-width:900px){#ks-wrap{flex-direction:column;gap:0;padding:24px 16px 44px;overflow-x:hidden;align-items:stretch}#ks-art{width:100%;max-width:100%}#ks-side{position:static!important;top:auto;flex:1 1 auto;width:100%;order:2;margin-top:8px;padding-top:0}}
+@media(max-width:600px){#ks-art h1{font-size:29px}#ks-art h2{font-size:24px}#ks-art .author-card{flex-direction:column}}
+#ks-art .han{font-family:var(--fh)!important;white-space:nowrap;font-weight:600}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kitai-school.ru/article/kursy-anglijskogo-yazyka-v-kitae#article",
+      "headline": "Курсы английского языка в Китае: чего на самом деле нет и что есть вместо них",
+      "description": "Честный разбор запроса о языковых курсах английского в Китае. Рынка таких курсов для приезжих иностранцев там, как правило, нет: языковые программы при китайских вузах — это программы китайского, а английский существует в трёх других видах, и ни один из них не является курсом языка для человека, который приехал его учить. Разобрано, что доступно на самом деле, почему языковой среды на английском в Китае не будет и чем такая поездка отличается от языкового года по китайскому. Отдельно о детских поездках и о том, что проверить тем, кто всё-таки рассматривает Китай.",
+      "image": "assets/an-hero.png",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {"@id": "https://kitai-school.ru/#yulia-goryaina"},
+      "publisher": {"@id": "https://kitai-school.ru/#org"},
+      "mainEntityOfPage": "https://kitai-school.ru/article/kursy-anglijskogo-yazyka-v-kitae",
+      "about": {
+        "@type": "Thing",
+        "name": "Изучение иностранных языков в Китае"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kitai-school.ru/#yulia-goryaina",
+      "name": "Юлия Горяина",
+      "url": "https://kitai-school.ru/about",
+      "jobTitle": "Китаист, лингвокоуч, основатель Kitai School",
+      "worksFor": {"@id": "https://kitai-school.ru/#org"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Шаньдунский университет (山东大学)"},
+      "description": "Китаист и лингвокоуч, докторант Шаньдунского университета (山大), преподаватель МГУ ВШБ, более 20 лет практики. Основатель международной лицензированной онлайн-школы Kitai School.",
+      "image": "https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://kitai-school.ru/#org",
+      "name": "Kitai School",
+      "url": "https://kitai-school.ru",
+      "description": "Международная лицензированная онлайн-школа китайского языка: групповые и индивидуальные занятия, подготовка к HSK и HSKK.",
+      "sameAs": ["https://t.me/kitai_school"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://kitai-school.ru/article/kursy-anglijskogo-yazyka-v-kitae#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "Есть ли в Китае языковые курсы английского для иностранцев?", "acceptedAnswer": {"@type": "Answer", "text": "Как правило, нет. Языковые программы при китайских вузах — это программы китайского для иностранцев, под английский в этой роли там нет спроса. Частные школы на рынке существуют, но это услуга компании, а не университетская программа, и к учебной визе она отношения не имеет."}},
+        {"@type": "Question", "name": "Можно ли попасть на курсы английского при китайском университете?", "acceptedAnswer": {"@type": "Answer", "text": "На пары, которые университет ведёт для своих студентов, внешних слушателей не набирают: это часть их учебного плана. Программы на английском для иностранцев есть, но это ступени высшего образования — бакалавриат и магистратура по специальности, а не курс языка."}},
+        {"@type": "Question", "name": "Где в Китае недорого выучить английский?", "acceptedAnswer": {"@type": "Answer", "text": "Школ и сумм я называть не буду: проверить их обещания я не могу, а ручаться за чужие обещания не берусь. Скажу о другом: в сравнении выигрывает не страна с низкой ценой, а страна, где на языке говорят вокруг. В Китае вокруг звучит китайский, и это перевешивает любую экономию."}},
+        {"@type": "Question", "name": "Отправляют ли детей в Китай учить английский?", "acceptedAnswer": {"@type": "Answer", "text": "Детские поездки в Китай существуют, но языковой практики в них немного: вокруг ребёнка звучит китайский, а в группе чаще всего русский. По сути это лагерь или школьная программа, и условия нужно выяснять у организатора, а не у вуза."}},
+        {"@type": "Question", "name": "Чем английский в Китае отличается от английского в англоязычной стране?", "acceptedAnswer": {"@type": "Answer", "text": "Количеством часов языка вне аудитории. В англоязычной стране язык работает круглые сутки: в транспорте, в очереди, в разговоре с соседом. В Китае он заканчивается там, где заканчивается занятие, — а именно вне занятий и набирается беглость."}},
+        {"@type": "Question", "name": "Я всё-таки еду в Китай — что делать с языком?", "acceptedAnswer": {"@type": "Answer", "text": "Разделить задачи. Английский держать на занятиях — дома или онлайн, формат от переезда не зависит. А среду, в которой вы окажетесь, использовать по назначению: вы живёте в стране, где китайский бесплатно звучит вокруг вас каждый день."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kitai-school.ru/article/kursy-anglijskogo-yazyka-v-kitae#breadcrumbs",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://kitai-school.ru"},
+        {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://kitai-school.ru/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Курсы английского языка в Китае: чего на самом деле нет и что есть вместо них", "item": "https://kitai-school.ru/article/kursy-anglijskogo-yazyka-v-kitae"}
+      ]
+    }
+  ]
+}
+</script>
+<div id="ks-wrap">
+<main id="ks-art">
+<article>
+<p class="eyebrow">Учёба в Китае</p>
+<h1>Курсы английского языка в Китае: <span class="italic">чего на самом деле нет и что есть вместо них</span></h1>
+
+<div class="byline">
+  <a href="https://kitai-school.ru/about" target="_blank" rel="noopener"><img src="https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg" alt="Юлия Горяина, основатель Kitai School"></a>
+  <div>
+    <div class="n">Юлия Горяина</div>
+    <div class="r">Китаист, докторант Шаньдунского университета (山大), основатель Kitai School</div>
+    <time datetime="2026-12-01">1 декабря 2026</time>
+  </div>
+</div>
+
+<figure class="ks-hero"><img src="assets/an-hero.png" alt="Два билета в Китай: на билете «китайский» штамп «среда включена», на билете «английский» штамп «среда не включена»" width="1200" height="630"></figure>
+
+<p class="lead">Отвечу сразу и без обхода: <b>рынка языковых курсов английского для приезжих иностранцев в Китае, как правило, нет.</b> Английский там существует, но совсем в других видах, и ни один из них не является курсом языка для человека, который приехал его учить.</p>
+
+<p>Ниже разберу все три вида, покажу главное препятствие, которое не снимается никаким форматом, и честно скажу, кому Китай для этой задачи не подходит вовсе.</p>
+
+<h2>Короткий ответ: <span class="italic">таких курсов, как правило, нет</span></h2>
+
+<p>Запрос «языковые курсы английского при университетах в Китае» стоит на подмене, и подмена эта незаметная. Языковые программы при китайских вузах для иностранцев существуют — и это программы <b>китайского</b>.</p>
+
+<p>Они и устроены под эту задачу: приезжает человек, который не знает языка страны, и получает его вместе со средой за воротами. Английскому эта схема не нужна, потому что среды для него тут нет.</p>
+
+<p><b>Оговорка одна и честная.</b> «Как правило» означает, что частный рынок существует: школы, курсы при компаниях, детские программы. Это услуга частной организации, а не программа университета, и разница между ними не косметическая.</p>
+
+<p>Там, где учится иностранец на английском, он учится не языку, а специальности. Это высшее образование, и оно разобрано у нас отдельно: <a href="https://kitai-school.ru/article/kitajskie-vuzy-dlya-russkikh-studentov-bez-znaniya-yazyka" target="_blank" rel="noopener">программы вузов на английском и что для них требуется</a>.</p>
+
+<h2>Что в Китае действительно <span class="italic">есть на английском</span></h2>
+
+<p>Три формата, которые люди принимают один за другой. Правая колонка — главное: можно ли попасть туда человеку со стороны.</p>
+
+<table class="ks-tab ks-exists">
+  <caption>Что в Китае работает на английском и для кого это сделано.</caption>
+  <thead><tr><th>Что есть</th><th>Для кого сделано</th><th>Можно ли прийти со стороны</th></tr></thead>
+  <tbody>
+    <tr><td><b>Ступени высшего образования на английском</b></td><td>для иностранных студентов, которые поступают на бакалавриат или в магистратуру</td><td class="yes">можно, но это учёба по специальности, а не курс языка</td></tr>
+    <tr class="key"><td><b>Преподавание английского китайским студентам</b></td><td>для граждан страны, внутри их собственных учебных планов</td><td class="no">нет: внешних слушателей на эти пары не набирают</td></tr>
+    <tr><td><b>Частные школы и детские поездки</b></td><td>для тех, кто платит за формат, а не за среду</td><td class="yes">можно, но это рынок вне вузовской системы</td></tr>
+  </tbody>
+</table>
+
+<p><b>Верхняя строка — самая частая путаница.</b> Программа на английском в описании выглядит как языковая, а в учебном плане оказывается набором предметов по специальности, где язык — инструмент, а не цель.</p>
+
+<p>Выделенная строка объясняет остальное. Английский в китайских вузах преподают много и всерьёз, но делают это для своих студентов, внутри их учебных планов. Вольнослушателя со стороны туда не берут, и запрос этот даже не предусмотрен.</p>
+
+<p>Нижняя строка — единственное, что формально подходит под запрос. Частные школы есть, детские программы есть, и работают они вне университетской системы, со своими правилами и своей ответственностью.</p>
+
+<p>Названий я не приведу, и скажу почему прямо: проверить обещания этих организаций я не могу, а рекомендовать непроверенное не стану. Признаки для самостоятельной проверки дам ниже.</p>
+
+<p>Разницу между тремя строками полезно держать в голове при чтении любого описания программы. Университет пишет про язык обучения, частная компания — про результат, и это разные обещания с разной ответственностью за них.</p>
+
+<p><b>Проверяется это одним движением:</b> попросите учебный план. Там видно, сколько часов отведено языку, сколько предметам и что вообще считается результатом программы — а описание на странице об этом молчит.</p>
+
+<h2>Почему языковой среды <span class="italic">не будет</span></h2>
+
+<p>Вот место, где рушится вся затея, и формат тут уже ни при чём. За язык платят не за часы в аудитории, а за то, что происходит вокруг них.</p>
+
+<ul class="ks-list">
+  <li><b>За воротами кампуса английского нет.</b> улица, транспорт, магазины и поликлиника работают на китайском.</li>
+  <li><b>Преподаватель — не среда.</b> язык набирается часами вне аудитории, а их взять неоткуда.</li>
+  <li><b>Однокурсники перейдут на китайский.</b> между собой большинство говорит на нём, и это естественно.</li>
+  <li><b>Бытовые дела придётся решать на китайском.</b> или через переводчик в телефоне, и это съедает время каждый день.</li>
+</ul>
+
+<p><b>Первый пункт решающий.</b> Китай — страна китайского языка, и это верно за воротами любого кампуса: в транспорте, в аптеке, в очереди в банке. Английский там встречается, но как исключение, а не как фон.</p>
+
+<p>Второй пункт обычно понимают позже всего. Хороший преподаватель даёт структуру и исправляет ошибки, но беглость набирается часами слушания и говорения вне занятий, и взять их тут неоткуда.</p>
+
+<figure class="ks-fig"><img src="assets/an-info.png" alt="Матрица из четырёх признаков языковой поездки: что совпадает у китайского в Китае и чего нет у английского в Китае" width="1200" height="520"><figcaption>Четыре признака языковой поездки: у китайского в Китае совпадают все, у английского — один.</figcaption></figure>
+
+<p>Матрица выше — это и есть весь разговор. Из четырёх признаков, ради которых вообще едут за язык, китайскому в Китае достаются все, а английскому — один, да и тот наполовину.</p>
+
+<p>Обратите внимание, что ни одна строка не про качество преподавания. Преподавать в Китае могут прекрасно: вопрос в том, что происходит после того, как вы вышли из аудитории.</p>
+
+<h2>Чем это отличается <span class="italic">от языкового года по китайскому</span></h2>
+
+<p>Сравнение помогает увидеть разницу лучше любых доводов, потому что поездка внешне одна и та же: та же страна, тот же кампус, то же общежитие.</p>
+
+<p><b>Языковой год по китайскому устроен так:</b> вы учите язык страны, в которой находитесь, и всё, что происходит с вами вне занятий, работает на эту задачу. Поход в магазин — это практика, а не бытовая трудность.</p>
+
+<p>Поездка ради английского переворачивает эту схему. Занятия работают на одну задачу, а жизнь вокруг — на другую, и вторая отнимает силы у первой каждый день.</p>
+
+<p>Отсюда простой вывод: если вы всё равно едете в Китай, язык страны перестаёт быть нагрузкой и становится преимуществом. Как устроены сами языковые программы и чем они различаются: <a href="https://kitai-school.ru/article/yazykovye-kursy-v-kitae-kakie-byvayut" target="_blank" rel="noopener">три формата языковых курсов</a>.</p>
+
+<p>Замечу и обратное, чтобы быть честной до конца: поездка ради английского не бесполезна. Она даёт страну, самостоятельность и опыт жизни вдали от дома — просто за эти вещи обычно не платят годом и не называют их изучением языка.</p>
+
+<p>Сколько времени занимает путь и во что обходится год, разобрано у нас отдельно: <a href="https://kitai-school.ru/article/skolko-stoit-uchyoba-v-kitae" target="_blank" rel="noopener">из чего складывается стоимость учёбы</a>. А вопрос «стоит ли вообще браться за китайский» — здесь: <a href="https://kitai-school.ru/article/stoit-li-uchit-kitajskij-yazyk" target="_blank" rel="noopener">стоит ли браться за китайский</a>.</p>
+
+<div class="story">
+  <b>Из личного опыта</b>
+  <p>Этот разговор повторяется у меня примерно раз в полгода, и начинается он всегда одинаково: «мы нашли вариант в Китае, там дешевле, чем в Европе».</p>
+  <p>Самый подробный случай был с семьёй, которая планировала год для дочери после школы. Нашли программу, увидели в описании занятия на английском и решили, что это языковой курс.</p>
+  <p><b>Мы открыли учебный план.</b> Это была подготовительная программа к поступлению: предметы по специальности, а язык в ней шёл как вспомогательный инструмент, не как цель.</p>
+  <p>То есть формат существовал и был настоящим. Он просто решал не ту задачу, ради которой его выбрали.</p>
+  <p>Дальше мы разобрали главное, и это заняло две минуты. Я спросила, на каком языке дочь будет разговаривать в магазине, в общежитии и в поликлинике.</p>
+  <p>Ответа не было. За воротами кампуса её ждал китайский, а английский оставался только в аудитории — те самые несколько часов в день, которые дома стоят дешевле и идут удобнее.</p>
+  <p><b>Самое неожиданное случилось потом.</b> Семья не отказалась от Китая. Они просто поменяли местами цель и средство: поехали за китайским, а английский оставили на занятия дома.</p>
+  <p>Через год девочка вернулась с рабочим китайским, и английский у неё никуда не делся — она занималась им по вечерам онлайн, как и собиралась.</p>
+  <p>Второй случай был короче и закончился иначе. Мужчина искал «недорогую школу английского в Китае» и очень просил назвать конкретную.</p>
+  <p>Я не назвала, и причину сказала прямо: частные школы на этом рынке есть, но ни их качества, ни их обещаний я не проверяла, а советовать вслепую не буду.</p>
+</div>
+
+<h2>Что теряет тот, <span class="italic">кто всё-таки поехал</span></h2>
+
+<p>Назову потери прямо, потому что в описаниях программ их не бывает. Это не страшилки, а то, что люди формулируют сами к концу первого семестра.</p>
+
+<table class="ks-tab ks-miss">
+  <caption>Что теряет человек, выбравший Китай ради английского.</caption>
+  <thead><tr><th>Что теряет</th><th>В чём это выражается</th></tr></thead>
+  <tbody>
+    <tr><td><b>Среду</b></td><td>главное, ради чего вообще едут за язык, здесь не работает</td></tr>
+    <tr><td><b>Время</b></td><td>год уходит на формат, который дома стоит дешевле и идёт быстрее</td></tr>
+    <tr><td><b>Китайский</b></td><td>вы живёте в стране и не берёте её язык, хотя он под рукой</td></tr>
+    <tr><td><b>Смысл поездки</b></td><td>за английским едут туда, где на нём говорят вокруг</td></tr>
+  </tbody>
+</table>
+
+<p><b>Первая строка — главная, остальные из неё следуют.</b> Среда — это то единственное, чего нельзя получить дома ни за какие деньги, и ради чего поездка вообще имеет смысл.</p>
+
+<p>Вторая строка про время, и она обиднее всех. Год — большой срок в любой жизни, а формат, ради которого он потрачен, дома обошёлся бы дешевле и шёл бы удобнее.</p>
+
+<p>Третья строка самая досадная с моей колокольни. Человек живёт в стране, где язык звучит вокруг него бесплатно и круглые сутки, и этим не пользуется.</p>
+
+<p>Четвёртую строку я бы повесила на стену. Страну для языка выбирают по одному признаку — звучит он там каждый день или нет; всё прочее в этом выборе вторично.</p>
+
+<h2>Когда Китай для английского <span class="italic">всё-таки оправдан</span></h2>
+
+<p>Случай такой есть, и он ровно один: когда в Китай вы едете не за английским, а по другой причине — учиться по специальности, работать или быть рядом с семьёй.</p>
+
+<p><b>Тогда вопрос меняется целиком.</b> Он звучит уже не «где в Китае учить английский», а «как не потерять английский, живя в Китае», и ответ на него простой: держать занятия, которые от страны не зависят.</p>
+
+<p>Онлайн-формат тут выигрывает у любого местного: преподаватель может быть где угодно, расписание подстраивается под часовой пояс, а переезд ничего не ломает. Про такие программы у нас есть отдельный разбор: <a href="https://kitai-school.ru/article/distancionnoe-obuchenie-v-kitae-chto-realno-dostupno" target="_blank" rel="noopener">дистанционные программы</a>.</p>
+
+<p>И вторая половина ответа — про китайский. Если вы уже живёте в стране, её язык достаётся вам в довесок к обычному дню, и не взять его — та самая потеря из таблицы выше.</p>
+
+<h2>Детские поездки: <span class="italic">что это на самом деле</span></h2>
+
+<p>Отдельно про запрос «стажировка для ребёнка». Такие поездки существуют, но называются они обычно не так, и устроены иначе, чем представляют родители.</p>
+
+<ul class="ks-list">
+  <li><b>Это лагерь или школьная программа, а не языковые курсы.</b> английский там идёт как предмет, а не как среда.</li>
+  <li><b>Общение в группе будет на русском.</b> детей чаще везут группой, и между собой они говорят по-своему.</li>
+  <li><b>Учебной визы у ребёнка нет.</b> короткие поездки идут по другим основаниям, и это другой разговор.</li>
+  <li><b>Отвечает за всё организатор, а не вуз.</b> поэтому и спрашивать условия надо у него, письменно и заранее.</li>
+</ul>
+
+<p><b>Второй пункт обычно и становится сюрпризом.</b> Детей везут группой, и между собой дети говорят на родном языке — это естественно и это не вина организатора, но языковой практики в такой поездке получается немного.</p>
+
+<p>Что действительно даёт такая поездка — впечатления, самостоятельность и интерес к стране. Это честная и хорошая цель, просто она другая, чем «подтянуть английский за лето».</p>
+
+<p>Как устроены детские поездки в Китай и чем лагерь отличается от курсов, разобрано у нас подробно: <a href="https://kitai-school.ru/article/lager-v-kitae-s-izucheniem-kitajskogo-chem-on-otlichaetsya" target="_blank" rel="noopener">чем лагерь отличается от курсов</a>. Маршрут по возрастам для ребёнка, который учит язык: <a href="https://kitai-school.ru/article/kitayskiy-yazyk-dlya-detey-marshrut-po-vozrastam" target="_blank" rel="noopener">маршрут по возрастам для детей</a>.</p>
+
+<h2>Что проверить, <span class="italic">если Китай всё-таки рассматривают</span></h2>
+
+<p>Решение за вами, и если оно принято, остаётся сделать его осознанным. Четыре вопроса, которые отвечают на всё остальное.</p>
+
+<ul class="ks-list">
+  <li><b>Кто ведёт занятия и на каком языке говорит группа.</b> если группа русскоязычная, среды не будет даже в аудитории.</li>
+  <li><b>Сколько часов языка в неделю и что в остальное время.</b> остальное время и решает, вернётесь вы с языком или с поездкой.</li>
+  <li><b>Что это юридически: программа вуза или услуга компании.</b> от этого зависят и документы, и кому предъявлять претензии.</li>
+  <li><b>Что вы будете делать с китайским.</b> вы всё равно окажетесь в китайской среде, и это можно использовать.</li>
+</ul>
+
+<p><b>Первый вопрос снимает половину вариантов.</b> Если группа набрана из русскоязычных ребят, английский закончится в ту секунду, когда закончится занятие, — и это видно заранее, по составу группы.</p>
+
+<p>Третий вопрос — про ответственность. Программа университета и услуга компании отличаются и документами, и тем, кому предъявлять претензии, если обещанное не совпало с происходящим.</p>
+
+<p>А четвёртый вопрос я считаю главным. Вы всё равно окажетесь в китайской среде — и это единственное, что в этой поездке работает на вас бесплатно.</p>
+
+<p>Если решите развернуть задачу и взять язык страны, в которую едете, — <a href="#popup:zayavka">приходите на пробный урок</a>: определим, с какого уровня начинать, и наметим, до чего вы дойдёте к отъезду. Что требует вуз на входе, если дело дойдёт до поступления: <a href="https://kitai-school.ru/article/postuplenie-v-kitaj-bez-egeh-chto-trebuet-vuz" target="_blank" rel="noopener">что требует вуз на входе</a>. Когда и как подают документы на языковую программу: <a href="https://kitai-school.ru/article/kak-postupit-na-yazykovye-kursy-v-kitaj-kalendar-podachi" target="_blank" rel="noopener">календарь подачи документов</a>.</p>
+
+<h2>Частые вопросы <span class="italic">(FAQ)</span></h2>
+
+<div class="ksfaq">
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Есть ли в Китае языковые курсы английского для иностранцев?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Как правило, нет. Языковые программы при китайских вузах — это программы китайского для иностранцев, под английский в этой роли там нет спроса. Частные школы на рынке существуют, но это услуга компании, а не университетская программа, и к учебной визе она отношения не имеет.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Можно ли попасть на курсы английского при китайском университете?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>На пары, которые университет ведёт для своих студентов, внешних слушателей не набирают: это часть их учебного плана. Программы на английском для иностранцев есть, но это ступени высшего образования — бакалавриат и магистратура по специальности, а не курс языка.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Где в Китае недорого выучить английский?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Школ и сумм я называть не буду: проверить их обещания я не могу, а ручаться за чужие обещания не берусь. Скажу о другом: в сравнении выигрывает не страна с низкой ценой, а страна, где на языке говорят вокруг. В Китае вокруг звучит китайский, и это перевешивает любую экономию.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Отправляют ли детей в Китай учить английский?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Детские поездки в Китай существуют, но языковой практики в них немного: вокруг ребёнка звучит китайский, а в группе чаще всего русский. По сути это лагерь или школьная программа, и условия нужно выяснять у организатора, а не у вуза.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Чем английский в Китае отличается от английского в англоязычной стране?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Количеством часов языка вне аудитории. В англоязычной стране язык работает круглые сутки: в транспорте, в очереди, в разговоре с соседом. В Китае он заканчивается там, где заканчивается занятие, — а именно вне занятий и набирается беглость.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Я всё-таки еду в Китай — что делать с языком?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Разделить задачи. Английский держать на занятиях — дома или онлайн, формат от переезда не зависит. А среду, в которой вы окажетесь, использовать по назначению: вы живёте в стране, где китайский бесплатно звучит вокруг вас каждый день.</p></div>
+  </details>
+</div>
+
+<h2>Источники</h2>
+
+<ul class="ks-list ks-src">
+  <li><b>Устройство языковых программ китайских вузов для иностранцев</b> — они открыты под китайский язык, и это видно из состава программ.</li>
+  <li><b>Языковая обстановка в стране</b> — государственный язык китайский, и вне кампуса работает он.</li>
+  <li><b>Практика Kitai School</b> — разговоры с семьями, которые приходили с этим запросом, и разбор их учебных планов.</li>
+  <li><b>Формулировка «как правило»</b> стоит намеренно: частный рынок школ существует, и утверждать, что его нет совсем, я не стану.</li>
+  <li><b>Названий школ, программ и организаторов не привожу</b> — у меня нет способа проверить, что там происходит на самом деле.</li>
+  <li><b>Требования к поступлению на англоязычные ступени</b> вынесены в свою статью: ссылка на неё стоит в тексте, а повторять её разбор здесь я не стала.</li>
+</ul>
+
+<p class="ks-end">Пусть язык совпадёт со страной! <span class="han">入乡随俗</span>！</p>
+
+</article>
+<aside id="ks-side">
+  <div class="side-card">
+    <div class="side-h">Разделы</div>
+    <a class="side-link" href="https://kitai-school.ru/onlayn-kursy-kitayskogo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Онлайн-курсы</a>
+    <a class="side-link" href="https://kitai-school.ru/hsk-exam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>Экзамены HSK</a>
+    <a class="side-link" href="https://kitai-school.ru/kitayskiy-dlya-detey" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M8.5 15a4 4 0 0 0 7 0"/></svg>Китайский детям</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-indiv" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>Индивидуально</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-university" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>Учёба в Китае</a>
+    <p class="side-note">Язык берут там, где он звучит вокруг. В Китае вокруг звучит китайский</p>
+    <a class="side-btn" href="#popup:zayavka">Пробный урок →</a>
+  </div>
+</aside>
+</main>
+<script>
+/* Kitai School — sticky-сайдбар (как на «Сроки», но самовосстанавливающийся):
+   снимаем overflow/transform/filter у ВСЕХ предков (до <html>), которые ломают
+   position:sticky. Повторяем несколько раз, т.к. Tilda применяет стили после
+   загрузки. Работает только на ПК; на мобиле сайдбар обычный. */
+(function(){
+  function fix(){
+    if (window.innerWidth <= 900) return;
+    var side = document.getElementById('ks-side'); if (!side) return;
+    var el = side.parentElement;
+    while (el) {
+      var s = getComputedStyle(el);
+      if (/(auto|hidden|scroll|clip)/.test(s.overflow + s.overflowX + s.overflowY)) {
+        el.style.setProperty('overflow','visible','important');
+        el.style.setProperty('overflow-x','visible','important');
+        el.style.setProperty('overflow-y','visible','important');
+      }
+      if (s.transform !== 'none') el.style.setProperty('transform','none','important');
+      if (s.filter !== 'none') el.style.setProperty('filter','none','important');
+      if (s.perspective !== 'none') el.style.setProperty('perspective','none','important');
+      el = el.parentElement;
+    }
+  }
+  fix();
+  document.addEventListener('DOMContentLoaded', fix);
+  window.addEventListener('load', fix);
+  [150,500,1200,2500].forEach(function(t){ setTimeout(fix, t); });
+  window.addEventListener('resize', fix);
+})();
+</script>
+</div>
