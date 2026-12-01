@@ -10,8 +10,8 @@ OUT = "yazykovoy-god-v-kitae.html"
 SLUG = "yazykovoy-god-v-kitae"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/yg-hero.png"
-FIG = "assets/yg-info.png"
+HERO = "https://static.tildacdn.com/tila3738-3430-4237-a439-613562653030/yg-hero.png"
+FIG = "https://static.tildacdn.com/tila3363-3962-4330-a661-306331333562/yg-info.png"
 HERO_ALT = ("Развилка после языкового года: одна дорога упирается в стену "
             "«автоматически никуда не переводят», вторая идёт через экзамен "
             "и отдельную подачу к бакалавриату")
