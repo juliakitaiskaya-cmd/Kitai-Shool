@@ -1,0 +1,467 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&display=swap');
+
+#ks-wrap{
+  --brick:#A41E3A;--brick-deep:#841630;--brick-soft:#F7E6EB;
+  --ink:#2C2420;--ink-2:#5A4F45;--taupe:#8B7D6B;--taupe-soft:#B8AC9C;
+  --cream:#FAF7F2;--cream-2:#F3EDE3;--surface:#FFFFFF;--highlight:#FCF6E2;
+  --hairline:#EAE3D8;--hairline-2:#DED5C6;--shadow-card:0 2px 14px rgba(44,36,32,.06);
+  --r-sm:12px;--r-md:16px;--r-lg:22px;--r-btn:14px;--r-pill:999px;
+  --fd:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --fs:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --fh:'Noto Serif SC','Songti SC','SimSun',serif;
+  max-width:1120px;margin:0 auto;padding:28px 22px 48px;
+  display:flex;gap:44px;align-items:flex-start;background:var(--cream);
+  font-family:var(--fs)!important;color:var(--ink-2);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;
+}
+#ks-wrap *{box-sizing:border-box}
+#ks-art{flex:1 1 auto;min-width:0}
+#ks-side{flex:0 0 300px;align-self:flex-start;height:fit-content;position:sticky!important;top:90px;padding-top:12px}
+#ks-side .side-card{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);padding:20px 22px;margin-bottom:18px;box-shadow:var(--shadow-card)}
+#ks-side .side-h{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe)!important;margin:0 0 12px}
+#ks-side .side-note{font-family:var(--fs)!important;font-size:13px;line-height:1.45;color:var(--taupe)!important;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--hairline)}
+#ks-side .side-link{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--hairline);color:var(--ink)!important;text-decoration:none;font-family:var(--fs)!important;font-size:14.5px;font-weight:500}
+#ks-side .side-link:last-of-type{border-bottom:0}
+#ks-side .side-link:hover{color:var(--brick)!important}
+#ks-side .side-link svg{flex:0 0 auto;width:15px;height:15px;color:var(--brick)}
+#ks-side .side-btn{display:block!important;text-align:center;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:14.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:12px 18px!important;margin-top:14px}
+#ks-side .side-btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .crumbs{font-size:13px;color:var(--taupe);margin-bottom:26px}
+#ks-art .crumbs a{color:var(--taupe);text-decoration:none}#ks-art .crumbs a:hover{color:var(--brick)}
+#ks-art .eyebrow{font-family:var(--fs)!important;font-size:12.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 12px}
+#ks-art h1{font-family:var(--fd)!important;font-weight:600;font-size:44px;line-height:1.1;letter-spacing:-.01em;color:var(--ink)!important;margin:0 0 20px}
+#ks-art h2{font-family:var(--fd)!important;font-weight:600;font-size:33px;line-height:1.14;color:var(--ink)!important;margin:52px 0 16px;padding-top:30px;border-top:1px solid var(--hairline)}
+#ks-art h3{font-family:var(--fd)!important;font-weight:600;font-size:23px;line-height:1.22;color:var(--ink)!important;margin:30px 0 8px}
+#ks-art .italic{font-style:italic!important;font-weight:600;color:var(--brick)!important}
+#ks-art p{font-family:var(--fs)!important;margin:0 0 16px;color:var(--ink-2)}
+#ks-art a{color:var(--brick)}
+#ks-art .passport{font-size:19px;line-height:1.55;color:var(--ink)!important}
+#ks-art .hanline{font-family:var(--fh)!important;color:var(--brick);font-weight:500}
+#ks-art .ks-hero{margin:6px 0 8px}
+#ks-art .ks-hero img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig{margin:30px 0}
+#ks-art figure.ks-fig img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig figcaption{font-size:13.5px;line-height:1.5;color:var(--taupe)!important;margin:12px 0 0;text-align:center}
+
+#ks-art .byline{display:flex;align-items:center;gap:14px;margin:0 0 30px;padding:14px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+#ks-art .byline img{width:52px;height:52px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .byline>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .byline>div{min-width:0}
+#ks-art .byline .n{font-weight:600;color:var(--ink)!important;font-size:15.5px}
+#ks-art .byline .r{font-size:13px;color:var(--taupe)!important;line-height:1.4}
+#ks-art .byline time{font-size:13px;color:var(--taupe)!important}
+
+#ks-art .tldr{background:var(--brick-soft);border-left:4px solid var(--brick);padding:20px 24px;margin:28px 0;border-radius:0 var(--r-md) var(--r-md) 0}
+#ks-art .tldr>b{display:block;font-family:var(--fs)!important;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin-bottom:8px}
+#ks-art .tldr p{margin:0;color:var(--ink)!important}
+#ks-art .tldr p b{font-weight:700;color:var(--ink)!important}
+
+#ks-art .ks-quote{margin:24px 0;padding:20px 24px;background:var(--surface);border:1px solid var(--hairline);border-left:4px solid var(--brick);border-radius:0 var(--r-md) var(--r-md) 0;font-family:var(--fd)!important;font-size:22px;line-height:1.35;color:var(--ink)!important}
+#ks-art .ks-quote p{margin:0 0 10px;font-family:var(--fd)!important;color:var(--ink)!important}
+#ks-art .ks-quote cite{display:block;font-family:var(--fs)!important;font-style:normal;font-size:13.5px;color:var(--taupe)!important}
+
+#ks-art .table-wrap{overflow-x:auto;margin:20px 0}
+#ks-art table{border-collapse:separate;border-spacing:0;width:100%;font-size:15.5px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+#ks-art caption{text-align:left;font-family:var(--fs)!important;font-size:13.5px;color:var(--taupe)!important;margin-bottom:10px;line-height:1.45}
+#ks-art th,#ks-art td{border-bottom:1px solid var(--hairline);padding:11px 15px;text-align:left;vertical-align:top}
+#ks-art thead th{background:var(--cream-2);color:var(--ink)!important;font-weight:600;font-size:13px;border-bottom:1px solid var(--hairline-2)}
+#ks-art thead th:first-child{border-top-left-radius:var(--r-md)}#ks-art thead th:last-child{border-top-right-radius:var(--r-md)}
+#ks-art tbody tr:last-child td{border-bottom:0}
+#ks-art tbody tr:last-child td:first-child{border-bottom-left-radius:var(--r-md)}#ks-art tbody tr:last-child td:last-child{border-bottom-right-radius:var(--r-md)}
+#ks-art tbody td:first-child{font-weight:600;color:var(--ink)!important}
+#ks-art .han-cell{font-family:var(--fh)!important;font-size:19px;color:var(--brick)!important;font-weight:700}
+#ks-art .note{font-size:14.5px;line-height:1.55;color:var(--ink-2)!important;background:var(--highlight);border:1px solid var(--hairline);border-radius:var(--r-sm);padding:14px 18px;margin:18px 0}
+#ks-art .han-big{font-family:var(--fh)!important;color:var(--brick)!important;font-weight:700}
+
+#ks-art .story{background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:24px 28px;margin:28px 0}
+#ks-art .story .lbl{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 10px}
+#ks-art .story p:last-child{margin:0}
+
+#ks-art .ksfaq__list{margin:8px 0 0;padding:0}
+#ks-art .ksfaq-item{border-top:1px solid var(--hairline)}#ks-art .ksfaq-item:last-child{border-bottom:1px solid var(--hairline)}
+#ks-art .ksfaq-q{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;padding:20px 4px;font-family:var(--fd)!important;font-weight:600;font-size:21px;line-height:1.3;color:var(--ink)!important}
+#ks-art .ksfaq-q::-webkit-details-marker{display:none}#ks-art .ksfaq-q:hover{color:var(--brick)!important}
+#ks-art .ksfaq-chev{flex:0 0 auto;width:9px;height:9px;margin:0 6px 4px 0;border-right:2px solid var(--taupe-soft);border-bottom:2px solid var(--taupe-soft);transform:rotate(45deg);transition:.22s}
+#ks-art .ksfaq-item[open] .ksfaq-chev{transform:rotate(225deg);border-color:var(--brick)}
+#ks-art .ksfaq-a{padding:0 4px 22px}#ks-art .ksfaq-a p{font-size:16px;line-height:1.7;color:var(--ink-2)!important;margin:0}
+
+#ks-art .cta{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:28px 30px;margin:34px 0;box-shadow:var(--shadow-card)}
+#ks-art .cta p{color:var(--ink-2)!important}#ks-art .cta p:last-child{margin:0}
+#ks-art .btn{display:inline-block!important;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:15.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:13px 26px!important;margin:6px 0 2px}
+#ks-art .btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .sources{margin:34px 0 0;padding:22px 24px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md)}
+#ks-art .sources h2{font-size:22px;margin:0 0 12px;padding:0;border:0}
+#ks-art .sources ol{margin:0;padding-left:20px}#ks-art .sources li{font-size:14px;line-height:1.6;color:var(--ink-2)!important;margin-bottom:8px}
+#ks-art .sources a{color:var(--brick);text-decoration:none;border-bottom:1px solid rgba(164,30,58,.3)}
+
+#ks-art .sign{font-family:var(--fd)!important;font-style:italic;font-size:21px;color:var(--ink)!important;margin-top:32px}
+#ks-art .sign .han{font-family:var(--fh)!important;font-style:normal;color:var(--brick)}
+#ks-art .tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+#ks-art .tags span{font-size:12.5px;color:var(--taupe)!important;background:var(--surface);border:1px solid var(--hairline-2);border-radius:var(--r-pill);padding:5px 13px}
+
+#ks-art .author-card{display:flex;gap:20px;align-items:flex-start;margin-top:40px;padding:26px 28px;background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg)}
+#ks-art .author-card img{width:88px;height:88px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .author-card>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .author-card>div{min-width:0}
+#ks-art .author-card .lbl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);margin:0 0 6px}
+#ks-art .author-card h3{font-family:var(--fd)!important;font-size:24px;margin:0 0 8px;color:var(--ink)!important}
+#ks-art .author-card p{font-size:14.5px;line-height:1.6;color:var(--ink-2)!important;margin:0 0 10px}
+#ks-art .author-card a{color:var(--brick);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(164,30,58,.35)}
+
+#ks-art .ok{color:#1E7A46!important;font-weight:700}
+#ks-art .bad{color:var(--brick)!important;font-weight:700;text-decoration:line-through}
+@media(max-width:900px){#ks-wrap{flex-direction:column;gap:0;padding:24px 16px 44px;overflow-x:hidden;align-items:stretch}#ks-art{width:100%;max-width:100%}#ks-side{position:static!important;top:auto;flex:1 1 auto;width:100%;order:2;margin-top:8px;padding-top:0}}
+@media(max-width:600px){#ks-art h1{font-size:29px}#ks-art h2{font-size:24px}#ks-art .author-card{flex-direction:column}}
+#ks-art .han{font-family:var(--fh)!important;white-space:nowrap;font-weight:600}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kitai-school.ru/article/yazykovoy-god-v-kitae-dlya-vzroslyh#article",
+      "headline": "Языковой год в Китае для взрослых: верхней границы нет, но после тридцати меняется другое",
+      "description": "Разбор вопроса о верхней возрастной границе на языковых программах в Китае. На платную программу её, как правило, не ставят: условием приёма служат документ об образовании и финансовая состоятельность, а не год рождения, поэтому поехать можно и в сорок, и в пятьдесят. Возраст упирается в одном месте — у стипендий, где рамки есть и они узкие. Отдельно разобрано, что меняется с каждым десятилетием: после тридцати работа, после сорока обязательства на родине, после пятидесяти чужие ожидания — и ни одно из трёх не прописано в правилах вуза. Показан состав учебной группы, различия в том, как учится взрослый, и признаки, по которым взрослому стоит выбирать программу вместо перечня университетов.",
+      "image": "assets/vz-hero.png",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {"@id": "https://kitai-school.ru/#yulia-goryaina"},
+      "publisher": {"@id": "https://kitai-school.ru/#org"},
+      "mainEntityOfPage": "https://kitai-school.ru/article/yazykovoy-god-v-kitae-dlya-vzroslyh",
+      "about": {
+        "@type": "Thing",
+        "name": "Языковые программы в Китае для взрослых"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kitai-school.ru/#yulia-goryaina",
+      "name": "Юлия Горяина",
+      "url": "https://kitai-school.ru/about",
+      "jobTitle": "Китаист, лингвокоуч, основатель Kitai School",
+      "worksFor": {"@id": "https://kitai-school.ru/#org"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Шаньдунский университет (山东大学)"},
+      "description": "Китаист и лингвокоуч, докторант Шаньдунского университета (山大), преподаватель МГУ ВШБ, более 20 лет практики. Основатель международной лицензированной онлайн-школы Kitai School.",
+      "image": "https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://kitai-school.ru/#org",
+      "name": "Kitai School",
+      "url": "https://kitai-school.ru",
+      "description": "Международная лицензированная онлайн-школа китайского языка: групповые и индивидуальные занятия, подготовка к HSK и HSKK.",
+      "sameAs": ["https://t.me/kitai_school"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://kitai-school.ru/article/yazykovoy-god-v-kitae-dlya-vzroslyh#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "Есть ли верхняя возрастная граница на языковых программах?", "acceptedAnswer": {"@type": "Answer", "text": "Как правило, нет. Это главное отличие языкового курса от ступеней высшего образования и от стипендий: он не привязан к возрасту поступающего. Нижняя граница при этом существует и составляет обычно шестнадцать лет."}},
+        {"@type": "Question", "name": "Можно ли поехать на языковой год в Китай в 50 лет?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Платные языковые программы верхнего возрастного предела, как правило, не устанавливают: смотрят на документ об образовании и финансовую состоятельность, а не на год рождения. Условие всё равно сверьте на странице приёма того вуза, куда собираетесь: отдельные программы оговорки делают."}},
+        {"@type": "Question", "name": "Дадут ли взрослому грант на языковой год?", "acceptedAnswer": {"@type": "Answer", "text": "Здесь ответ другой. Это единственное место, где возраст действительно решает: у стипендий рамка прописана, и верхний предел у большинства приходится на тридцать пять лет, у отдельных программ — на сорок пять. Условия конкретных стипендий разобраны в отдельной статье."}},
+        {"@type": "Question", "name": "С кем взрослый окажется в одной группе?", "acceptedAnswer": {"@type": "Answer", "text": "С людьми своего уровня языка. Группы набирают по входному тесту, а не по году рождения, поэтому в одной аудитории оказываются и студенты, и взрослые с работой. Большинство обычно моложе, но единственным взрослым вы вряд ли окажетесь."}},
+        {"@type": "Question", "name": "Можно ли совмещать языковой год с работой?", "acceptedAnswer": {"@type": "Answer", "text": "С удалённой — да, и это делают часто: занятия идут в первой или второй половине дня, и поток можно выбрать под свой график. Рассчитывать на подработку на месте не стоит: правила здесь жёстче, чем кажется, и разобраны они в отдельной статье."}},
+        {"@type": "Question", "name": "Какие вузы принимают взрослых?", "acceptedAnswer": {"@type": "Answer", "text": "Называть вузы поимённо я не буду: набор программ у каждого вуза свой и меняется, и готовый список успеет устареть раньше, чем вы по нему напишете. Смотрите на признаки: есть ли группы по уровню, есть ли вечерний поток, берут ли на один семестр и указан ли на странице приёма возрастной предел."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kitai-school.ru/article/yazykovoy-god-v-kitae-dlya-vzroslyh#breadcrumbs",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://kitai-school.ru"},
+        {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://kitai-school.ru/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Языковой год в Китае для взрослых: верхней границы нет, но после тридцати меняется другое", "item": "https://kitai-school.ru/article/yazykovoy-god-v-kitae-dlya-vzroslyh"}
+      ]
+    }
+  ]
+}
+</script>
+<div id="ks-wrap">
+<main id="ks-art">
+<article>
+<p class="eyebrow">Учёба в Китае</p>
+<h1>Языковой год в Китае для взрослых: <span class="italic">верхней границы нет, но после тридцати меняется другое</span></h1>
+
+<div class="byline">
+  <a href="https://kitai-school.ru/about" target="_blank" rel="noopener"><img src="https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg" alt="Юлия Горяина, основатель Kitai School"></a>
+  <div>
+    <div class="n">Юлия Горяина</div>
+    <div class="r">Китаист, докторант Шаньдунского университета (山大), основатель Kitai School</div>
+    <time datetime="2026-12-01">1 декабря 2026</time>
+  </div>
+</div>
+
+<figure class="ks-hero"><img src="assets/vz-hero.png" alt="Открытая дверь с надписью «платная программа» и рядом турникет с надписью «грант», у которого стоит ограничитель по возрасту" width="1200" height="630"></figure>
+
+<p class="lead">Вопрос обычно звучит как «не поздно ли мне». Отвечу сразу: <b>на платную языковую программу верхнюю возрастную границу, как правило, не ставят.</b> Учиться можно и в сорок, и в пятьдесят, и документы у вас попросят те же, что у двадцатилетнего.</p>
+
+<p>Возраст упирается ровно в одном месте — там, где появляются чужие деньги. Дальше разберу, где именно, и покажу, что в действительности меняется с каждым десятилетием: меняется не приём, а обстоятельства вокруг него.</p>
+
+<h2>Короткий ответ: <span class="italic">верхней границы нет</span></h2>
+
+<p>Языковая программа — не ступень образования, а курс. Поэтому к ней не применяют то, что применяют к бакалавриату и магистратуре, — ни конкурса аттестатов, ни возрастных рамок на поступление.</p>
+
+<p>Условия приёма устроены просто: документ об образовании, подтверждение финансовой состоятельности и, в части программ, входной тест на уровень языка. <b>Года рождения в этом перечне нет.</b></p>
+
+<p>Отсюда и ответ на вопрос про пятьдесят лет: да, можно. Я видела людей, которые уезжали в пятьдесят два и в пятьдесят шесть, и в их случае приёмная комиссия не задала про возраст ни одного вопроса.</p>
+
+<p><b>Оговорка здесь одна, и она важная.</b> «Как правило» означает именно то, что означает: отдельные программы оговорки делают, и проверять надо на странице приёма конкретного вуза, а не по нашей статье и не по чужому опыту.</p>
+
+<p>Делается это одним письмом. Спрашивать нужно прямо: есть ли у вас верхняя возрастная граница на этой программе. Ответ приходит обычно коротким, и половина сомнений снимается в тот же день.</p>
+
+<h2>Где возраст <span class="italic">всё-таки упирается</span></h2>
+
+<p>Три места, где решается вопрос с приёмом, устроены по-разному, и путать их дорого.</p>
+
+<table class="ks-tab ks-limits">
+  <caption>Где возраст влияет на приём, а где не влияет вовсе.</caption>
+  <thead><tr><th>Где</th><th>Что с возрастом</th><th>Что делать</th></tr></thead>
+  <tbody>
+    <tr class="key"><td><b>Платная языковая программа</b></td><td class="yes">верхней границы, как правило, нет</td><td>проверять на странице приёма</td></tr>
+    <tr><td><b>Грант на языковую программу</b></td><td class="no">рамка есть и она узкая</td><td>разобрано в отдельной статье</td></tr>
+    <tr><td><b>Виза и документы</b></td><td class="yes">возраст роли не играет</td><td>общие требования</td></tr>
+  </tbody>
+</table>
+
+<p><b>Выделенная строка — главная.</b> Платная программа возраст не проверяет, и именно она закрывает вопрос «можно ли вообще». Можно.</p>
+
+<p>Вторая строка — то, обо что спотыкаются по-настоящему. У стипендий на языковые программы возрастные рамки есть, и они узкие: после тридцати пяти большинство окон закрывается, отдельные программы тянутся дальше. Как эти рамки устроены и где смотреть условия: <a href="https://kitai-school.ru/article/granty-na-yazykovye-kursy-v-kitae-kakie-byvayut" target="_blank" rel="noopener">какие бывают гранты на языковые курсы</a>.</p>
+
+<p>Третья строка снимается сама. Учебная виза и пакет документов к возрасту не привязаны: справки, переводы и сроки у сорокалетнего и у двадцатилетнего совпадают полностью.</p>
+
+<p>Получается вот что. Человек приходит с вопросом про допуск, а упирается в деньги. Учиться ему можно в любом возрасте — не получится только учиться за чужой счёт.</p>
+
+<p>Это неприятный вывод, но он честнее расплывчатого «всё зависит от вуза». Зависит не от вуза, а от того, платите вы сами или просите стипендию.</p>
+
+<h2>Что меняется <span class="italic">после тридцати, сорока, пятидесяти</span></h2>
+
+<p>А вот здесь начинается то, о чём обычно не спрашивают, хотя спрашивать надо именно об этом. С каждым десятилетием меняется не приём, а то, во что поездка обходится.</p>
+
+<table class="ks-tab ks-dec">
+  <caption>Что в действительности меняется с возрастом и что с этим делать.</caption>
+  <thead><tr><th>Возраст</th><th>Что меняется на самом деле</th><th>Что с этим делать</th></tr></thead>
+  <tbody>
+    <tr><td><b>До тридцати</b></td><td>почти ничего: группы те же, темп тот же</td><td>решать, ехать ли сейчас или после диплома</td></tr>
+    <tr><td><b>После тридцати</b></td><td>появляется работа, которую нельзя бросить на год</td><td>считать, что дороже: пауза или медленный темп дома</td></tr>
+    <tr><td><b>После сорока</b></td><td>добавляются семья и обязательства на родине</td><td>смотреть на семестровые и короткие форматы</td></tr>
+    <tr class="key"><td><b>После пятидесяти</b></td><td>меняется не допуск, а ожидания окружающих</td><td>выбирать группу по уровню, а не по возрасту</td></tr>
+  </tbody>
+</table>
+
+<p><b>До тридцати не меняется почти ничего.</b> Группы те же, темп тот же, и единственный настоящий вопрос — ехать сейчас или после диплома.</p>
+
+<p>После тридцати во второй колонке появляется работа, и вместе с ней арифметика, которой раньше не было: что обойдётся дороже — пауза в карьере или медленный темп занятий дома.</p>
+
+<p>После сорока к работе добавляются семья и обязательства на родине, и тут чаще выигрывает не год, а семестр. После пятидесяти меняется совсем другое: не допуск и не условия, а ожидания окружающих.</p>
+
+<p>Полезно заметить, чего в этой таблице нет. Ни в одной строке не стоит ни отказ в приёме, ни дополнительное требование к документам, ни особая программа «для тех, кто старше»: условия поступления одинаковы для всех четырёх десятилетий. Меняется только то, что остаётся у вас за спиной, — работа, семья и чужое мнение. Разделять это полезно: первое выясняется письмом в вуз, второе — разговором дома.</p>
+
+<figure class="ks-fig"><img src="assets/vz-info.png" alt="Четыре десятилетия в ряд: что меняется после тридцати, сорока и пятидесяти, и строка «допуск», которая не меняется нигде" width="1200" height="520"><figcaption>Строка «допуск» не меняется ни в одном десятилетии — меняется всё остальное.</figcaption></figure>
+
+<p>Последнюю строку я вынесла бы отдельно, если бы могла. «В вашем возрасте» — это фраза, которую взрослые слышат от родных, а не от приёмной комиссии. В правилах вуза её нет.</p>
+
+<p>Обратите внимание, что ни одно из трёх препятствий не связано с языком и не связано с приёмом. Все три — про обстоятельства, и все три решаются выбором формата, а не отказом от затеи.</p>
+
+<h2>С кем вы окажетесь <span class="italic">в одной группе</span></h2>
+
+<p>Это второй по частоте страх после возрастной границы, и он звучит так: «я буду единственным взрослым среди студентов». Разберу, как группы набирают на самом деле.</p>
+
+<p><b>Главный принцип один: по уровню языка, а не по году рождения.</b> Входной тест определяет, в какую группу вы попадёте, и в одной аудитории оказываются люди с очень разным возрастом и очень похожим китайским.</p>
+
+<table class="ks-tab ks-group">
+  <caption>Кто обычно оказывается в языковой группе.</caption>
+  <thead><tr><th>Кто бывает</th><th>Что это значит для вас</th></tr></thead>
+  <tbody>
+    <tr><td><b>Студенты двадцати с небольшим</b></td><td>их обычно большинство, и темп занятий ориентирован на них</td></tr>
+    <tr><td><b>Взрослые с работой</b></td><td>приезжают чаще на семестр, чем на год, и выбирают поток по времени</td></tr>
+    <tr><td><b>Те, кому язык нужен для дела</b></td><td>самая мотивированная часть группы, и возраст тут вразнобой</td></tr>
+    <tr><td><b>Люди старше пятидесяти</b></td><td>встречаются реже, но в группах по уровню это никого не удивляет</td></tr>
+  </tbody>
+</table>
+
+<p>Большинство в группе обычно моложе вас — это правда. Единственным взрослым вы при этом вряд ли окажетесь: взрослых на языковых программах много, просто они не попадают в кадр на картинках вузов.</p>
+
+<p>Что стоит выяснить заранее — по какому принципу вас определят в группу. Принципов всего два, и второй для взрослого хуже: он приводит в одну аудиторию людей с очень разным китайским.</p>
+
+<p>Как устроено само занятие в группе и чем оно отличается от индивидуального, разобрано отдельно: <a href="https://kitai-school.ru/article/gruppovye-zanyatiya-po-kitayskomu-yazyku-kak-ustroen-urok" target="_blank" rel="noopener">как устроен урок в группе</a>. Если занятия в группе вас смущают в принципе, есть и другой путь: <a href="https://kitai-school.ru/article/onlajn-repetitor-po-kitajskomu-yazyku-chem-on-otlichaetsya" target="_blank" rel="noopener">чем отличаются занятия с репетитором</a>.</p>
+
+<div class="story">
+  <b>Из личного опыта</b>
+  <p>Самое частое письмо на эту тему начинается с извинения. «Мне сорок два, наверное, уже поздно» — и дальше вопрос, который человек задаёт так, будто заранее знает ответ.</p>
+  <p>Один из таких разговоров я помню дословно. Мужчина занимался со мной полтора года, дошёл до уверенного среднего уровня и всё это время откладывал поездку, потому что был уверен: на языковую программу его не возьмут по возрасту.</p>
+  <p><b>Мы просто написали в приёмную комиссию.</b> Ответ пришёл на следующий день и состоял из одной строки: верхней границы для этой программы нет, присылайте документы.</p>
+  <p>Полтора года он разбирался с вопросом, который решался одним письмом. И остановило его не правило, а догадка о правиле.</p>
+  <p>Дальше началось настоящее препятствие, и оно не имело отношения к приёму. У него была работа, которую нельзя бросить на год, и двое детей школьного возраста.</p>
+  <p>Мы считали два варианта на листе: уехать на год целиком или взять один семестр. Семестр проигрывал по языку и выигрывал по всему остальному, и он выбрал семестр.</p>
+  <p><b>А вот чего я не ожидала</b> — так это разговора про группу. Он всерьёз боялся оказаться единственным взрослым среди двадцатилетних и выглядеть смешно.</p>
+  <p>В его группе из четырнадцати человек взрослых оказалось четверо. Группы набирают по уровню, а не по году рождения, и об этом он мне написал отдельно, уже из Китая.</p>
+  <p>Вторая история короче и обиднее. Женщина сорока восьми лет хотела именно грант — и тут отказ был настоящим: рамка по возрасту у стипендий есть, и она её не проходила.</p>
+  <p>Платная программа ей была открыта, но платить она не планировала, и на этом разговор закончился. Я не считаю это неудачей: честный ответ про деньги лучше полугода ожидания.</p>
+</div>
+
+<h2>Чем взрослый <span class="italic">учится иначе</span></h2>
+
+<p>Фраза «взрослым учить язык труднее» слишком общая, чтобы быть полезной. По моей практике взрослый учится не хуже, а иначе — и различий четыре.</p>
+
+<ul class="ks-list">
+  <li><b>Быстрее понимает структуру.</b> грамматику видно как систему, а не как набор правил.</li>
+  <li><b>Лучше держит дисциплину.</b> взрослый приходит на занятия сам, без напоминаний.</li>
+  <li><b>Медленнее привыкает к слуху.</b> это не про способности, а про количество часов слушания.</li>
+  <li><b>Сильнее боится ошибиться.</b> главный тормоз в разговоре, и он снимается практикой.</li>
+</ul>
+
+<p><b>Первые два пункта — ваше преимущество, и оно существенное.</b> Взрослый видит грамматику как систему и не бросает занятия на третьей неделе, потому что пришёл сам, а не потому что отправили.</p>
+
+<p>Третий пункт — настоящее ограничение, но не то, которое обычно имеют в виду. Привыкание к беглой речи зависит от количества часов слушания, а не от способностей, и часы эти набираются одинаково в любом возрасте — просто их надо набрать.</p>
+
+<p>Четвёртый пункт я считаю главным. <b>Страх ошибиться тормозит взрослых сильнее всего остального</b> — сильнее возраста, сильнее памяти, сильнее нехватки времени. Он снимается практикой, и ничем другим.</p>
+
+<p>Отдельно скажу про память, потому что про неё спрашивают чаще всего. Иероглифы запоминаются не памятью, а повторением по расписанию, и взрослый обычно соблюдает расписание лучше двадцатилетнего.</p>
+
+<p>Что в китайском действительно трудно, а что только кажется трудным: <a href="https://kitai-school.ru/article/slojno-li-uchit-kitayskiy-s-nulya" target="_blank" rel="noopener">насколько труден китайский с нуля</a>. Сколько времени занимает путь по уровням: <a href="https://kitai-school.ru/article/za-skolko-mojno-vyuchit-kitayskiy-yazyk-s-nulya" target="_blank" rel="noopener">сроки по уровням</a>.</p>
+
+<h2>Как совмещают <span class="italic">с работой и семьёй</span></h2>
+
+<p>Это настоящее препятствие взрослого, и решается оно организационно. Четыре вещи, которые делают те, у кого получилось.</p>
+
+<ul class="ks-list">
+  <li><b>Выбрать поток по времени, а не по названию.</b> утренние и вечерние занятия идут по одной программе, но по разному графику.</li>
+  <li><b>Взять семестр вместо года.</b> короткий формат проще объяснить и на работе, и дома.</li>
+  <li><b>Договориться о графике до отъезда, а не после.</b> удалённая работа ломается не о язык, а о разницу во времени.</li>
+  <li><b>Не рассчитывать на заработок на месте.</b> у учебной визы свои правила, и они разобраны в отдельной статье.</li>
+</ul>
+
+<p><b>Про поток скажу подробнее.</b> Программа у обоих потоков одна, а вашему графику они подходят по-разному: если вы работаете удалённо на другом часовом поясе, выбор времени занятий решает всё.</p>
+
+<p>Семестр вместо года — самое частое решение после тридцати пяти. По языку он проигрывает, зато отпуск на полгода согласовать реальнее, чем на год, и возвращение выходит мягче.</p>
+
+<p>Про деньги на месте скажу прямо: закрывать ими учёбу не выйдет, и причина здесь правовая, а не организационная. Что именно разрешено студенту: <a href="https://kitai-school.ru/article/mozhno-li-studentam-rabotat-v-kitae" target="_blank" rel="noopener">что разрешено студенту по учебной визе</a>.</p>
+
+<p>И последний вариант, о котором забывают: если уехать не получается совсем, язык учится дистанционно до уровня, с которым потом едут не новичком. Какие форматы существуют: <a href="https://kitai-school.ru/article/distancionnoe-obuchenie-v-kitae-chto-realno-dostupno" target="_blank" rel="noopener">дистанционные программы</a>.</p>
+
+<h2>Что проверить <span class="italic">при выборе программы</span></h2>
+
+<p>Перечня вузов для взрослых я не приведу: состав программ пересматривают каждый набор, и к моменту вашей заявки такой список уже вводил бы в заблуждение. Вместо списка — четыре признака, которые проверяются письмом.</p>
+
+<ul class="ks-list">
+  <li><b>Как набирают группы.</b> по уровню после теста или по очереди заявок: второе для взрослого хуже.</li>
+  <li><b>Есть ли вечерние и дневные потоки.</b> это решает, получится ли совмещать с удалённой работой.</li>
+  <li><b>Сколько часов в неделю.</b> число пар, а не слово «интенсив».</li>
+  <li><b>Можно ли уехать на семестр, а не на год.</b> для взрослого короткий формат часто разумнее.</li>
+</ul>
+
+<p><b>Первый признак самый важный.</b> Распределение по очереди вместо теста посадит рядом людей с разным китайским — и это испортит семестр надёжнее любого возраста.</p>
+
+<p>Второй и четвёртый признаки — это ровно то, что отличает программу, удобную взрослому, от программы, удобной студенту. Вечерний поток и возможность приехать на семестр стоят дороже красивых слов на странице приёма.</p>
+
+<p>Третий признак про честность: просите число пар в неделю. Слово «интенсив» ничего не значит, а число значит, и по нему сразу видно, получится ли совмещать.</p>
+
+<p>Как устроены сами форматы языковых курсов и чем они различаются между собой: <a href="https://kitai-school.ru/article/yazykovye-kursy-v-kitae-kakie-byvayut" target="_blank" rel="noopener">три формата языковых курсов</a>. Когда и как подают документы: <a href="https://kitai-school.ru/article/kak-postupit-na-yazykovye-kursy-v-kitaj-kalendar-podachi" target="_blank" rel="noopener">календарь подачи документов</a>. Из чего складывается стоимость года: <a href="https://kitai-school.ru/article/skolko-stoit-uchyoba-v-kitae" target="_blank" rel="noopener">из чего складывается стоимость</a>.</p>
+
+<h2>Что останавливает взрослых <span class="italic">чаще возраста</span></h2>
+
+<p>Напоследок назову то, что по моим наблюдениям мешает сильнее всего. Ни одного пункта про год рождения в этом списке не будет.</p>
+
+<p><b>Догадка о правиле.</b> Человек решает за приёмную комиссию, что его не возьмут, и не пишет письмо. Это самая дорогая ошибка из всех: она стоит не денег, а лет.</p>
+
+<p><b>Ожидание удобного момента.</b> После тридцати удобного момента не бывает: работа и обязательства никуда не исчезнут сами. Вопрос не в том, когда станет легко, а в том, какой формат вы выдержите сейчас.</p>
+
+<p><b>Попытка взять год, когда реально влезает семестр.</b> Из этого выходит отмена всей затеи вместо укороченной версии, которая была бы вполне рабочей.</p>
+
+<p><b>И отъезд с нуля.</b> Это не про возраст, но взрослого бьёт больнее: времени на месте у вас меньше, чем у студента, и тратить первый семестр на алфавит просто жалко.</p>
+
+<p>Обратите внимание, что ни один из четырёх пунктов вуз за вас не закроет. Все четыре решаются до подачи заявки: написать письмо, выбрать формат под свои обстоятельства, согласовать сроки с работой и подтянуть язык дома. Возраст в этом перечне не участвует нигде.</p>
+
+<p>Если из всего текста останется одна мысль, пусть будет такая: <b>возраст не закрывает дорогу, а меняет формат.</b> Хотите посчитать свой вариант — <a href="#popup:zayavka">запишитесь на пробный урок</a>: посмотрим ваш уровень и прикинем, с чем реально уезжать через год занятий.</p>
+
+<h2>Частые вопросы <span class="italic">(FAQ)</span></h2>
+
+<div class="ksfaq">
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Есть ли верхняя возрастная граница на языковых программах?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Как правило, нет. Это главное отличие языкового курса от ступеней высшего образования и от стипендий: он не привязан к возрасту поступающего. Нижняя граница при этом существует и составляет обычно шестнадцать лет.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Можно ли поехать на языковой год в Китай в 50 лет?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Да. Платные языковые программы верхнего возрастного предела, как правило, не устанавливают: смотрят на документ об образовании и финансовую состоятельность, а не на год рождения. Условие всё равно сверьте на странице приёма того вуза, куда собираетесь: отдельные программы оговорки делают.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Дадут ли взрослому грант на языковой год?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Здесь ответ другой. Это единственное место, где возраст действительно решает: у стипендий рамка прописана, и верхний предел у большинства приходится на тридцать пять лет, у отдельных программ — на сорок пять. Условия конкретных стипендий разобраны в отдельной статье.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>С кем взрослый окажется в одной группе?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>С людьми своего уровня языка. Группы набирают по входному тесту, а не по году рождения, поэтому в одной аудитории оказываются и студенты, и взрослые с работой. Большинство обычно моложе, но единственным взрослым вы вряд ли окажетесь.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Можно ли совмещать языковой год с работой?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>С удалённой — да, и это делают часто: занятия идут в первой или второй половине дня, и поток можно выбрать под свой график. Рассчитывать на подработку на месте не стоит: правила здесь жёстче, чем кажется, и разобраны они в отдельной статье.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Какие вузы принимают взрослых?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Называть вузы поимённо я не буду: набор программ у каждого вуза свой и меняется, и готовый список успеет устареть раньше, чем вы по нему напишете. Смотрите на признаки: есть ли группы по уровню, есть ли вечерний поток, берут ли на один семестр и указан ли на странице приёма возрастной предел.</p></div>
+  </details>
+</div>
+
+<h2>Источники</h2>
+
+<ul class="ks-list ks-src">
+  <li><b>Условия приёма на языковые программы, опубликованные вузами</b> — перечень требований, в котором возраст не фигурирует.</li>
+  <li><b>Условия стипендий на языковые программы</b> — единственное место, где возрастные рамки прописаны; разобраны в отдельной статье.</li>
+  <li><b>Практика Kitai School</b> — наши взрослые студенты, их поездки и письма, которыми мы вместе выясняли условия приёма.</li>
+  <li><b>Формулировка «как правило»</b> стоит здесь намеренно: отдельные программы оговорки делают, и условие надо проверять на странице приёма в год подачи.</li>
+  <li><b>Перечня вузов, которые принимают взрослых, не привожу</b> — состав программ пересматривают каждый набор; признаки для самостоятельной проверки приведены выше.</li>
+  <li><b>Правовая сторона работы по учебной визе</b> разобрана отдельно и здесь намеренно не повторяется.</li>
+</ul>
+
+<p class="ks-end">Начинать никогда не поздно! <span class="han">学无止境</span>！</p>
+
+</article>
+<aside id="ks-side">
+  <div class="side-card">
+    <div class="side-h">Разделы</div>
+    <a class="side-link" href="https://kitai-school.ru/onlayn-kursy-kitayskogo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Онлайн-курсы</a>
+    <a class="side-link" href="https://kitai-school.ru/hsk-exam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>Экзамены HSK</a>
+    <a class="side-link" href="https://kitai-school.ru/kitayskiy-dlya-detey" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M8.5 15a4 4 0 0 0 7 0"/></svg>Китайский детям</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-indiv" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>Индивидуально</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-university" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>Учёба в Китае</a>
+    <p class="side-note">Учиться можно в любом возрасте. Возраст упирается там, где появляются чужие деньги</p>
+    <a class="side-btn" href="#popup:zayavka">Пробный урок →</a>
+  </div>
+</aside>
+</main>
+<script>
+/* Kitai School — sticky-сайдбар (как на «Сроки», но самовосстанавливающийся):
+   снимаем overflow/transform/filter у ВСЕХ предков (до <html>), которые ломают
+   position:sticky. Повторяем несколько раз, т.к. Tilda применяет стили после
+   загрузки. Работает только на ПК; на мобиле сайдбар обычный. */
+(function(){
+  function fix(){
+    if (window.innerWidth <= 900) return;
+    var side = document.getElementById('ks-side'); if (!side) return;
+    var el = side.parentElement;
+    while (el) {
+      var s = getComputedStyle(el);
+      if (/(auto|hidden|scroll|clip)/.test(s.overflow + s.overflowX + s.overflowY)) {
+        el.style.setProperty('overflow','visible','important');
+        el.style.setProperty('overflow-x','visible','important');
+        el.style.setProperty('overflow-y','visible','important');
+      }
+      if (s.transform !== 'none') el.style.setProperty('transform','none','important');
+      if (s.filter !== 'none') el.style.setProperty('filter','none','important');
+      if (s.perspective !== 'none') el.style.setProperty('perspective','none','important');
+      el = el.parentElement;
+    }
+  }
+  fix();
+  document.addEventListener('DOMContentLoaded', fix);
+  window.addEventListener('load', fix);
+  [150,500,1200,2500].forEach(function(t){ setTimeout(fix, t); });
+  window.addEventListener('resize', fix);
+})();
+</script>
+</div>
