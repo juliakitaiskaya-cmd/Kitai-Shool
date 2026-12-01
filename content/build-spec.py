@@ -10,8 +10,8 @@ OUT = "granty-po-specialnostyam-v-kitae.html"
 SLUG = "granty-po-specialnostyam-v-kitae"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/spec-hero.png"
-FIG = "assets/spec-info.png"
+HERO = "https://static.tildacdn.com/tila6565-3865-4534-b339-626432613037/spec-hero.png"
+FIG = "https://static.tildacdn.com/tila3931-3862-4133-a264-336162393162/spec-info.png"
 HERO_ALT = ("Шесть запросов «грант на медицину, стоматологию, экономику, "
             "дизайн, спорт и энергетические материалы» слева и один общий "
             "ответ справа: грант дают на ступень в конкретном вузе")
