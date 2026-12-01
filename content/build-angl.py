@@ -10,8 +10,8 @@ OUT = "kursy-anglijskogo-yazyka-v-kitae.html"
 SLUG = "kursy-anglijskogo-yazyka-v-kitae"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/an-hero.png"
-FIG = "assets/an-info.png"
+HERO = "https://static.tildacdn.com/tila3866-6265-4132-a435-373765623066/an-hero.png"
+FIG = "https://static.tildacdn.com/tila6638-3739-4936-a338-633739343434/an-info.png"
 HERO_ALT = ("Два билета в Китай: на билете «китайский» штамп «среда включена», "
             "на билете «английский» штамп «среда не включена»")
 FIG_ALT = ("Матрица из четырёх признаков языковой поездки: что совпадает "
