@@ -1,0 +1,448 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&display=swap');
+
+#ks-wrap{
+  --brick:#A41E3A;--brick-deep:#841630;--brick-soft:#F7E6EB;
+  --ink:#2C2420;--ink-2:#5A4F45;--taupe:#8B7D6B;--taupe-soft:#B8AC9C;
+  --cream:#FAF7F2;--cream-2:#F3EDE3;--surface:#FFFFFF;--highlight:#FCF6E2;
+  --hairline:#EAE3D8;--hairline-2:#DED5C6;--shadow-card:0 2px 14px rgba(44,36,32,.06);
+  --r-sm:12px;--r-md:16px;--r-lg:22px;--r-btn:14px;--r-pill:999px;
+  --fd:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --fs:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --fh:'Noto Serif SC','Songti SC','SimSun',serif;
+  max-width:1120px;margin:0 auto;padding:28px 22px 48px;
+  display:flex;gap:44px;align-items:flex-start;background:var(--cream);
+  font-family:var(--fs)!important;color:var(--ink-2);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;
+}
+#ks-wrap *{box-sizing:border-box}
+#ks-art{flex:1 1 auto;min-width:0}
+#ks-side{flex:0 0 300px;align-self:flex-start;height:fit-content;position:sticky!important;top:90px;padding-top:12px}
+#ks-side .side-card{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);padding:20px 22px;margin-bottom:18px;box-shadow:var(--shadow-card)}
+#ks-side .side-h{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe)!important;margin:0 0 12px}
+#ks-side .side-note{font-family:var(--fs)!important;font-size:13px;line-height:1.45;color:var(--taupe)!important;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--hairline)}
+#ks-side .side-link{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--hairline);color:var(--ink)!important;text-decoration:none;font-family:var(--fs)!important;font-size:14.5px;font-weight:500}
+#ks-side .side-link:last-of-type{border-bottom:0}
+#ks-side .side-link:hover{color:var(--brick)!important}
+#ks-side .side-link svg{flex:0 0 auto;width:15px;height:15px;color:var(--brick)}
+#ks-side .side-btn{display:block!important;text-align:center;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:14.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:12px 18px!important;margin-top:14px}
+#ks-side .side-btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .crumbs{font-size:13px;color:var(--taupe);margin-bottom:26px}
+#ks-art .crumbs a{color:var(--taupe);text-decoration:none}#ks-art .crumbs a:hover{color:var(--brick)}
+#ks-art .eyebrow{font-family:var(--fs)!important;font-size:12.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 12px}
+#ks-art h1{font-family:var(--fd)!important;font-weight:600;font-size:44px;line-height:1.1;letter-spacing:-.01em;color:var(--ink)!important;margin:0 0 20px}
+#ks-art h2{font-family:var(--fd)!important;font-weight:600;font-size:33px;line-height:1.14;color:var(--ink)!important;margin:52px 0 16px;padding-top:30px;border-top:1px solid var(--hairline)}
+#ks-art h3{font-family:var(--fd)!important;font-weight:600;font-size:23px;line-height:1.22;color:var(--ink)!important;margin:30px 0 8px}
+#ks-art .italic{font-style:italic!important;font-weight:600;color:var(--brick)!important}
+#ks-art p{font-family:var(--fs)!important;margin:0 0 16px;color:var(--ink-2)}
+#ks-art a{color:var(--brick)}
+#ks-art .passport{font-size:19px;line-height:1.55;color:var(--ink)!important}
+#ks-art .hanline{font-family:var(--fh)!important;color:var(--brick);font-weight:500}
+#ks-art .ks-hero{margin:6px 0 8px}
+#ks-art .ks-hero img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig{margin:30px 0}
+#ks-art figure.ks-fig img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig figcaption{font-size:13.5px;line-height:1.5;color:var(--taupe)!important;margin:12px 0 0;text-align:center}
+
+#ks-art .byline{display:flex;align-items:center;gap:14px;margin:0 0 30px;padding:14px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+#ks-art .byline img{width:52px;height:52px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .byline>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .byline>div{min-width:0}
+#ks-art .byline .n{font-weight:600;color:var(--ink)!important;font-size:15.5px}
+#ks-art .byline .r{font-size:13px;color:var(--taupe)!important;line-height:1.4}
+#ks-art .byline time{font-size:13px;color:var(--taupe)!important}
+
+#ks-art .tldr{background:var(--brick-soft);border-left:4px solid var(--brick);padding:20px 24px;margin:28px 0;border-radius:0 var(--r-md) var(--r-md) 0}
+#ks-art .tldr>b{display:block;font-family:var(--fs)!important;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin-bottom:8px}
+#ks-art .tldr p{margin:0;color:var(--ink)!important}
+#ks-art .tldr p b{font-weight:700;color:var(--ink)!important}
+
+#ks-art .ks-quote{margin:24px 0;padding:20px 24px;background:var(--surface);border:1px solid var(--hairline);border-left:4px solid var(--brick);border-radius:0 var(--r-md) var(--r-md) 0;font-family:var(--fd)!important;font-size:22px;line-height:1.35;color:var(--ink)!important}
+#ks-art .ks-quote p{margin:0 0 10px;font-family:var(--fd)!important;color:var(--ink)!important}
+#ks-art .ks-quote cite{display:block;font-family:var(--fs)!important;font-style:normal;font-size:13.5px;color:var(--taupe)!important}
+
+#ks-art .table-wrap{overflow-x:auto;margin:20px 0}
+#ks-art table{border-collapse:separate;border-spacing:0;width:100%;font-size:15.5px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+#ks-art caption{text-align:left;font-family:var(--fs)!important;font-size:13.5px;color:var(--taupe)!important;margin-bottom:10px;line-height:1.45}
+#ks-art th,#ks-art td{border-bottom:1px solid var(--hairline);padding:11px 15px;text-align:left;vertical-align:top}
+#ks-art thead th{background:var(--cream-2);color:var(--ink)!important;font-weight:600;font-size:13px;border-bottom:1px solid var(--hairline-2)}
+#ks-art thead th:first-child{border-top-left-radius:var(--r-md)}#ks-art thead th:last-child{border-top-right-radius:var(--r-md)}
+#ks-art tbody tr:last-child td{border-bottom:0}
+#ks-art tbody tr:last-child td:first-child{border-bottom-left-radius:var(--r-md)}#ks-art tbody tr:last-child td:last-child{border-bottom-right-radius:var(--r-md)}
+#ks-art tbody td:first-child{font-weight:600;color:var(--ink)!important}
+#ks-art .han-cell{font-family:var(--fh)!important;font-size:19px;color:var(--brick)!important;font-weight:700}
+#ks-art .note{font-size:14.5px;line-height:1.55;color:var(--ink-2)!important;background:var(--highlight);border:1px solid var(--hairline);border-radius:var(--r-sm);padding:14px 18px;margin:18px 0}
+#ks-art .han-big{font-family:var(--fh)!important;color:var(--brick)!important;font-weight:700}
+
+#ks-art .story{background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:24px 28px;margin:28px 0}
+#ks-art .story .lbl{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 10px}
+#ks-art .story p:last-child{margin:0}
+
+#ks-art .ksfaq__list{margin:8px 0 0;padding:0}
+#ks-art .ksfaq-item{border-top:1px solid var(--hairline)}#ks-art .ksfaq-item:last-child{border-bottom:1px solid var(--hairline)}
+#ks-art .ksfaq-q{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;padding:20px 4px;font-family:var(--fd)!important;font-weight:600;font-size:21px;line-height:1.3;color:var(--ink)!important}
+#ks-art .ksfaq-q::-webkit-details-marker{display:none}#ks-art .ksfaq-q:hover{color:var(--brick)!important}
+#ks-art .ksfaq-chev{flex:0 0 auto;width:9px;height:9px;margin:0 6px 4px 0;border-right:2px solid var(--taupe-soft);border-bottom:2px solid var(--taupe-soft);transform:rotate(45deg);transition:.22s}
+#ks-art .ksfaq-item[open] .ksfaq-chev{transform:rotate(225deg);border-color:var(--brick)}
+#ks-art .ksfaq-a{padding:0 4px 22px}#ks-art .ksfaq-a p{font-size:16px;line-height:1.7;color:var(--ink-2)!important;margin:0}
+
+#ks-art .cta{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:28px 30px;margin:34px 0;box-shadow:var(--shadow-card)}
+#ks-art .cta p{color:var(--ink-2)!important}#ks-art .cta p:last-child{margin:0}
+#ks-art .btn{display:inline-block!important;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:15.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:13px 26px!important;margin:6px 0 2px}
+#ks-art .btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .sources{margin:34px 0 0;padding:22px 24px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md)}
+#ks-art .sources h2{font-size:22px;margin:0 0 12px;padding:0;border:0}
+#ks-art .sources ol{margin:0;padding-left:20px}#ks-art .sources li{font-size:14px;line-height:1.6;color:var(--ink-2)!important;margin-bottom:8px}
+#ks-art .sources a{color:var(--brick);text-decoration:none;border-bottom:1px solid rgba(164,30,58,.3)}
+
+#ks-art .sign{font-family:var(--fd)!important;font-style:italic;font-size:21px;color:var(--ink)!important;margin-top:32px}
+#ks-art .sign .han{font-family:var(--fh)!important;font-style:normal;color:var(--brick)}
+#ks-art .tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+#ks-art .tags span{font-size:12.5px;color:var(--taupe)!important;background:var(--surface);border:1px solid var(--hairline-2);border-radius:var(--r-pill);padding:5px 13px}
+
+#ks-art .author-card{display:flex;gap:20px;align-items:flex-start;margin-top:40px;padding:26px 28px;background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg)}
+#ks-art .author-card img{width:88px;height:88px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .author-card>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .author-card>div{min-width:0}
+#ks-art .author-card .lbl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);margin:0 0 6px}
+#ks-art .author-card h3{font-family:var(--fd)!important;font-size:24px;margin:0 0 8px;color:var(--ink)!important}
+#ks-art .author-card p{font-size:14.5px;line-height:1.6;color:var(--ink-2)!important;margin:0 0 10px}
+#ks-art .author-card a{color:var(--brick);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(164,30,58,.35)}
+
+#ks-art .ok{color:#1E7A46!important;font-weight:700}
+#ks-art .bad{color:var(--brick)!important;font-weight:700;text-decoration:line-through}
+@media(max-width:900px){#ks-wrap{flex-direction:column;gap:0;padding:24px 16px 44px;overflow-x:hidden;align-items:stretch}#ks-art{width:100%;max-width:100%}#ks-side{position:static!important;top:auto;flex:1 1 auto;width:100%;order:2;margin-top:8px;padding-top:0}}
+@media(max-width:600px){#ks-art h1{font-size:29px}#ks-art h2{font-size:24px}#ks-art .author-card{flex-direction:column}}
+#ks-art .han{font-family:var(--fh)!important;white-space:nowrap;font-weight:600}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kitai-school.ru/article/yazykovoy-god-v-kitae#article",
+      "headline": "Языковой год в Китае: что он даёт, до какого уровня доводит и куда ведёт дальше",
+      "description": "Разбор того, что даёт языковой год в китайском университете и куда он ведёт дальше. Главное, чего о нём обычно не знают: сам по себе он никуда не переводит — языковая программа и бакалавриат это разные наборы, и заявку на следующую ступень подают отдельно, с сертификатом об уровне языка, а не со справкой об окончании курсов. Отдельно разобрано, до какого уровня доводит год с разного старта: с нуля это примерно третий уровень, с третьего — четвёртый и ближе к пятому, а шестой за один год с нуля не берут. Показано, кому программа подходит, на каком языке идут занятия и по каким четырём признакам выбирать программу вместо списка университетов. Календарь подачи, визовые вопросы и стоимость вынесены в отдельные статьи.",
+      "image": "assets/yg-hero.png",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {"@id": "https://kitai-school.ru/#yulia-goryaina"},
+      "publisher": {"@id": "https://kitai-school.ru/#org"},
+      "mainEntityOfPage": "https://kitai-school.ru/article/yazykovoy-god-v-kitae",
+      "about": {
+        "@type": "Thing",
+        "name": "Языковой год в китайском университете"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kitai-school.ru/#yulia-goryaina",
+      "name": "Юлия Горяина",
+      "url": "https://kitai-school.ru/about",
+      "jobTitle": "Китаист, лингвокоуч, основатель Kitai School",
+      "worksFor": {"@id": "https://kitai-school.ru/#org"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Шаньдунский университет (山东大学)"},
+      "description": "Китаист и лингвокоуч, докторант Шаньдунского университета (山大), преподаватель МГУ ВШБ, более 20 лет практики. Основатель международной лицензированной онлайн-школы Kitai School.",
+      "image": "https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://kitai-school.ru/#org",
+      "name": "Kitai School",
+      "url": "https://kitai-school.ru",
+      "description": "Международная лицензированная онлайн-школа китайского языка: групповые и индивидуальные занятия, подготовка к HSK и HSKK.",
+      "sameAs": ["https://t.me/kitai_school"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://kitai-school.ru/article/yazykovoy-god-v-kitae#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "Можно ли после языкового года поступить на бакалавриат?", "acceptedAnswer": {"@type": "Answer", "text": "Можно, но не автоматически. Языковая программа и бакалавриат — разные наборы: по итогам курсов вас никуда не переводят, заявку вы подаёте отдельно и на общих основаниях. Нужен сертификат нужного уровня, а не справка о том, что вы отучились год."}},
+        {"@type": "Question", "name": "До какого уровня доводит языковой год?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от того, с чего вы начинаете. С нуля за год обычно доходят примерно до третьего уровня — это уверенное бытовое общение. С третьего приходят к четвёртому, у упорных — ближе к пятому. Это типичная картина, а не обещание: многое решают нагрузка и регулярность."}},
+        {"@type": "Question", "name": "Реально ли подготовиться к шестому уровню за языковой год?", "acceptedAnswer": {"@type": "Answer", "text": "С нуля — нет, на это уходят годы. С четвёртого уровня за год реалистично выйти на пятый, а шестой с такого старта берут редко. Если шестой нужен именно к дате, считайте не от продолжительности программы, а от своего текущего уровня."}},
+        {"@type": "Question", "name": "На каком языке идут занятия на языковом году?", "acceptedAnswer": {"@type": "Answer", "text": "На китайском — с самого начала и в группах любого уровня. Объяснения на английском встречаются на начальных ступенях у части программ, но правилом это не является, и рассчитывать на них не стоит."}},
+        {"@type": "Question", "name": "При каких университетах есть языковой год?", "acceptedAnswer": {"@type": "Answer", "text": "Перечня я не приведу: он меняется от набора к набору, и прошлогодний список уводит в сторону. Вместо списка в статье четыре признака, по которым сильная программа отличается от слабой, — их можно проверить на странице приёма любого вуза за вечер."}},
+        {"@type": "Question", "name": "Дают ли диплом за курсы на три месяца?", "acceptedAnswer": {"@type": "Answer", "text": "Диплома о высшем образовании языковые программы не дают вовсе — ни за три месяца, ни за год. По итогам выдают сертификат об окончании курсов: он подтверждает, что вы отучились, но не заменяет сертификат об уровне языка."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kitai-school.ru/article/yazykovoy-god-v-kitae#breadcrumbs",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://kitai-school.ru"},
+        {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://kitai-school.ru/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Языковой год в Китае: что он даёт, до какого уровня доводит и куда ведёт дальше", "item": "https://kitai-school.ru/article/yazykovoy-god-v-kitae"}
+      ]
+    }
+  ]
+}
+</script>
+<div id="ks-wrap">
+<main id="ks-art">
+<article>
+<p class="eyebrow">Учёба в Китае</p>
+<h1>Языковой год в Китае: <span class="italic">что он даёт, до какого уровня доводит и куда ведёт дальше</span></h1>
+
+<div class="byline">
+  <a href="https://kitai-school.ru/about" target="_blank" rel="noopener"><img src="https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg" alt="Юлия Горяина, основатель Kitai School"></a>
+  <div>
+    <div class="n">Юлия Горяина</div>
+    <div class="r">Китаист, докторант Шаньдунского университета (山大), основатель Kitai School</div>
+    <time datetime="2026-12-01">1 декабря 2026</time>
+  </div>
+</div>
+
+<figure class="ks-hero"><img src="assets/yg-hero.png" alt="Развилка после языкового года: одна дорога упирается в стену «автоматически никуда не переводят», вторая идёт через экзамен и отдельную подачу к бакалавриату" width="1200" height="630"></figure>
+
+<p class="lead">Про языковой год обычно спрашивают, как на него попасть. А самый важный вопрос другой: <b>куда он ведёт.</b> Потому что сам по себе он никуда не переводит — и об этом узнают чаще всего весной, когда подавать документы уже поздно.</p>
+
+<p>Разберу, что год даёт на самом деле, до какого уровня доводит с разного старта, как устроен переход на бакалавриат и по каким признакам выбирать программу. Как подать заявку и когда начинаются наборы — у нас отдельно и подробно: <a href="https://kitai-school.ru/article/kak-postupit-na-yazykovye-kursy-v-kitaj-kalendar-podachi" target="_blank" rel="noopener">календарь подачи и что приходит в ответ</a>.</p>
+
+<h2>Короткий ответ: <span class="italic">что год даёт и чего не даёт</span></h2>
+
+<p>Начну с того, что языковой год делает хорошо. Он даёт среду, ежедневные занятия на китайском и темп, которого дома почти не получается: язык действительно двигается быстрее.</p>
+
+<p>А теперь то, чего он не даёт, хотя этого от него ждут:</p>
+
+<ul class="ks-list">
+  <li>автоматического перевода на бакалавриат: это отдельная подача;</li>
+  <li>диплома о высшем образовании: по итогам выдают сертификат об окончании;</li>
+  <li>признания вместо экзамена: вуз смотрит на сертификат уровня, а не на справку;</li>
+  <li>шестого уровня с нуля: на это уходят годы, а не месяцы.</li>
+</ul>
+
+<p><b>Первая строка — самая дорогая ошибка.</b> Языковая программа и бакалавриат — два разных набора, и отучившийся год не оказывается в списке поступивших автоматически.</p>
+
+<p>Отсюда и правильная рамка: языковой год — не часть поступления, а подготовка к нему. Он сокращает путь до порога по языку, но порог всё равно придётся перейти.</p>
+
+<h2>Кому он подходит</h2>
+
+<p>Случаев четыре, и задачи у них разные. В правой колонке то, что стоит проверить до решения.</p>
+
+<table class="ks-tab ks-whom">
+  <caption>Четыре типичных случая и что год даёт каждому.</caption>
+  <thead><tr><th>Кто едет</th><th>Что год даёт именно ему</th><th>Что проверить</th></tr></thead>
+  <tbody>
+    <tr><td><b>После девятого класса</b></td><td>пока ничего: программа открыта с шестнадцати</td><td>сколько ждать до своего шестнадцатилетия</td></tr>
+    <tr><td><b>После школы, до поступления</b></td><td>язык к подаче на бакалавриат</td><td>успеть сдать экзамен до сроков подачи</td></tr>
+    <tr><td><b>Студентам и взрослым</b></td><td>рабочий уровень за год погружения</td><td>сможете ли вы позволить себе год без работы</td></tr>
+    <tr><td><b>Тем, кто уже учил язык</b></td><td>скачок за счёт среды, а не за счёт учебника</td><td>стартовый уровень: с нуля и с третьего получаются разные годы</td></tr>
+  </tbody>
+</table>
+
+<p><b>Первая строка — единственная, где ответ отрицательный.</b> До шестнадцати лет языковая программа не открыта, а девятый класс заканчивают обычно в пятнадцать: ждать приходится год, иногда два. Что в этом возрасте реально возможно, разобрано отдельно: <a href="https://kitai-school.ru/article/obuchenie-v-kitae-posle-9-klassa-chto-realno-vozmozhno" target="_blank" rel="noopener">что реально возможно в пятнадцать и шестнадцать лет</a>.</p>
+
+<p>Вторая строка — самый частый случай и самый выгодный по времени: год между школой и вузом уходит не на ожидание, а на язык, который потом и открывает программу.</p>
+
+<p>Четвёртая строка объясняет, почему два человека после одного и того же года выходят с разным результатом. Год с нуля и год с третьего уровня — это разные годы, и сравнивать их бессмысленно.</p>
+
+<p>Третью строку чаще всего недооценивают взрослые. Год без работы — это не только деньги, но и выпадение из профессии, и решать тут приходится не про язык, а про свою жизнь на ближайшие двенадцать месяцев.</p>
+
+<h2>До какого уровня <span class="italic">доводит год</span></h2>
+
+<p>Вот то, ради чего стоит читать дальше. Итог зависит не от страны и не от вуза, а от стартового уровня.</p>
+
+<table class="ks-tab ks-levels">
+  <caption>С каким уровнем приезжают и к какому приходят за год.</caption>
+  <thead><tr><th>Старт</th><th>К чему приходят за год</th><th>Что это значит</th></tr></thead>
+  <tbody>
+    <tr class="zero"><td><b>С нуля</b></td><td>примерно третий уровень</td><td>уверенное бытовое общение</td></tr>
+    <tr><td><b>С первого-второго</b></td><td>третий, иногда четвёртый</td><td>учёба становится посильной</td></tr>
+    <tr><td><b>С третьего</b></td><td>четвёртый, у упорных ближе к пятому</td><td>порог для бакалавриата</td></tr>
+    <tr><td><b>С четвёртого</b></td><td>пятый</td><td>шестой за год с этого старта берут редко</td></tr>
+  </tbody>
+</table>
+
+<p>Это <b>типичная картина, а не обещание.</b> Многое решают нагрузка и регулярность: у человека, который занимается только в аудитории, и у того, кто говорит вне занятий, итог разный при одной программе.</p>
+
+<figure class="ks-fig"><img src="assets/yg-info.png" alt="Четыре пары «старт — финиш»: с нуля за год приходят примерно к третьему уровню, с третьего — к четвёртому и ближе к пятому" width="1200" height="520"><figcaption>Один и тот же год даёт разный результат: решает не программа, а уровень, с которым вы приезжаете.</figcaption></figure>
+
+<p><b>Выделенная строка объясняет главное разочарование.</b> С нуля за год доходят примерно до третьего уровня — это уверенное бытовое общение, но до порога бакалавриата на китайском отсюда ещё ступень.</p>
+
+<p>Сколько времени занимает каждая ступень при разной нагрузке, посчитано у нас отдельно: <a href="https://kitai-school.ru/article/za-skolko-mojno-vyuchit-kitayskiy-yazyk-s-nulya" target="_blank" rel="noopener">сколько времени занимает каждая ступень</a>. Что именно спрашивают на третьем уровне: <a href="https://kitai-school.ru/article/hsk-3-kak-sdat-bez-pininya-vyuchit-600-slov-i-ne-soyti-s-uma" target="_blank" rel="noopener">разбор третьего уровня</a>.</p>
+
+<p>Отсюда практический вывод для тех, кто метит в вуз: если язык ещё на нуле, честнее планировать не один год, а год плюс подготовку дома до отъезда.</p>
+
+<h2>Переход на бакалавриат: <span class="italic">как он устроен</span></h2>
+
+<p>Это ядро статьи, и здесь важна точность. <b>Языковые курсы сами по себе никуда не переводят</b> — ни в тот же университет, ни в какой-то другой.</p>
+
+<p>Что нужно, чтобы переход состоялся:</p>
+
+<ul class="ks-list">
+  <li><b>Сертификат нужного уровня</b> — для программ на китайском обычно от четвёртого, у сильных вузов и востребованных направлений выше.</li>
+  <li><b>Отдельная заявка в приёмную комиссию</b> — по правилам набора, в свои сроки, с полным пакетом документов.</li>
+  <li><b>Документ о предыдущей ступени</b> — аттестат с переводом, и языковой год его не заменяет.</li>
+  <li><b>Время на всё это</b> — подача идёт параллельно учёбе, а не после неё.</li>
+</ul>
+
+<p>Отдельно про подготовительное отделение. Это <b>не то же самое</b>, что языковые курсы: у него другая задача и другое место в системе. Разница разобрана у нас подробно: <a href="https://kitai-school.ru/article/bakalavriat-v-kitae" target="_blank" rel="noopener">чем подготовительное отделение отличается от языковых курсов</a>.</p>
+
+<p>И про запрос «список университетов, где с языкового года берут на бакалавриат». Такого списка нет, потому что нет и самого механизма: берут не с курсов, а по заявке — из любого вуза и даже из дома.</p>
+
+<p>Зато есть порядок, который работает. Порог выбранной программы выясняют <b>до отъезда</b>, экзамен сдают к середине года, а документы подают в тот же набор, пока вы ещё в стране.</p>
+
+<div class="story">
+  <b>Из личного опыта</b>
+  <p>Студент уехал на языковой год с твёрдым планом: отучиться, остаться в том же университете и перейти на бакалавриат. План звучал логично, и он был в нём уверен.</p>
+  <p>К весне выяснилось, что переход так не работает. Языковая программа и бакалавриат — два разных набора, и его курсы к приёмной комиссии отношения не имели.</p>
+  <p><b>Хуже было другое.</b> Экзамен он откладывал до последнего: думал, что год в среде говорит сам за себя. Сертификата к подаче не оказалось, а без него заявку не рассматривают.</p>
+  <p>Год при этом не пропал даром: язык он действительно поднял и разговаривал заметно свободнее, чем в сентябре. Но подавать пришлось на следующий набор.</p>
+  <p>С тех пор я прошу делать наоборот: выбрать программу и узнать её порог <b>до</b> отъезда, а экзамен сдать в середине года, а не в конце.</p>
+  <p><b>Второй случай вышел ровно таким.</b> Девушка уехала с третьим уровнем, в январе сдала четвёртый, а весной подала документы — уже с сертификатом на руках.</p>
+  <p>Разница между этими двумя историями не в способностях и не в вузе. Она в том, что одна знала, куда ведёт её год, а другой считал, что год приведёт сам.</p>
+  <p>Ещё одно наблюдение. Те, кто приезжает не с нуля, выигрывают не месяц и не два: им не приходится тратить первый семестр на то, что спокойно учится дома.</p>
+</div>
+
+<h2>Шестой уровень за год: <span class="italic">честный ответ</span></h2>
+
+<p>Этот вопрос задают часто, и ответ зависит только от того, с чего вы начинаете.</p>
+
+<p><b>С нуля — нет.</b> На путь до шестого уровня уходят годы, и ни среда, ни интенсив не сжимают его до одного учебного года.</p>
+
+<p>С четвёртого уровня за год реалистично выйти на пятый — это уже университетский порог. Шестой с такого старта берут редко, и обещать его я не стану.</p>
+
+<p>Что делать, если шестой нужен именно к дате: считать не от длины программы, а от своего уровня сейчас, и закладывать ступени по одной. Как устроен пятый уровень и чем он отличается от четвёртого: <a href="https://kitai-school.ru/article/hsk-5-kak-sdat-universitetskiy-kzamen" target="_blank" rel="noopener">как устроен пятый уровень</a>.</p>
+
+<p>И честная оговорка: разница между пятым и шестым — это не ещё один учебник, а объём чтения, который набирается месяцами. Языковой год такой объём даёт, но начинать его нужно не с нуля.</p>
+
+<h2>На каком языке <span class="italic">идут занятия</span></h2>
+
+<p>Короткий ответ: <b>на китайском.</b> С самого начала, в группах любого уровня, включая начинающих.</p>
+
+<p>Это пугает ровно до первой недели. Преподаватель на начальной ступени говорит медленно, опирается на картинки, жесты и уже пройденное, и понимание складывается быстрее, чем кажется.</p>
+
+<p>Объяснения на английском встречаются у части программ на самых первых ступенях, но правилом это не является. Рассчитывать на них при выборе не стоит: уедете вы в китайскую аудиторию.</p>
+
+<p>Что действительно отличается от учебника — живая речь вокруг: скорость, сокращения, местные привычки. Как к ней привыкнуть и какие слова понадобятся с первого дня: <a href="https://kitai-school.ru/article/yazykovoy-god-v-kitae-leksika-kampusa" target="_blank" rel="noopener">язык кампуса с первого дня</a>.</p>
+
+<h2>Три месяца и «диплом»: <span class="italic">что обещают и что выдают</span></h2>
+
+<p>Отдельно про короткие программы, которые ищут по запросу «курсы на три месяца с дипломом». Разберу обе половины этого обещания.</p>
+
+<p><b>Три месяца — это не языковой год</b>, и задача у такой поездки другая. За квартал язык сдвигается, но ступень целиком обычно не закрывается: короткий формат хорош как проба страны и среды, а не как способ выйти на порог программы.</p>
+
+<p>Теперь про диплом. <b>Диплома о высшем образовании языковые программы не выдают вовсе</b> — ни за три месяца, ни за год. По итогам дают сертификат об окончании курсов, и это другой документ.</p>
+
+<p>Разница практическая. Сертификат об окончании подтверждает, что вы отучились и посещали занятия. Сертификат об уровне языка подтверждает, что вы этим языком владеете, — и в приёмной комиссии спрашивают именно второй.</p>
+
+<p>Поэтому обещание «диплом по итогам курсов» стоит читать буквально: вам обещают бумагу об окончании, а не документ об образовании. Если в описании программы это место сформулировано туманно, спросите прямо, что именно выдают.</p>
+
+<p>Чем короткие форматы отличаются от длинных и почему рубеж в полгода меняет условия сильнее всего, разобрано отдельно: <a href="https://kitai-school.ru/article/yazykovye-kursy-v-kitae-kakie-byvayut" target="_blank" rel="noopener">чем форматы курсов различаются между собой</a>.</p>
+
+<h2>Как выбрать программу: <span class="italic">признаки вместо списка</span></h2>
+
+<p>Перечня университетов здесь не будет: такие списки устаревают к следующему набору, а решение всё равно принимает конкретная приёмная комиссия. Зато есть признаки, которые проверяются за вечер.</p>
+
+<ul class="ks-list">
+  <li><b>Деление на уровни при зачислении</b> — тест на входе и группы по результату, а не по дате заявки.</li>
+  <li><b>Часы в неделю названы прямо</b> — в описании стоит число пар, а не слово «интенсив».</li>
+  <li><b>Есть продолжение после года</b> — второй год, подготовительное отделение или выход на программы вуза.</li>
+  <li><b>Сдачу экзамена не обещают</b> — честная программа готовит к уровню, а не гарантирует сертификат.</li>
+</ul>
+
+<p><b>Первый признак важнее остальных.</b> Если группы набирают по дате заявки, а не по входному тесту, вы рискуете провести год с теми, кто говорит заметно лучше или заметно хуже вас.</p>
+
+<p>Третий признак стоит проверять тем, кто метит в бакалавриат: наличие продолжения говорит, что вуз действительно работает с иностранцами дальше языка, а не только набирает их на курсы.</p>
+
+<p>Четвёртый признак — про честность. Программа может хорошо готовить к экзамену, но гарантировать сертификат не может никто: его выдают по результату, а не по факту окончания.</p>
+
+<p>Второй признак выглядит мелочью, а экономит месяцы. Двенадцать часов в неделю и двадцать — это разные программы, и по слову «интенсив» отличить их невозможно: спрашивайте число пар.</p>
+
+<p>Что ещё стоит выяснить до оплаты: как устроено общежитие, есть ли доступ к библиотеке и спортивным объектам и можно ли посещать занятия других факультетов. Это не про язык, но именно из этого складывается год.</p>
+
+<p>И последний вопрос, который почти никто не задаёт: что происходит с группой в середине года. На части программ после первого семестра пересобирают уровни, и это хороший знак — значит, за вашим прогрессом следят, а не оставляют вас там, куда определили в сентябре.</p>
+
+<p>Где смотреть и как читать правила набора, разобрано отдельно: <a href="https://kitai-school.ru/article/postuplenie-v-vuz-kitaya" target="_blank" rel="noopener">как читать правила набора</a>. Про деньги на язык — тоже: <a href="https://kitai-school.ru/article/granty-na-yazykovye-kursy-v-kitae-kakie-byvayut" target="_blank" rel="noopener">какие гранты бывают на языковые программы</a>.</p>
+
+<p>И последнее, что скажу от себя. Языковой год окупается тогда, когда у него есть продолжение: программа, на которую вы метите, и порог, который вы знаете заранее. Если хотите понять, с каким уровнем ехать и что успеете подготовить до отъезда, <a href="#popup:zayavka">приходите на бесплатное занятие</a>: посмотрим, где вы сейчас, и посчитаем путь до нужной ступени.</p>
+
+<h2>Частые вопросы <span class="italic">(FAQ)</span></h2>
+
+<div class="ksfaq">
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Можно ли после языкового года поступить на бакалавриат?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Можно, но не автоматически. Языковая программа и бакалавриат — разные наборы: по итогам курсов вас никуда не переводят, заявку вы подаёте отдельно и на общих основаниях. Нужен сертификат нужного уровня, а не справка о том, что вы отучились год.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>До какого уровня доводит языковой год?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Зависит от того, с чего вы начинаете. С нуля за год обычно доходят примерно до третьего уровня — это уверенное бытовое общение. С третьего приходят к четвёртому, у упорных — ближе к пятому. Это типичная картина, а не обещание: многое решают нагрузка и регулярность.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Реально ли подготовиться к шестому уровню за языковой год?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>С нуля — нет, на это уходят годы. С четвёртого уровня за год реалистично выйти на пятый, а шестой с такого старта берут редко. Если шестой нужен именно к дате, считайте не от продолжительности программы, а от своего текущего уровня.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>На каком языке идут занятия на языковом году?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>На китайском — с самого начала и в группах любого уровня. Объяснения на английском встречаются на начальных ступенях у части программ, но правилом это не является, и рассчитывать на них не стоит.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>При каких университетах есть языковой год?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Перечня я не приведу: он меняется от набора к набору, и прошлогодний список уводит в сторону. Вместо списка в статье четыре признака, по которым сильная программа отличается от слабой, — их можно проверить на странице приёма любого вуза за вечер.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Дают ли диплом за курсы на три месяца?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Диплома о высшем образовании языковые программы не дают вовсе — ни за три месяца, ни за год. По итогам выдают сертификат об окончании курсов: он подтверждает, что вы отучились, но не заменяет сертификат об уровне языка.</p></div>
+  </details>
+</div>
+
+<h2>Источники</h2>
+
+<ul class="ks-list ks-src">
+  <li><b>Условия приёма на языковые программы китайских вузов</b> — их устройство и требования к тем, кто идёт дальше на степень.</li>
+  <li><b>Наши разборы сроков обучения</b> — ориентиры по уровням приведены оттуда и даны как типичная картина, а не как обещание.</li>
+  <li><b>Практика Kitai School</b> — сопровождение студентов до отъезда и в течение языкового года.</li>
+  <li><b>Перечня университетов не привожу</b> по решению редакции: он меняется от набора к набору, а проверяемые признаки программы работают дольше любого списка.</li>
+  <li><b>Календарь подачи, визовые вопросы и стоимость</b> разобраны в отдельных статьях и здесь намеренно не повторяются.</li>
+</ul>
+
+<p class="ks-end">Пусть год сработает на вас! <span class="han">学无止境</span>！</p>
+
+</article>
+<aside id="ks-side">
+  <div class="side-card">
+    <div class="side-h">Разделы</div>
+    <a class="side-link" href="https://kitai-school.ru/onlayn-kursy-kitayskogo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Онлайн-курсы</a>
+    <a class="side-link" href="https://kitai-school.ru/hsk-exam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>Экзамены HSK</a>
+    <a class="side-link" href="https://kitai-school.ru/kitayskiy-dlya-detey" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M8.5 15a4 4 0 0 0 7 0"/></svg>Китайский детям</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-indiv" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>Индивидуально</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-university" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>Учёба в Китае</a>
+    <p class="side-note">Языковой год готовит к поступлению, но не поступает за вас</p>
+    <a class="side-btn" href="#popup:zayavka">Пробный урок →</a>
+  </div>
+</aside>
+</main>
+<script>
+/* Kitai School — sticky-сайдбар (как на «Сроки», но самовосстанавливающийся):
+   снимаем overflow/transform/filter у ВСЕХ предков (до <html>), которые ломают
+   position:sticky. Повторяем несколько раз, т.к. Tilda применяет стили после
+   загрузки. Работает только на ПК; на мобиле сайдбар обычный. */
+(function(){
+  function fix(){
+    if (window.innerWidth <= 900) return;
+    var side = document.getElementById('ks-side'); if (!side) return;
+    var el = side.parentElement;
+    while (el) {
+      var s = getComputedStyle(el);
+      if (/(auto|hidden|scroll|clip)/.test(s.overflow + s.overflowX + s.overflowY)) {
+        el.style.setProperty('overflow','visible','important');
+        el.style.setProperty('overflow-x','visible','important');
+        el.style.setProperty('overflow-y','visible','important');
+      }
+      if (s.transform !== 'none') el.style.setProperty('transform','none','important');
+      if (s.filter !== 'none') el.style.setProperty('filter','none','important');
+      if (s.perspective !== 'none') el.style.setProperty('perspective','none','important');
+      el = el.parentElement;
+    }
+  }
+  fix();
+  document.addEventListener('DOMContentLoaded', fix);
+  window.addEventListener('load', fix);
+  [150,500,1200,2500].forEach(function(t){ setTimeout(fix, t); });
+  window.addEventListener('resize', fix);
+})();
+</script>
+</div>
