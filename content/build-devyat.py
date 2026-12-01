@@ -10,8 +10,8 @@ OUT = "yazykovoy-god-v-kitae-posle-9-klassa.html"
 SLUG = "yazykovoy-god-v-kitae-posle-9-klassa"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/d9-hero.png"
-FIG = "assets/d9-info.png"
+HERO = "https://static.tildacdn.com/tila3261-3966-4436-b764-333865363734/d9-hero.png"
+FIG = "https://static.tildacdn.com/tila3232-3831-4233-b031-643137663031/d9-info.png"
 HERO_ALT = ("Два шлагбаума на входе в языковую программу: шлагбаум "
             "с надписью «аттестат» поднят, шлагбаум «возраст: шестнадцать» "
             "опущен")
