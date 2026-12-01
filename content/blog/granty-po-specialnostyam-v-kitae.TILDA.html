@@ -1,0 +1,442 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&display=swap');
+
+#ks-wrap{
+  --brick:#A41E3A;--brick-deep:#841630;--brick-soft:#F7E6EB;
+  --ink:#2C2420;--ink-2:#5A4F45;--taupe:#8B7D6B;--taupe-soft:#B8AC9C;
+  --cream:#FAF7F2;--cream-2:#F3EDE3;--surface:#FFFFFF;--highlight:#FCF6E2;
+  --hairline:#EAE3D8;--hairline-2:#DED5C6;--shadow-card:0 2px 14px rgba(44,36,32,.06);
+  --r-sm:12px;--r-md:16px;--r-lg:22px;--r-btn:14px;--r-pill:999px;
+  --fd:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --fs:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --fh:'Noto Serif SC','Songti SC','SimSun',serif;
+  max-width:1120px;margin:0 auto;padding:28px 22px 48px;
+  display:flex;gap:44px;align-items:flex-start;background:var(--cream);
+  font-family:var(--fs)!important;color:var(--ink-2);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;
+}
+#ks-wrap *{box-sizing:border-box}
+#ks-art{flex:1 1 auto;min-width:0}
+#ks-side{flex:0 0 300px;align-self:flex-start;height:fit-content;position:sticky!important;top:90px;padding-top:12px}
+#ks-side .side-card{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);padding:20px 22px;margin-bottom:18px;box-shadow:var(--shadow-card)}
+#ks-side .side-h{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe)!important;margin:0 0 12px}
+#ks-side .side-note{font-family:var(--fs)!important;font-size:13px;line-height:1.45;color:var(--taupe)!important;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--hairline)}
+#ks-side .side-link{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--hairline);color:var(--ink)!important;text-decoration:none;font-family:var(--fs)!important;font-size:14.5px;font-weight:500}
+#ks-side .side-link:last-of-type{border-bottom:0}
+#ks-side .side-link:hover{color:var(--brick)!important}
+#ks-side .side-link svg{flex:0 0 auto;width:15px;height:15px;color:var(--brick)}
+#ks-side .side-btn{display:block!important;text-align:center;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:14.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:12px 18px!important;margin-top:14px}
+#ks-side .side-btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .crumbs{font-size:13px;color:var(--taupe);margin-bottom:26px}
+#ks-art .crumbs a{color:var(--taupe);text-decoration:none}#ks-art .crumbs a:hover{color:var(--brick)}
+#ks-art .eyebrow{font-family:var(--fs)!important;font-size:12.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 12px}
+#ks-art h1{font-family:var(--fd)!important;font-weight:600;font-size:44px;line-height:1.1;letter-spacing:-.01em;color:var(--ink)!important;margin:0 0 20px}
+#ks-art h2{font-family:var(--fd)!important;font-weight:600;font-size:33px;line-height:1.14;color:var(--ink)!important;margin:52px 0 16px;padding-top:30px;border-top:1px solid var(--hairline)}
+#ks-art h3{font-family:var(--fd)!important;font-weight:600;font-size:23px;line-height:1.22;color:var(--ink)!important;margin:30px 0 8px}
+#ks-art .italic{font-style:italic!important;font-weight:600;color:var(--brick)!important}
+#ks-art p{font-family:var(--fs)!important;margin:0 0 16px;color:var(--ink-2)}
+#ks-art a{color:var(--brick)}
+#ks-art .passport{font-size:19px;line-height:1.55;color:var(--ink)!important}
+#ks-art .hanline{font-family:var(--fh)!important;color:var(--brick);font-weight:500}
+#ks-art .ks-hero{margin:6px 0 8px}
+#ks-art .ks-hero img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig{margin:30px 0}
+#ks-art figure.ks-fig img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig figcaption{font-size:13.5px;line-height:1.5;color:var(--taupe)!important;margin:12px 0 0;text-align:center}
+
+#ks-art .byline{display:flex;align-items:center;gap:14px;margin:0 0 30px;padding:14px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+#ks-art .byline img{width:52px;height:52px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .byline>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .byline>div{min-width:0}
+#ks-art .byline .n{font-weight:600;color:var(--ink)!important;font-size:15.5px}
+#ks-art .byline .r{font-size:13px;color:var(--taupe)!important;line-height:1.4}
+#ks-art .byline time{font-size:13px;color:var(--taupe)!important}
+
+#ks-art .tldr{background:var(--brick-soft);border-left:4px solid var(--brick);padding:20px 24px;margin:28px 0;border-radius:0 var(--r-md) var(--r-md) 0}
+#ks-art .tldr>b{display:block;font-family:var(--fs)!important;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin-bottom:8px}
+#ks-art .tldr p{margin:0;color:var(--ink)!important}
+#ks-art .tldr p b{font-weight:700;color:var(--ink)!important}
+
+#ks-art .ks-quote{margin:24px 0;padding:20px 24px;background:var(--surface);border:1px solid var(--hairline);border-left:4px solid var(--brick);border-radius:0 var(--r-md) var(--r-md) 0;font-family:var(--fd)!important;font-size:22px;line-height:1.35;color:var(--ink)!important}
+#ks-art .ks-quote p{margin:0 0 10px;font-family:var(--fd)!important;color:var(--ink)!important}
+#ks-art .ks-quote cite{display:block;font-family:var(--fs)!important;font-style:normal;font-size:13.5px;color:var(--taupe)!important}
+
+#ks-art .table-wrap{overflow-x:auto;margin:20px 0}
+#ks-art table{border-collapse:separate;border-spacing:0;width:100%;font-size:15.5px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+#ks-art caption{text-align:left;font-family:var(--fs)!important;font-size:13.5px;color:var(--taupe)!important;margin-bottom:10px;line-height:1.45}
+#ks-art th,#ks-art td{border-bottom:1px solid var(--hairline);padding:11px 15px;text-align:left;vertical-align:top}
+#ks-art thead th{background:var(--cream-2);color:var(--ink)!important;font-weight:600;font-size:13px;border-bottom:1px solid var(--hairline-2)}
+#ks-art thead th:first-child{border-top-left-radius:var(--r-md)}#ks-art thead th:last-child{border-top-right-radius:var(--r-md)}
+#ks-art tbody tr:last-child td{border-bottom:0}
+#ks-art tbody tr:last-child td:first-child{border-bottom-left-radius:var(--r-md)}#ks-art tbody tr:last-child td:last-child{border-bottom-right-radius:var(--r-md)}
+#ks-art tbody td:first-child{font-weight:600;color:var(--ink)!important}
+#ks-art .han-cell{font-family:var(--fh)!important;font-size:19px;color:var(--brick)!important;font-weight:700}
+#ks-art .note{font-size:14.5px;line-height:1.55;color:var(--ink-2)!important;background:var(--highlight);border:1px solid var(--hairline);border-radius:var(--r-sm);padding:14px 18px;margin:18px 0}
+#ks-art .han-big{font-family:var(--fh)!important;color:var(--brick)!important;font-weight:700}
+
+#ks-art .story{background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:24px 28px;margin:28px 0}
+#ks-art .story .lbl{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 10px}
+#ks-art .story p:last-child{margin:0}
+
+#ks-art .ksfaq__list{margin:8px 0 0;padding:0}
+#ks-art .ksfaq-item{border-top:1px solid var(--hairline)}#ks-art .ksfaq-item:last-child{border-bottom:1px solid var(--hairline)}
+#ks-art .ksfaq-q{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;padding:20px 4px;font-family:var(--fd)!important;font-weight:600;font-size:21px;line-height:1.3;color:var(--ink)!important}
+#ks-art .ksfaq-q::-webkit-details-marker{display:none}#ks-art .ksfaq-q:hover{color:var(--brick)!important}
+#ks-art .ksfaq-chev{flex:0 0 auto;width:9px;height:9px;margin:0 6px 4px 0;border-right:2px solid var(--taupe-soft);border-bottom:2px solid var(--taupe-soft);transform:rotate(45deg);transition:.22s}
+#ks-art .ksfaq-item[open] .ksfaq-chev{transform:rotate(225deg);border-color:var(--brick)}
+#ks-art .ksfaq-a{padding:0 4px 22px}#ks-art .ksfaq-a p{font-size:16px;line-height:1.7;color:var(--ink-2)!important;margin:0}
+
+#ks-art .cta{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:28px 30px;margin:34px 0;box-shadow:var(--shadow-card)}
+#ks-art .cta p{color:var(--ink-2)!important}#ks-art .cta p:last-child{margin:0}
+#ks-art .btn{display:inline-block!important;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:15.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:13px 26px!important;margin:6px 0 2px}
+#ks-art .btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .sources{margin:34px 0 0;padding:22px 24px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md)}
+#ks-art .sources h2{font-size:22px;margin:0 0 12px;padding:0;border:0}
+#ks-art .sources ol{margin:0;padding-left:20px}#ks-art .sources li{font-size:14px;line-height:1.6;color:var(--ink-2)!important;margin-bottom:8px}
+#ks-art .sources a{color:var(--brick);text-decoration:none;border-bottom:1px solid rgba(164,30,58,.3)}
+
+#ks-art .sign{font-family:var(--fd)!important;font-style:italic;font-size:21px;color:var(--ink)!important;margin-top:32px}
+#ks-art .sign .han{font-family:var(--fh)!important;font-style:normal;color:var(--brick)}
+#ks-art .tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+#ks-art .tags span{font-size:12.5px;color:var(--taupe)!important;background:var(--surface);border:1px solid var(--hairline-2);border-radius:var(--r-pill);padding:5px 13px}
+
+#ks-art .author-card{display:flex;gap:20px;align-items:flex-start;margin-top:40px;padding:26px 28px;background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg)}
+#ks-art .author-card img{width:88px;height:88px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .author-card>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .author-card>div{min-width:0}
+#ks-art .author-card .lbl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);margin:0 0 6px}
+#ks-art .author-card h3{font-family:var(--fd)!important;font-size:24px;margin:0 0 8px;color:var(--ink)!important}
+#ks-art .author-card p{font-size:14.5px;line-height:1.6;color:var(--ink-2)!important;margin:0 0 10px}
+#ks-art .author-card a{color:var(--brick);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(164,30,58,.35)}
+
+#ks-art .ok{color:#1E7A46!important;font-weight:700}
+#ks-art .bad{color:var(--brick)!important;font-weight:700;text-decoration:line-through}
+@media(max-width:900px){#ks-wrap{flex-direction:column;gap:0;padding:24px 16px 44px;overflow-x:hidden;align-items:stretch}#ks-art{width:100%;max-width:100%}#ks-side{position:static!important;top:auto;flex:1 1 auto;width:100%;order:2;margin-top:8px;padding-top:0}}
+@media(max-width:600px){#ks-art h1{font-size:29px}#ks-art h2{font-size:24px}#ks-art .author-card{flex-direction:column}}
+#ks-art .han{font-family:var(--fh)!important;white-space:nowrap;font-weight:600}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kitai-school.ru/article/granty-po-specialnostyam-v-kitae#article",
+      "headline": "Гранты по специальностям в Китае: что направление меняет на самом деле",
+      "description": "Разбор того, как гранты на учёбу в Китае соотносятся с выбором специальности. Стипендия привязана к ступени обучения и к вузу, который участвует в программе, поэтому отдельной стипендии на стоматологию, дизайн или энергетические материалы не существует. Направление при этом меняет четыре вещи: какие вузы его ведут, на каком языке идёт программа, с кем вы оказываетесь в одном конкурсе и что будет с дипломом дома. Отдельно разобраны медицинские специальности, где признание документа об образовании и допуск к работе врачом — разные процедуры, традиционная китайская медицина с её языковым порогом, а также спортивные и творческие наборы, которые вузы ведут по собственным правилам. Перечней институтов, проходных баллов по специальностям и рейтингов «где поступить легче» в статье нет намеренно.",
+      "image": "assets/spec-hero.png",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {"@id": "https://kitai-school.ru/#yulia-goryaina"},
+      "publisher": {"@id": "https://kitai-school.ru/#org"},
+      "mainEntityOfPage": "https://kitai-school.ru/article/granty-po-specialnostyam-v-kitae",
+      "about": {
+        "@type": "Thing",
+        "name": "Гранты и выбор специальности в китайских вузах"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kitai-school.ru/#yulia-goryaina",
+      "name": "Юлия Горяина",
+      "url": "https://kitai-school.ru/about",
+      "jobTitle": "Китаист, лингвокоуч, основатель Kitai School",
+      "worksFor": {"@id": "https://kitai-school.ru/#org"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Шаньдунский университет (山东大学)"},
+      "description": "Китаист и лингвокоуч, докторант Шаньдунского университета (山大), преподаватель МГУ ВШБ, более 20 лет практики. Основатель международной лицензированной онлайн-школы Kitai School.",
+      "image": "https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://kitai-school.ru/#org",
+      "name": "Kitai School",
+      "url": "https://kitai-school.ru",
+      "description": "Международная лицензированная онлайн-школа китайского языка: групповые и индивидуальные занятия, подготовка к HSK и HSKK.",
+      "sameAs": ["https://t.me/kitai_school"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://kitai-school.ru/article/granty-po-specialnostyam-v-kitae#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "В каких институтах Китая есть гранты на экономику и торговлю?", "acceptedAnswer": {"@type": "Answer", "text": "Списка я не приведу, и дело не в скрытности. Стипендия не привязана к направлению: она покрывает ступень в вузе, который участвует в программе, а экономику и торговлю ведут очень многие. Поэтому порядок обратный: сначала выбираете вуз с подходящей программой, потом проверяете, участвует ли он в наборе этого года."}},
+        {"@type": "Question", "name": "Есть ли грант на обучение традиционной китайской медицине?", "acceptedAnswer": {"@type": "Answer", "text": "Отдельной стипендии под это направление нет, но учиться ему по гранту можно: он даётся на ступень в вузе, который такую программу ведёт. Главная особенность здесь не деньги, а язык — программы по традиционной медицине чаще идут на китайском, и требования к уровню выше, чем на англоязычных направлениях."}},
+        {"@type": "Question", "name": "Дают ли гранты на стоматологию?", "acceptedAnswer": {"@type": "Answer", "text": "Стипендии «на стоматологию» как отдельной программы не существует. Учиться по гранту можно на общих основаниях, если вуз ведёт это направление и участвует в наборе. Но для медицинских специальностей важнее другое: признание диплома дома и допуск к работе врачом — разные процедуры, и это стоит выяснить до подачи."}},
+        {"@type": "Question", "name": "Можно ли учиться по гранту на новые энергетические материалы?", "acceptedAnswer": {"@type": "Answer", "text": "Да, на общих основаниях. Отдельной программы под эту специальность нет, а само направление есть в технических вузах. На магистратуре решает не название специальности, а наличие кафедры по вашей теме и научного руководителя, который согласен вас вести."}},
+        {"@type": "Question", "name": "Есть ли в Китае спортивные стипендии для иностранцев?", "acceptedAnswer": {"@type": "Answer", "text": "Единой спортивной стипендии для иностранцев я назвать не могу: в общих программах такой категории нет. Спортивные направления вузы набирают по собственным правилам, и условия у каждого свои — вплоть до отдельных испытаний. Ответ здесь есть только у приёмной комиссии конкретного вуза."}},
+        {"@type": "Question", "name": "Какие университеты берут на дизайнера по гранту?", "acceptedAnswer": {"@type": "Answer", "text": "Перечня не будет: он меняется от набора к набору. На творческих направлениях к обычному пакету документов почти всегда добавляется портфолио, а иногда и собственные испытания вуза — это и есть главное отличие, а не наличие или отсутствие стипендии."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kitai-school.ru/article/granty-po-specialnostyam-v-kitae#breadcrumbs",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://kitai-school.ru"},
+        {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://kitai-school.ru/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Гранты по специальностям в Китае: что направление меняет на самом деле", "item": "https://kitai-school.ru/article/granty-po-specialnostyam-v-kitae"}
+      ]
+    }
+  ]
+}
+</script>
+<div id="ks-wrap">
+<main id="ks-art">
+<article>
+<p class="eyebrow">Учёба в Китае</p>
+<h1>Гранты по специальностям в Китае: <span class="italic">что направление меняет на самом деле</span></h1>
+
+<div class="byline">
+  <a href="https://kitai-school.ru/about" target="_blank" rel="noopener"><img src="https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg" alt="Юлия Горяина, основатель Kitai School"></a>
+  <div>
+    <div class="n">Юлия Горяина</div>
+    <div class="r">Китаист, докторант Шаньдунского университета (山大), основатель Kitai School</div>
+    <time datetime="2026-12-01">1 декабря 2026</time>
+  </div>
+</div>
+
+<figure class="ks-hero"><img src="assets/spec-hero.png" alt="Шесть запросов «грант на медицину, стоматологию, экономику, дизайн, спорт и энергетические материалы» слева и один общий ответ справа: грант дают на ступень в конкретном вузе" width="1200" height="630"></figure>
+
+<p class="lead">Запросы приходят одинаковые: грант на стоматологию, грант на дизайн, грант на энергетические материалы. <b>Таких программ нет</b> — и не потому, что эти направления не финансируют. У стипендии другая единица измерения: ступень обучения и вуз.</p>
+
+<p>Но направление не пустой звук: оно меняет четыре вещи, и каждая из них важнее, чем поиск несуществующего списка. Разберу их по порядку, пройду по шести специальностям из запросов и покажу, где искать ответ именно по вашей.</p>
+
+<h2>Короткий ответ: <span class="italic">грант даётся не на специальность</span></h2>
+
+<p>Представьте, что вы ищете билет «на место у окна». Места у окна существуют, но продают не их, а билет на рейс: окно — это строка внутри него.</p>
+
+<p>Со стипендией так же. Её дают <b>на ступень</b> — бакалавриат, магистратуру, докторантуру или языковую программу — <b>и в конкретный вуз</b>, который в программе участвует. Какое направление вы выберете внутри этого вуза, стипендию не меняет.</p>
+
+<p>Отсюда и ответ на главный вопрос: искать нужно не грант под специальность, а вуз, который ведёт нужную программу и набирает по стипендии в этом году.</p>
+
+<p>Чего при этом не существует, как бы ни звучал запрос:</p>
+
+<ul class="ks-list">
+  <li>стипендии «на стоматологию» как отдельной программы;</li>
+  <li>гранта под конкретную специальность вроде энергетических материалов;</li>
+  <li>единой спортивной стипендии для иностранцев;</li>
+  <li>рейтинга «где на грант поступить легче».</li>
+</ul>
+
+<p>Как устроен сам конкурс и кто выдвигает кандидата, разобрано отдельно: <a href="https://kitai-school.ru/article/stipendiya-csc" target="_blank" rel="noopener">как устроен конкурс на правительственную стипендию</a>. Что требуют от кандидата в магистратуру — тоже: <a href="https://kitai-school.ru/article/grant-na-magistraturu-v-kitae" target="_blank" rel="noopener">пять требований к кандидату в магистратуру</a>.</p>
+
+<h2>Что направление меняет <span class="italic">на самом деле</span></h2>
+
+<p>Теперь к полезной части. Специальность влияет не на наличие денег, а на четыре вещи, которые решают исход заявки.</p>
+
+<table class="ks-tab ks-factors">
+  <caption>Что зависит от выбранного направления.</caption>
+  <thead><tr><th>Что меняет специальность</th><th>Как именно</th></tr></thead>
+  <tbody>
+    <tr><td><b>Какие вузы ведут направление</b></td><td>отраслевые вузы участвуют в программах наравне с крупными, но набор у каждого свой</td></tr>
+    <tr><td><b>Язык программы</b></td><td>на одних направлениях англоязычных программ много, на других почти нет</td></tr>
+    <tr><td><b>С кем вы в одном конкурсе</b></td><td>заявки сравнивают внутри направления, а не со всеми подряд</td></tr>
+    <tr><td><b>Что будет с дипломом дома</b></td><td>для регулируемых профессий признание документа и допуск к работе — разные процедуры</td></tr>
+  </tbody>
+</table>
+
+<p><b>Первый фактор объясняет, почему списки в интернете противоречат друг другу.</b> Отраслевые вузы участвуют в программах наравне с крупными, но набор у каждого свой и пересматривается ежегодно.</p>
+
+<p>Второй фактор чаще всего и решает. На экономике и управлении англоязычных наборов много, на традиционной медицине — заметно меньше, и это меняет требования к языку сильнее, чем любая стипендия.</p>
+
+<p><b>Третий фактор — тот, из-за которого кажется, что «куда-то поступить легче».</b> Заявки сравнивают внутри направления, а не со всеми подряд: вы конкурируете с теми, кто подаёт на ту же программу.</p>
+
+<p>Отсюда и правда, и ловушка. Правда в том, что на редкой теме сильная заявка выигрывает чаще. Ловушка — в том, что это свойство конкретного набора конкретного года, а не специальности вообще.</p>
+
+<p>Четвёртый фактор выходит за рамки учёбы, и о нём ниже отдельно: для части профессий диплом — только половина дела.</p>
+
+<h2>Шесть направлений из запросов: <span class="italic">что проверять</span></h2>
+
+<p>Соберу вместе то, о чём спрашивают чаще всего. В правой колонке не ответ «есть грант или нет», а то, что в этом направлении действительно решает.</p>
+
+<table class="ks-tab ks-fields">
+  <caption>Что проверять в первую очередь по каждому направлению.</caption>
+  <thead><tr><th>Направление</th><th>Что проверять в первую очередь</th></tr></thead>
+  <tbody>
+    <tr><td><b>Экономика и торговля</b></td><td>язык программы: англоязычных наборов здесь заметно больше</td></tr>
+    <tr><td><b>Медицина и стоматология</b></td><td>что будет с дипломом дома: допуск к работе — отдельная процедура</td></tr>
+    <tr><td><b>Традиционная китайская медицина</b></td><td>язык: такие программы чаще идут на китайском, и порог выше</td></tr>
+    <tr><td><b>Технические направления</b></td><td>есть ли кафедра по вашей теме и научный руководитель</td></tr>
+    <tr><td><b>Дизайн и творческие</b></td><td>портфолио и собственные испытания вуза помимо общих документов</td></tr>
+    <tr class="mark"><td><b>Спорт</b></td><td>набор идёт по правилам конкретного вуза, общего порядка нет</td></tr>
+  </tbody>
+</table>
+
+<p>Обратите внимание: <b>ни в одной строке правой колонки нет денег.</b> Все шесть упираются в язык, документы, кафедру или правила конкретного вуза — то есть в то, что стипендия не решает.</p>
+
+<p>Выделенная строка — единственная, где я не могу дать общего ответа вовсе. Про неё отдельный раздел ниже.</p>
+
+<p>Какие программы вообще идут на английском и чем за это приходится платить, разобрано у нас отдельно: <a href="https://kitai-school.ru/article/kitajskie-vuzy-dlya-russkikh-studentov-bez-znaniya-yazyka" target="_blank" rel="noopener">какие программы идут на английском</a>.</p>
+
+<figure class="ks-fig"><img src="assets/spec-info.png" alt="Четыре шкалы: специальность сильно меняет язык программы и список вузов, слабее — конкурс, и совсем не меняет того, кому и на какую ступень дают грант" width="1200" height="520"><figcaption>Сильнее всего направление меняет язык программы и список вузов. На то, кому и на какую ступень дают грант, оно не влияет вовсе.</figcaption></figure>
+
+<h2>Медицина и стоматология: <span class="italic">особый случай</span></h2>
+
+<p>Здесь всё как у остальных: отдельной стипендии нет, учиться по гранту можно, если вуз ведёт направление и участвует в наборе. А вот дальше начинается то, чего нет на других специальностях.</p>
+
+<p><b>Признание диплома и допуск к работе врачом — разные процедуры.</b> Первая про документ об образовании, вторая про право лечить людей, и вторая от китайского вуза не зависит.</p>
+
+<p>Это стоит выяснять до подачи, а не после выпуска. Как устроено медицинское образование в Китае, сколько оно длится и что известно про признание диплома, разобрано подробно: <a href="https://kitai-school.ru/article/medicinskoe-obrazovanie-v-kitae" target="_blank" rel="noopener">как устроено медицинское образование в Китае</a>.</p>
+
+<p>Стоматология в этом смысле ведёт себя так же: сроки и структура у неё свои, а вопрос с допуском к профессии дома остаётся тем же самым.</p>
+
+<p>Если учиться вы собираетесь ради работы в Китае, а не дома, картина другая — но тогда и проверять нужно китайские требования к специалисту, а не российские.</p>
+
+<div class="story">
+  <b>Из личного опыта</b>
+  <p>Семья пришла с готовым вопросом: в каком университете есть грант на стоматологию. Они искали месяц, нашли противоречивые списки и хотели, чтобы я назвала правильный.</p>
+  <p>Правильного ответа у меня не было, и я объяснила почему. Стипендия не разбирает, на какое направление вы идёте: она покрывает ступень в вузе, который в программе участвует.</p>
+  <p><b>Мы развернули поиск наоборот.</b> Сначала нашли вузы, которые ведут стоматологию для иностранцев, а потом посмотрели, кто из них вообще набирает по стипендии.</p>
+  <p>Список сократился сам, без всяких рейтингов. Из него выпали и те, где программа идёт только на китайском с высоким порогом по языку.</p>
+  <p>Дальше выяснилось главное, и оно оказалось не про деньги. Дочь собиралась работать врачом дома, а признание диплома и допуск к профессии — две разные процедуры, и вторая от вуза не зависит вовсе.</p>
+  <p><b>Разговор с этого места пошёл по-другому.</b> Мы перестали искать грант и начали выяснять, что ей понадобится на родине после выпуска.</p>
+  <p>Второй случай был короче. Человек хотел на энергетические материалы и спрашивал, есть ли под эту специальность отдельная программа.</p>
+  <p>Отдельной нет, а направление есть — в технических вузах. Заявку он подавал на общих основаниях, и прошёл: тема у него была понятная, а руководителя он нашёл заранее.</p>
+</div>
+
+<h2>Традиционная китайская медицина</h2>
+
+<p>Это направление спрашивают отдельно, и не зря: оно устроено иначе, чем западная медицина, и подходить к нему стоит с другими ожиданиями.</p>
+
+<p>По деньгам всё как везде: стипендия покрывает ступень в вузе, который такую программу ведёт. <b>А вот язык здесь решает сильнее обычного.</b></p>
+
+<p>Причина простая. Традиционная медицина опирается на собственную терминологию и на тексты, которые существуют прежде всего по-китайски, поэтому англоязычных наборов тут заметно меньше, а требования к языку выше.</p>
+
+<p>Практический вывод: прежде чем искать грант, честно оцените, на каком языке вы готовы учиться. Университетский порог по языку и то, как к нему готовятся: <a href="https://kitai-school.ru/article/hsk-5-kak-sdat-universitetskiy-kzamen" target="_blank" rel="noopener">как сдают пятый уровень</a>.</p>
+
+<p>И ещё одно, что стоит сказать прямо: сроки и структура у традиционной медицины свои, в общую схему медицинского образования они не укладываются — это тот случай, когда ответ ищут у выбранного вуза.</p>
+
+<h2>Экономика, торговля <span class="italic">и технические направления</span></h2>
+
+<p>Эти три направления спрашивают чаще остальных, и у них общая черта: со стипендией там всё как везде, а расходятся они в том, что решает заявку.</p>
+
+<p><b>Экономика и торговля.</b> Здесь больше всего англоязычных наборов, и это снимает главный барьер — сертификат по китайскому на входе не требуют. Платить за это приходится тем, что конкурс на таких программах заметно плотнее: подают со всего мира.</p>
+
+<p>Второе: на англоязычных программах легко отложить китайский на потом, а потом он всё равно понадобится — в общежитии, в деканате и в поликлинике.</p>
+
+<p><b>Технические направления</b>, включая энергетические материалы, устроены иначе. Отдельной программы под конкретную специальность нет, зато есть то, чего нет на гуманитарных: заявку читает кафедра, которая этой темой занимается.</p>
+
+<p>На магистратуре это решает больше, чем название специальности в анкете. Если на кафедре вашу тему не ведут, сильная заявка всё равно читается как случайная — а если ведут, то разговор начинается совсем с другого места.</p>
+
+<p>Поэтому порядок действий на технических направлениях обратный привычному: сначала найти людей, которые занимаются вашей темой, и только потом смотреть, участвует ли их вуз в программе.</p>
+
+<h2>Спорт и творческие наборы: <span class="italic">почему общего ответа нет</span></h2>
+
+<p>Вот здесь я останавливаюсь и говорю честно: <b>единой спортивной стипендии для иностранцев я назвать не могу.</b> В общих программах такой категории нет.</p>
+
+<p>Спортивные направления вузы набирают по собственным правилам, и условия расходятся от вуза к вузу вплоть до отдельных испытаний. Общего порядка, по которому можно свериться раз и навсегда, здесь не существует.</p>
+
+<p>Поэтому ответ есть только в одном месте — у приёмной комиссии того вуза, куда вы собираетесь. Это не отговорка, а единственный способ не получить неверную картину.</p>
+
+<p><b>С творческими направлениями похоже, но мягче.</b> Дизайн финансируется на общих основаниях, а особенность в другом: к обычному пакету документов добавляется портфолио, иногда и собственные испытания вуза.</p>
+
+<p>Портфолио при этом часто весит больше, чем всё остальное в заявке, и готовить его начинают задолго — это та часть, которую нельзя ускорить деньгами.</p>
+
+<h2>Где искать ответ <span class="italic">по своей специальности</span></h2>
+
+<p>Надёжных источников три, и все три проверяются за вечер.</p>
+
+<ul class="ks-list">
+  <li><b>Правила набора вуза</b> — перечень направлений, язык каждого и требования по документам.</li>
+  <li><b>Страница программы стипендии</b> — какие ступени она покрывает и кто выдвигает кандидата.</li>
+  <li><b>Кафедра или факультет</b> — ведут ли они вашу тему и берут ли иностранцев в этом наборе.</li>
+</ul>
+
+<p><b>Порядок важен.</b> Начинать стоит с правил набора: там видно и перечень направлений, и язык каждого, и требования по документам — то есть сразу три фактора из четырёх.</p>
+
+<p>Страница программы отвечает на вопрос про ступень и про то, кто выдвигает кандидата, а кафедра — на самый конкретный из трёх. Писать туда стоит даже на бакалавриате: ответ приходит не всегда, но когда приходит, он точнее любых списков.</p>
+
+<p>Условия пересматривают каждый год, поэтому смотреть нужно документы того набора, в который подаёте, а не прошлогодние. Прошлогодний перечень выглядит убедительно и уводит в сторону.</p>
+
+<p>Как читать правила набора и на что смотреть при выборе вуза, кроме известности: <a href="https://kitai-school.ru/article/postuplenie-v-vuz-kitaya" target="_blank" rel="noopener">как выбрать университет и что важнее рейтинга</a>. Что усиливает заявку независимо от направления: <a href="https://kitai-school.ru/article/kak-vyigrat-grant-na-obuchenie-v-kitae" target="_blank" rel="noopener">как собрать сильное досье</a>.</p>
+
+<p>Сколько своих денег понадобится даже при полной стипендии, посчитано отдельно: <a href="https://kitai-school.ru/article/skolko-stoit-uchyoba-v-kitae" target="_blank" rel="noopener">сколько стоит учёба и что не входит в стипендию</a>. Общий обзор стипендий: <a href="https://kitai-school.ru/article/stipendii-v-kitae-dlya-inostrancev" target="_blank" rel="noopener">какие стипендии бывают и что они покрывают</a>.</p>
+
+<p>И последнее, что скажу от себя. Выбор специальности — решение на годы вперёд, и подстраивать его под поиск стипендии не стоит: грант закрывает несколько лет, а работать по этой специальности вы будете заметно дольше. Если хотите понять, хватает ли языка для выбранной программы, <a href="#popup:zayavka">приходите на бесплатное занятие</a>: посмотрим уровень и честно скажем, что успеете к набору.</p>
+
+<h2>Частые вопросы <span class="italic">(FAQ)</span></h2>
+
+<div class="ksfaq">
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>В каких институтах Китая есть гранты на экономику и торговлю?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Списка я не приведу, и дело не в скрытности. Стипендия не привязана к направлению: она покрывает ступень в вузе, который участвует в программе, а экономику и торговлю ведут очень многие. Поэтому порядок обратный: сначала выбираете вуз с подходящей программой, потом проверяете, участвует ли он в наборе этого года.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Есть ли грант на обучение традиционной китайской медицине?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Отдельной стипендии под это направление нет, но учиться ему по гранту можно: он даётся на ступень в вузе, который такую программу ведёт. Главная особенность здесь не деньги, а язык — программы по традиционной медицине чаще идут на китайском, и требования к уровню выше, чем на англоязычных направлениях.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Дают ли гранты на стоматологию?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Стипендии «на стоматологию» как отдельной программы не существует. Учиться по гранту можно на общих основаниях, если вуз ведёт это направление и участвует в наборе. Но для медицинских специальностей важнее другое: признание диплома дома и допуск к работе врачом — разные процедуры, и это стоит выяснить до подачи.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Можно ли учиться по гранту на новые энергетические материалы?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Да, на общих основаниях. Отдельной программы под эту специальность нет, а само направление есть в технических вузах. На магистратуре решает не название специальности, а наличие кафедры по вашей теме и научного руководителя, который согласен вас вести.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Есть ли в Китае спортивные стипендии для иностранцев?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Единой спортивной стипендии для иностранцев я назвать не могу: в общих программах такой категории нет. Спортивные направления вузы набирают по собственным правилам, и условия у каждого свои — вплоть до отдельных испытаний. Ответ здесь есть только у приёмной комиссии конкретного вуза.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Какие университеты берут на дизайнера по гранту?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Перечня не будет: он меняется от набора к набору. На творческих направлениях к обычному пакету документов почти всегда добавляется портфолио, а иногда и собственные испытания вуза — это и есть главное отличие, а не наличие или отсутствие стипендии.</p></div>
+  </details>
+</div>
+
+<h2>Источники</h2>
+
+<ul class="ks-list ks-src">
+  <li><b>Правила набора иностранных учащихся китайских университетов</b> — перечни направлений, язык программ и требования по документам.</li>
+  <li><b>Условия стипендий</b> — ступени, которые они покрывают, и порядок выдвижения кандидата.</li>
+  <li><b>Практика Kitai School</b> — сопровождение поступающих и разбор заявок по разным направлениям.</li>
+  <li><b>Про спортивные наборы говорю честно:</b> единой программы для иностранцев я не нашла, поэтому утверждать, что она существует, не стану. Условия устанавливает вуз.</li>
+  <li><b>Перечней институтов, проходных баллов по специальностям и рейтингов «где легче» не привожу:</b> они меняются от набора к набору. Проверяйте в правилах набора выбранного вуза в год подачи.</li>
+</ul>
+
+<p class="ks-end">Пусть направление окажется вашим! <span class="han">学以致用</span>！</p>
+
+</article>
+<aside id="ks-side">
+  <div class="side-card">
+    <div class="side-h">Разделы</div>
+    <a class="side-link" href="https://kitai-school.ru/onlayn-kursy-kitayskogo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Онлайн-курсы</a>
+    <a class="side-link" href="https://kitai-school.ru/hsk-exam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>Экзамены HSK</a>
+    <a class="side-link" href="https://kitai-school.ru/kitayskiy-dlya-detey" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M8.5 15a4 4 0 0 0 7 0"/></svg>Китайский детям</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-indiv" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>Индивидуально</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-university" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>Учёба в Китае</a>
+    <p class="side-note">Грант дают на ступень в вузе. Специальность меняет другое</p>
+    <a class="side-btn" href="#popup:zayavka">Пробный урок →</a>
+  </div>
+</aside>
+</main>
+<script>
+/* Kitai School — sticky-сайдбар (как на «Сроки», но самовосстанавливающийся):
+   снимаем overflow/transform/filter у ВСЕХ предков (до <html>), которые ломают
+   position:sticky. Повторяем несколько раз, т.к. Tilda применяет стили после
+   загрузки. Работает только на ПК; на мобиле сайдбар обычный. */
+(function(){
+  function fix(){
+    if (window.innerWidth <= 900) return;
+    var side = document.getElementById('ks-side'); if (!side) return;
+    var el = side.parentElement;
+    while (el) {
+      var s = getComputedStyle(el);
+      if (/(auto|hidden|scroll|clip)/.test(s.overflow + s.overflowX + s.overflowY)) {
+        el.style.setProperty('overflow','visible','important');
+        el.style.setProperty('overflow-x','visible','important');
+        el.style.setProperty('overflow-y','visible','important');
+      }
+      if (s.transform !== 'none') el.style.setProperty('transform','none','important');
+      if (s.filter !== 'none') el.style.setProperty('filter','none','important');
+      if (s.perspective !== 'none') el.style.setProperty('perspective','none','important');
+      el = el.parentElement;
+    }
+  }
+  fix();
+  document.addEventListener('DOMContentLoaded', fix);
+  window.addEventListener('load', fix);
+  [150,500,1200,2500].forEach(function(t){ setTimeout(fix, t); });
+  window.addEventListener('resize', fix);
+})();
+</script>
+</div>

@@ -1,15 +1,36 @@
 # Реальные адреса страниц kitai-school.ru. Источник правды для внутренних ссылок.
-# Выгрузка заказчика от 29.09.2026 (120 статей). Ссылку, которой здесь нет, ставить нельзя.
+# Выгрузка заказчика от 30.11.2026 (265 статей). Ссылку, которой здесь нет, ставить нельзя.
 # тип	адрес	название
+page	/	Главная
+page	/about	О школе
+page	/article/	Раздел «Статьи»
+page	/business	Корпоративное обучение
+page	/hsk-exam	Подготовка к HSK
+page	/ieroglifika	Курс иероглифики
+page	/kitayskiy-dlya-detey	Китайский для детей
+page	/ks-indiv	Индивидуальные занятия
+page	/ks-university	Поступление в вузы Китая
+page	/onlayn-kursy-kitayskogo	Онлайн-курсы китайского
+page	/teachers	Преподаватели
+article	agentstva-po-postupleniu-v-kitay	Агентства по поступлению в Китай: что посредник может сделать за вас, а что нет
+article	articlegrant-na-uchebu-v-kitae-posle-9-klassa	Грант на учёбу в Китае после 9 класса: какой существует и почему на колледж его нет
 article	bakalavriat-v-kitae	Бакалавриат в Китае: как устроена ступень 本科 и что нужно, чтобы поступить
+article	bally-hskk	Баллы HSKK: сколько нужно набрать, из чего складывается сотня и почему разбивки по заданиям нет
+article	besplatnaya-podgotovka-k-hsk	Бесплатная подготовка к HSK: что бесплатно на каждом уровне от 1 до 5
 article	besplatnoe-obrazovanie-v-kitae	Бесплатное образование в Китае: сколько своих денег всё равно понадобится
 article	biznes-tiket-v-kitae-5-pravil-kotorye-reshaut-vse	Бизнес-этикет в Китае: 5 правил, которые решают всё
+article	chastica-de-v-kitayskom-yazyke	Частица de в китайском языке: 的 для принадлежности и определений, а также 得 и 地
+article	chastica-le-v-kitayskom-yazyke	Частица le в китайском языке: 了 как завершённость и как изменение ситуации
+article	chasticy-v-kitayskom-yazyke	Частицы в китайском языке: четыре группы служебных слов и что делает каждое
 article	chem-pisat-kitajskie-ieroglify	Чем писать китайские иероглифы: ручка, кисть и тетрадь, которая важнее инструмента
 article	chernyy-na-kitayskom	Чёрный на китайском: иероглиф 黑, слова от 黑板 до 黑马 и значение «незаконный», которого нет в русском
+article	chto-daet-znanie-kitayskogo-na-hsk-4	Что даёт знание китайского на HSK 4: почему это треть пути, а не две трети
+article	chto-nujno-znat-dlya-hsk-14	Что нужно знать для HSK 1–4: грамматика, которой нет в списках слов
 article	chto-otvechat-na-nikhao	Что отвечать на «нихао»: короткий ответ и почему между своими так не здороваются
 article	chto-oznachaut-kitayskie-ieroglify	Что означают китайские иероглифы: как узнать значение знака и почему у одного иероглифа их несколько
 article	chto-vzyat-s-soboy-v-kitay	Что взять с собой в Китай: список вещей и того, что лучше оставить дома
 article	cifry-ot-0-do-10-na-kitayskom	Цифры от 0 до 10 на китайском: произношение, тоны и правильное чтение
+article	csca-dlya-postupleniya-v-kitay	CSCA для поступления в Китай: что сдавать и как готовиться
 article	csca-glavnyy-kzamen-dlya-postupleniya-v-vuzy-kitaya	CSCA: главный экзамен для поступления в вузы Китая
 article	cveta-na-kitayskom-s-transkripciey	Цвета на китайском с транскрипцией: как устроены названия через корень 色
 article	daty-sdachi-hsk-raspisanie-sessiy	Даты сдачи HSK: расписание сессий, сроки регистрации и как выбрать свою дату
@@ -23,10 +44,14 @@ article	dorogo-li-v-kitae	Дорого ли в Китае
 article	drobi-v-kitayskom-yazyke	Дроби в китайском языке: формула 分之, где знаменатель идёт первым, проценты 百分之 и скидки, которые считают наоборот
 article	drug-na-kitajskom	Друг на китайском: чем 朋友 отличается от 哥们 и 闺蜜
 article	eda-na-kitayskom	Еда на китайском: 60 слов, без которых не разобраться в меню
+article	eg-po-kitayskomu-yazyku-i-hsk	ЕГЭ по китайскому языку и HSK: зачем нужен каждый и почему один не заменяет другой
 article	est-li-v-kitae-kolledji	Есть ли в Китае колледжи
 article	fakty-o-kitajskikh-shkolakh	Факты о китайских школах: общий распорядок, гимнастика для глаз и два экзамена, которые всё решают
 article	fioletovyy-cvet-v-kitae	Фиолетовый цвет в Китае: благородный 紫 и его связь с небом и удачей
 article	fizika-na-csca-kak-vyuchit-fizicheskuu-terminologiu-na-kitayskom	Физика на CSCA: как выучить физическую терминологию на китайском
+article	gde-sdat-hsk-v-rossii	Где сдать HSK в России: в каких городах есть центры, можно ли сдать онлайн и какую версию вы сдаёте
+article	grant-na-magistraturu-v-kitae	Грант на магистратуру в Китае: требования к кандидату и чем заявка отличается от бакалаврской
+article	grant-na-yazykovoy-god-v-kitae	Грант на языковой год в Китае: какие бывают, кому дают и как подать заявку
 article	granty-na-yazykovye-kursy-v-kitae-kakie-byvayut	Гранты на языковые курсы в Китае: какие бывают и как подать заявку
 article	gruppovye-zanyatiya-po-kitayskomu-yazyku-kak-ustroen-urok	Групповые занятия по китайскому языку: как устроен урок, где говорит каждый
 article	himiya-na-csca-kak-vyuchit-kitayskuu-himicheskuu-terminologiu	Химия на CSCA: как выучить китайскую химическую терминологию
@@ -66,11 +91,14 @@ article	kak-obshchatsya-v-kitae	Как общаться в Китае: поче�
 article	kak-obshchayutsya-kitajcy	Как общаются китайцы: непрямая речь, сохранение лица и вежливое «нет»
 article	kak-pereekhat-v-kitaj-chetyre-osnovaniya	Как переехать в Китай: четыре основания, на которых там живут, и правда про ПМЖ
 article	kak-pisat-pismo-na-kitajskom	Как писать письмо на китайском: шесть частей, формулы вежливости и отличия от русской традиции
+article	kak-podgotovit-rebenka-k-yct-1	Как подготовить ребёнка к YCT 1: формат экзамена, восемьдесят слов и план на три месяца
 article	kak-poproshchatsya-na-kitajskom	Как попрощаться на китайском: от формального 再见 до дружеского 拜拜
 article	kak-postupit-na-yazykovye-kursy-v-kitaj-kalendar-podachi	Как поступить на языковые курсы в Китай: календарь подачи, деньги на входе и что приходит в ответ
 article	kak-postupit-v-kitay-na-budjet	Как поступить в Китай на бюджет: гранты, стипендии и реальные требования
 article	kak-postupit-v-kitay-posle-kolledzha	Поступление в Китай после колледжа: засчитывается ли диплом и какие есть пути
+article	kak-prohodit-kzamen-hsk	Как проходит экзамен HSK: структура, время и что меняется с 13 декабря 2026 года
 article	kak-razgovarivaut-v-kitae	Как разговаривают в Китае: путунхуа, диалекты и почему соседи не всегда понимают друг друга
+article	kak-sdat-hsk	Как сдать HSK: десять шагов по порядку и четыре, которые зависят не от вас
 article	kak-sostavlyat-predlozheniya-na-kitajskom	Как составлять предложения на китайском: базовая схема и логика порядка слов
 article	kak-stavyat-ocenki-v-kitae	Как ставят оценки в Китае: 100-балльная система, запрет на рейтинги и культ результата
 article	kak-uchatsya-kitajskie-shkolniki	Как учатся китайские школьники: предметы, языки, учебный год и нагрузка по неделям
@@ -83,6 +111,7 @@ article	kakaya-religiya-v-kitae	Какая религия в Китае: кон�
 article	kakie-bukvy-v-kitayskom-yazyke	Какие буквы в китайском языке? Разбираем, почему их нет и что учить вместо них
 article	kakie-lekarstva-vzyat-s-soboy-v-kitay	Какие лекарства взять с собой в Китай
 article	kakoj-kitajskij-uchit	Какой китайский учить: упрощённые иероглифы или традиционные и когда выбор действительно есть
+article	kakoy-uroven-hsk-nujen-dlya-postupleniya	Какой уровень HSK нужен для поступления: сводка по всем ступеням
 article	kitajskie-poslovicy-i-pogovorki	Китайские пословицы и поговорки: народная мудрость в нескольких иероглифах
 article	kitajskie-primety-i-sueveriya-tri-mekhanizma	Китайские приметы и суеверия: три механизма, новогодние запреты и год своего знака
 article	kitajskie-vuzy-dlya-russkikh-studentov-bez-znaniya-yazyka	Китайские вузы для русских студентов без знания языка: какие программы есть на английском
@@ -124,9 +153,11 @@ article	luchshie-kitajskie-knigi	Лучшие китайские книги: о�
 article	magistratura-v-kitae-leksicheskiy-navigator	Магистратура в Китае: лексический навигатор по языку университета
 article	matematika-na-csca-kak-ponimat-usloviya-zadach	Математика на CSCA: как понимать условия задач
 article	medicinskoe-obrazovanie-v-kitae	Медицинское образование в Китае: сколько учиться на врача и признают ли диплом
+article	mejdunarodnye-kzameny-po-kitayskomu	Международные экзамены по китайскому: какой из них ваш и почему одного мало
 article	mestoimeniya-v-kitayskom-yazyke	Местоимения в китайском языке: 我, 你, 他 без падежей, множественное число через 们 и вежливое 您
 article	mesyacy-na-kitayskom	Месяцы на китайском: почему их не нужно запоминать по отдельности
 article	minus-na-minus-daet-plus-kak-rabotaet-dvoynoe-otricanie	Минус на минус даёт плюс: как работает двойное отрицание в китайском языке
+article	mojno-li-sdat-hsk-onlayn	Можно ли сдать HSK онлайн: три условия, от которых зависит ответ
 article	mozhno-li-studentam-rabotat-v-kitae	Можно ли студентам работать в Китае: что разрешает виза и где проходят границы
 article	nacionalnoe-jivotnoe-kitaya-bolshaya-panda	Национальное животное Китая: большая панда
 article	nacionalnye-cvety-kitaya	Национальные цветы Китая: пион, слива мэйхуа и спор о главном символе
@@ -134,14 +165,17 @@ article	napitki-na-kitayskom	Напитки на китайском: вода, �
 article	narechiya-v-kitayskom	Наречия в китайском: 很, 也, 都 и почему их место в предложении строго фиксировано
 article	neschastlivoe-chislo-v-kitae	Несчастливое число в Китае: четвёрка, её двузначные усиления и те числа, о которых говорят реже
 article	nol-po-kitayski	Ноль по-китайски: иероглиф 零, кружок 〇 и почему этот знак значит «мелочь»
+article	obrazovanie-v-rossii-i-kitae	Образование в России и Китае: чем системы похожи и где принципиально расходятся
 article	obuchenie-v-kitae-dlya-russkikh	Обучение в Китае для русских: четыре входа в вуз и что каждый стоит
 article	obuchenie-v-kitae-dlya-russkikh-posle-11-klassa	Обучение в Китае для русских после 11 класса: что подавать, пока аттестата нет
 article	obuchenie-v-kitae-posle-9-klassa-chto-realno-vozmozhno	Обучение в Китае после 9 класса: что реально возможно в 15–16 лет и чем занять два года
 article	ogon-na-kitayskom-ieroglif	Огонь на китайском: иероглиф 火, его четыре точки внизу и слова, которые из него выросли
+article	olimpiada-po-kitayskomu-yazyku	Олимпиада по китайскому языку: почему подготовка к экзамену к ней не готовит
 article	onlajn-repetitor-po-kitajskomu-yazyku-chem-on-otlichaetsya	Онлайн-репетитор по китайскому языку: чем он отличается от школы и что проверить до первого занятия
 article	ot-hsk-1-do-hsk-4-kak-menyautsya-trebovaniya-k-kolichestvu	От HSK 1 до HSK 4: как меняются требования к количеству иероглифов и слов
 article	passivnyy-zalog-v-kitayskom	Пассивный залог в китайском: конструкция с 被 и почему её используют реже, чем кажется
 article	pochemu-kitay-nazyvaut-podnebesnoy	Почему Китай называют Поднебесной: смысл слова 天下 и древняя картина мира
+article	podgotovka-k-hsk	Подготовка к HSK: материалы, приложения и упражнения
 article	podgotovka-k-hsk-4	Подготовка к HSK 4
 article	poryadkovye-chislitelnye-v-kitayskom-yazyke	Порядковые числительные в китайском языке: 第一, 第二 и случаи, где 第 не ставят
 article	poryadok-chert-v-kitayskih-ieroglifah	Порядок черт в китайских иероглифах: восемь базовых черт и правила, по которым собирается знак
@@ -150,12 +184,26 @@ article	postuplenie-v-kitaj-bez-egeh-chto-trebuet-vuz	Поступление в 
 article	postuplenie-v-vuz-kitaya	Поступление в вуз Китая: как выбрать университет и что важнее рейтинга
 article	pravila-v-kitayskih-shkolah	Правила в китайских школах: дисциплина, форма и распорядок, удивляющий иностранцев
 article	prazdnik-fonarey	Праздник фонарей: чем завершается китайский Новый год и почему именно фонарями
+article	predlogi-v-kitayskom	Предлоги в китайском: 在, 给, 对 и почему многие из них — бывшие глаголы
 article	privet-po-kitajski	«Привет» по-китайски: как пишется 你好 и почему отдельного иероглифа «здравствуйте» нет
+article	probnyy-test-hsk-onlayn	Пробный тест HSK онлайн: где бесплатно проверить себя и как разбирать ошибки
+article	prohodnye-bally-hsk	Проходные баллы HSK: сколько нужно набрать на каждом уровне, чтобы сдать
+article	prostye-predlojeniya-na-kitayskom	Простые предложения на китайском: типы и схемы, с которых строится речь
 article	rabota-v-kitae-dlya-inostranca	Работа в Китае для иностранца: визы, востребованные сферы и с чего начать
 article	razdelno-sochetaemye-glagoly	Раздельно-сочетаемые глаголы (离合词) — главная ловушка синтаксиса
 article	razgovornyy-klub-s-nositelem-yazyka-kak-ustroeny	Разговорный клуб с носителем языка: как устроены встречи, кому подходит и что говорить, чтобы не молчать
 article	rechevoj-ehtiket-v-kitae	Речевой этикет в Китае: формулы вежливости и слова, которыми лучше не злоупотреблять
+article	registraciya-na-hsk	Регистрация на HSK: почему запись закрывается за месяц до экзамена
+article	rezultaty-hsk	Результаты HSK: что значит ваш балл и почему 195 и 260 — это один уровень
+article	rodstvenniki-na-kitayskom	Родственники на китайском: почему для каждой тёти и дяди есть отдельное слово
+article	samaya-populyarnaya-socialnaya-set-v-kitae	Самая популярная социальная сеть в Китае: почему WeChat заменяет десяток приложений
 article	samoe-dlinnoe-slovo-v-kitajskom-yazyke	Самое длинное слово в китайском языке: существует ли оно и как вообще считать длину
+article	samye-izvestnye-kitayskie-pisateli	Самые известные китайские писатели: от Лу Синя до нобелиата Мо Яня
+article	schaste-na-kitayskom	Счастье на китайском: 幸福 и 快乐 — почему это разные слова
+article	schetnoe-slovo-dlya-fruktov	Счётное слово для фруктов: 个 для яблока, 串 для винограда, 颗 для мелких
+article	schetnoe-slovo-dlya-jivotnyh	Счётное слово для животных: почему 只 подходит кошке, но не лошади
+article	schetnoe-slovo-dlya-ploskih-predmetov	Счётное слово для плоских предметов: когда 张 не подходит и чем его заменить
+article	schetnoe-slovo-dlya-stulev	Счётное слово для стульев: 把 и неожиданная связь с «рукоятью»
 article	schetnye-slova-v-kitayskom-yazyke	Счётные слова в китайском языке: зачем нужны классификаторы, как они закреплены за предметами и пятнадцать самых частых
 article	sdat-hsk-kak-prohodit-den-kzamena	Сдать HSK: как проходит день экзамена, что взять с собой и где теряют баллы на формате, а не на языке
 article	sdat-yct-kzamenacionnaya-leksika	Сдать YCT: экзаменационная лексика, слова-подсказки в заданиях и знаки, которые дети путают чаще всего
@@ -164,21 +212,60 @@ article	sdobroe-utro-po-kitajski	«Доброе утро» по-китайски
 article	sertifikat-hsk-chto-to-za-kzamen	Сертификат HSK: что это за экзамен, кому он нужен и что подтверждает
 article	seryj-po-kitajski	«Серый» по-китайски: 灰色 huīsè, чтение, написание и случаи, где это слово не подходит
 article	shkola-kitajskogo-yazyka-v-moskve-chto-schitat	Школа китайского языка в Москве: что посчитать, кроме цены занятия
+article	simvol-deneg-v-kitae	Символ денег в Китае: иероглиф 钱, знак валюты и образы богатства в культуре
+article	simvoly-kitayskoy-kultury	Символы китайской культуры: дракон, панда, инь-ян и смыслы, которые они несут
 article	siniy-na-kitayskom	Синий на китайском: 蓝 и его оттенки, а ещё 蓝图, 蓝领 и другие слова, где цвет уже не про цвет
 article	sistema-ocenki-hsk-4	Система оценки HSK 4: как посчитать свой результат и набрать заветные 180+ баллов для вуза
+article	skachat-uchebnik-hsk-1	Скачать учебник HSK 1: что из материалов первого уровня есть в электронном виде
+article	skachat-uchebnik-hsk-2	Скачать учебник HSK 2: две разные книги под один уровень и что есть в цифре
+article	skachat-uchebnik-hsk-4	Скачать учебник HSK 4: это четыре книги, а тетрадей новой серии ещё нет
+article	skolko-deystvuet-sertifikat-hsk	Сколько действует сертификат HSK: срок годности и что он значит на практике
+article	skolko-dlitsya-kzamen-hsk	Сколько длится экзамен HSK: тайминг по уровням и почему время — отдельное испытание
+article	skolko-gotovitsya-k-hsk	Сколько готовиться к HSK: срок считается от вашего уровня, а не до цели
+article	skolko-ieroglifov-v-kitayskom-alfavite	Сколько иероглифов в китайском «алфавите»: сколько знаков насчитали словари и почему точного числа нет
+article	skolko-klassov-uchatsya-v-kitae	Сколько классов учатся в Китае: ступени образования и возраст школьников
+article	skolko-kluchey-v-kitayskom-yazyke	Сколько ключей в китайском языке: полная таблица 214 классических ключей по числу черт
 article	skolko-stoit-metro-v-kitae	Сколько стоит метро в Китае
 article	skolko-stoit-uchyoba-v-kitae	Сколько стоит учёба в Китае: цены на обучение, проживание и скрытые расходы
+article	skolko-zarabatyvaut-perevodchiki-v-kitae	Сколько зарабатывают переводчики в Китае: от чего зависит оплата и почему единой цифры нет
 article	slojno-li-uchit-kitayskiy-s-nulya	Сложно ли учить китайский с нуля: что реально трудно, а что проще, чем кажется
+article	slova-hsk-1	Слова HSK 1: 300 слов, 246 знаков и почему списка по темам не существует
+article	slova-hsk-3	Слова HSK 3: 500 новых слов, 284 знака и почему списков на уровне три
+article	slova-hsk-4	Слова HSK 4: 1000 или 2000 — почему у всех списков разная длина
+article	slova-hsk-po-urovnyam	Слова HSK по уровням: сколько слов нужно и где взять списки
+article	socialnyy-reyting-v-kitae	Социальный рейтинг в Китае: что это на самом деле и сколько в нём мифов
+article	souz-i-v-kitayskom	Союз «и» в китайском: почему 和 соединяет не всё подряд
+article	sravnenie-v-kitayskom	Сравнение в китайском: конструкция с 比 и логика «А по сравнению с Б»
+article	srednyaya-zarplata-v-kitae	Средняя зарплата в Китае: сколько реально платят и насколько это зависит от города
 article	stazhirovka-v-kitae-chto-vam-predlagayut	Стажировка в Китае: что вам предлагают на самом деле и как не остаться молчаливым стажёром
 article	stipendii-v-kitae-dlya-inostrancev	Стипендии в Китае для иностранцев: какие бывают и что они покрывают
+article	stipendiya-csc	Стипендия CSC: как устроен конкурс и как выбрать вуз под заявку
 article	stipendiya-csc-v-kitae-polnyy-gayd-po-polucheniu-dlya-studentov	Полный гайд по получению стипендии CSC в Китае для студентов
 article	stipendiya-pravitelstva-knr-dlya-rossiyan	Стипендия правительства КНР для россиян: как устроен отбор через Минобрнауки
 article	stoit-li-uchit-kitajskij-yazyk	Стоит ли учить китайский язык: как принять решение и когда честный ответ — нет
+article	tablica-kitayskih-kluchey	Таблица китайских ключей: все 214 знаков системы Канси и как ими пользоваться
 article	tapy-izucheniya-kitayskogo	Этапы изучения китайского: от фонетики к иероглифам, грамматике и беглой речи
 article	tekhnicheskij-kitajskij-yazyk	Технический китайский язык: что читать и как писать ТЗ, чтобы завод не додумал
+article	teksty-i-dialogi-dlya-hsk-1-6	Тексты и диалоги для HSK 1–6: как понять, что текст вашего уровня
+article	test-na-uroven-kitayskogo-yazyka	Тест на уровень китайского языка: почему короткий онлайн-тест его не определяет
+article	tony-v-kitayskom-yazyke	Тоны в китайском языке: четыре мелодии, которые меняют смысл одного слога
 article	top-50-bazovyh-glagolov-kitayskogo-yazyka-s-primerami	Топ-50 базовых глаголов китайского языка с примерами
+article	tradicii-kitaycev	Традиции китайцев: семья, старшие и обычаи, которые держатся в современном быту
+article	tradicionnyy-kostum-v-kitae	Традиционный костюм в Китае: ханьфу, ципао и эпохи, которые за ними стоят
+article	uchebnik-hsk-1	Учебник HSK 1: какой том брать и как заниматься по уроку
+article	uchebnik-hsk-2	Учебник HSK 2: какой том брать и что добирать после него
+article	uchebnik-hsk-3	Учебник HSK 3: самый тяжёлый том из младших и чего в нём нет
+article	uchebnik-hsk-4	Учебник HSK 4: сколько слов даёт книга и сколько учить самому
+article	uchebnik-hsk-standard-course	Учебник HSK Standard Course: какой выбрать и как заниматься
+article	uchebniki-hsk-30	Учебники HSK 3.0: какая серия официальная, чем она отличается от старого курса и как по ней заниматься
+article	uchebniki-hsk-v-pdf	Учебники HSK в PDF: где скачать материалы
 article	uchimsya-nazyvat-vremya-chasy-i-minuty-na-kitayskom	Учимся называть время, часы и минуты на китайском
 article	udacha-po-kitajski	«Удача» по-китайски: 好运, 运气 и почему 福 на двери не переворачивают
+article	ukazatelnye-mestoimeniya-v-kitayskom	Указательные местоимения в китайском: 这 и 那 и почему «это» и «то» зависят от близости
+article	urovni-kitayskogo-yazyka-i-ih-opisanie	Уровни китайского языка и их описание: что вы реально умеете на каждой ступени
+article	urovni-znaniya-kitayskogo	Уровни знания китайского: как устроена шкала HSK и что меняет реформа
+article	uvajitelnye-obrascheniya-v-kitae	Уважительные обращения в Китае: 师傅, 老师, 老板 и логика вежливости
+article	v-kakih-stranah-cifra-4-oznachaet-smert	В каких странах цифра 4 означает смерть: Китай, Япония, Корея и общий корень суеверия
 article	v-kitae-bukvy-ili-ieroglify-iz-chego-sostoit-kitayskaya-pismennost	В Китае буквы или иероглифы: из чего состоит китайская письменность
 article	vesna-po-kitayski--ieroglif--i-umenie-chuvstvovat-kontekst	Весна по-китайски: 春天, иероглиф 春 и умение чувствовать контекст
 article	ya-tebya-lublu-po-kitayski	«Я тебя люблю» по-китайски: 我爱你, его тоны и более сдержанные способы сказать то же самое
@@ -190,14 +277,3 @@ article	za-kakoe-vremya-realno-vyuchit-kitayskiy	За какое время ре
 article	za-skolko-mojno-vyuchit-kitayskiy-yazyk-s-nulya	За сколько можно выучить китайский язык с нуля
 article	zachem-uchit-kitayskiy-yazyk	Зачем учить китайский язык: экономика, культура и неожиданные бонусы для мозга
 article	znachenie-cvetov-v-kitae	Значение цветов в Китае: краткий путеводитель по символике основных оттенков
-page	/	Главная
-page	/about	О школе
-page	/article/	Раздел «Статьи»
-page	/business	Корпоративное обучение
-page	/hsk-exam	Подготовка к HSK
-page	/ieroglifika	Курс иероглифики
-page	/kitayskiy-dlya-detey	Китайский для детей
-page	/ks-indiv	Индивидуальные занятия
-page	/ks-university	Поступление в вузы Китая
-page	/onlayn-kursy-kitayskogo	Онлайн-курсы китайского
-page	/teachers	Преподаватели
