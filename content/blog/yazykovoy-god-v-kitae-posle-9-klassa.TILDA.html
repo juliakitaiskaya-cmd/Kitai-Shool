@@ -1,0 +1,436 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&display=swap');
+
+#ks-wrap{
+  --brick:#A41E3A;--brick-deep:#841630;--brick-soft:#F7E6EB;
+  --ink:#2C2420;--ink-2:#5A4F45;--taupe:#8B7D6B;--taupe-soft:#B8AC9C;
+  --cream:#FAF7F2;--cream-2:#F3EDE3;--surface:#FFFFFF;--highlight:#FCF6E2;
+  --hairline:#EAE3D8;--hairline-2:#DED5C6;--shadow-card:0 2px 14px rgba(44,36,32,.06);
+  --r-sm:12px;--r-md:16px;--r-lg:22px;--r-btn:14px;--r-pill:999px;
+  --fd:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --fs:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --fh:'Noto Serif SC','Songti SC','SimSun',serif;
+  max-width:1120px;margin:0 auto;padding:28px 22px 48px;
+  display:flex;gap:44px;align-items:flex-start;background:var(--cream);
+  font-family:var(--fs)!important;color:var(--ink-2);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;
+}
+#ks-wrap *{box-sizing:border-box}
+#ks-art{flex:1 1 auto;min-width:0}
+#ks-side{flex:0 0 300px;align-self:flex-start;height:fit-content;position:sticky!important;top:90px;padding-top:12px}
+#ks-side .side-card{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);padding:20px 22px;margin-bottom:18px;box-shadow:var(--shadow-card)}
+#ks-side .side-h{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe)!important;margin:0 0 12px}
+#ks-side .side-note{font-family:var(--fs)!important;font-size:13px;line-height:1.45;color:var(--taupe)!important;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--hairline)}
+#ks-side .side-link{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--hairline);color:var(--ink)!important;text-decoration:none;font-family:var(--fs)!important;font-size:14.5px;font-weight:500}
+#ks-side .side-link:last-of-type{border-bottom:0}
+#ks-side .side-link:hover{color:var(--brick)!important}
+#ks-side .side-link svg{flex:0 0 auto;width:15px;height:15px;color:var(--brick)}
+#ks-side .side-btn{display:block!important;text-align:center;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:14.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:12px 18px!important;margin-top:14px}
+#ks-side .side-btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .crumbs{font-size:13px;color:var(--taupe);margin-bottom:26px}
+#ks-art .crumbs a{color:var(--taupe);text-decoration:none}#ks-art .crumbs a:hover{color:var(--brick)}
+#ks-art .eyebrow{font-family:var(--fs)!important;font-size:12.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 12px}
+#ks-art h1{font-family:var(--fd)!important;font-weight:600;font-size:44px;line-height:1.1;letter-spacing:-.01em;color:var(--ink)!important;margin:0 0 20px}
+#ks-art h2{font-family:var(--fd)!important;font-weight:600;font-size:33px;line-height:1.14;color:var(--ink)!important;margin:52px 0 16px;padding-top:30px;border-top:1px solid var(--hairline)}
+#ks-art h3{font-family:var(--fd)!important;font-weight:600;font-size:23px;line-height:1.22;color:var(--ink)!important;margin:30px 0 8px}
+#ks-art .italic{font-style:italic!important;font-weight:600;color:var(--brick)!important}
+#ks-art p{font-family:var(--fs)!important;margin:0 0 16px;color:var(--ink-2)}
+#ks-art a{color:var(--brick)}
+#ks-art .passport{font-size:19px;line-height:1.55;color:var(--ink)!important}
+#ks-art .hanline{font-family:var(--fh)!important;color:var(--brick);font-weight:500}
+#ks-art .ks-hero{margin:6px 0 8px}
+#ks-art .ks-hero img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig{margin:30px 0}
+#ks-art figure.ks-fig img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig figcaption{font-size:13.5px;line-height:1.5;color:var(--taupe)!important;margin:12px 0 0;text-align:center}
+
+#ks-art .byline{display:flex;align-items:center;gap:14px;margin:0 0 30px;padding:14px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+#ks-art .byline img{width:52px;height:52px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .byline>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .byline>div{min-width:0}
+#ks-art .byline .n{font-weight:600;color:var(--ink)!important;font-size:15.5px}
+#ks-art .byline .r{font-size:13px;color:var(--taupe)!important;line-height:1.4}
+#ks-art .byline time{font-size:13px;color:var(--taupe)!important}
+
+#ks-art .tldr{background:var(--brick-soft);border-left:4px solid var(--brick);padding:20px 24px;margin:28px 0;border-radius:0 var(--r-md) var(--r-md) 0}
+#ks-art .tldr>b{display:block;font-family:var(--fs)!important;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin-bottom:8px}
+#ks-art .tldr p{margin:0;color:var(--ink)!important}
+#ks-art .tldr p b{font-weight:700;color:var(--ink)!important}
+
+#ks-art .ks-quote{margin:24px 0;padding:20px 24px;background:var(--surface);border:1px solid var(--hairline);border-left:4px solid var(--brick);border-radius:0 var(--r-md) var(--r-md) 0;font-family:var(--fd)!important;font-size:22px;line-height:1.35;color:var(--ink)!important}
+#ks-art .ks-quote p{margin:0 0 10px;font-family:var(--fd)!important;color:var(--ink)!important}
+#ks-art .ks-quote cite{display:block;font-family:var(--fs)!important;font-style:normal;font-size:13.5px;color:var(--taupe)!important}
+
+#ks-art .table-wrap{overflow-x:auto;margin:20px 0}
+#ks-art table{border-collapse:separate;border-spacing:0;width:100%;font-size:15.5px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+#ks-art caption{text-align:left;font-family:var(--fs)!important;font-size:13.5px;color:var(--taupe)!important;margin-bottom:10px;line-height:1.45}
+#ks-art th,#ks-art td{border-bottom:1px solid var(--hairline);padding:11px 15px;text-align:left;vertical-align:top}
+#ks-art thead th{background:var(--cream-2);color:var(--ink)!important;font-weight:600;font-size:13px;border-bottom:1px solid var(--hairline-2)}
+#ks-art thead th:first-child{border-top-left-radius:var(--r-md)}#ks-art thead th:last-child{border-top-right-radius:var(--r-md)}
+#ks-art tbody tr:last-child td{border-bottom:0}
+#ks-art tbody tr:last-child td:first-child{border-bottom-left-radius:var(--r-md)}#ks-art tbody tr:last-child td:last-child{border-bottom-right-radius:var(--r-md)}
+#ks-art tbody td:first-child{font-weight:600;color:var(--ink)!important}
+#ks-art .han-cell{font-family:var(--fh)!important;font-size:19px;color:var(--brick)!important;font-weight:700}
+#ks-art .note{font-size:14.5px;line-height:1.55;color:var(--ink-2)!important;background:var(--highlight);border:1px solid var(--hairline);border-radius:var(--r-sm);padding:14px 18px;margin:18px 0}
+#ks-art .han-big{font-family:var(--fh)!important;color:var(--brick)!important;font-weight:700}
+
+#ks-art .story{background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:24px 28px;margin:28px 0}
+#ks-art .story .lbl{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 10px}
+#ks-art .story p:last-child{margin:0}
+
+#ks-art .ksfaq__list{margin:8px 0 0;padding:0}
+#ks-art .ksfaq-item{border-top:1px solid var(--hairline)}#ks-art .ksfaq-item:last-child{border-bottom:1px solid var(--hairline)}
+#ks-art .ksfaq-q{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;padding:20px 4px;font-family:var(--fd)!important;font-weight:600;font-size:21px;line-height:1.3;color:var(--ink)!important}
+#ks-art .ksfaq-q::-webkit-details-marker{display:none}#ks-art .ksfaq-q:hover{color:var(--brick)!important}
+#ks-art .ksfaq-chev{flex:0 0 auto;width:9px;height:9px;margin:0 6px 4px 0;border-right:2px solid var(--taupe-soft);border-bottom:2px solid var(--taupe-soft);transform:rotate(45deg);transition:.22s}
+#ks-art .ksfaq-item[open] .ksfaq-chev{transform:rotate(225deg);border-color:var(--brick)}
+#ks-art .ksfaq-a{padding:0 4px 22px}#ks-art .ksfaq-a p{font-size:16px;line-height:1.7;color:var(--ink-2)!important;margin:0}
+
+#ks-art .cta{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:28px 30px;margin:34px 0;box-shadow:var(--shadow-card)}
+#ks-art .cta p{color:var(--ink-2)!important}#ks-art .cta p:last-child{margin:0}
+#ks-art .btn{display:inline-block!important;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:15.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:13px 26px!important;margin:6px 0 2px}
+#ks-art .btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .sources{margin:34px 0 0;padding:22px 24px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md)}
+#ks-art .sources h2{font-size:22px;margin:0 0 12px;padding:0;border:0}
+#ks-art .sources ol{margin:0;padding-left:20px}#ks-art .sources li{font-size:14px;line-height:1.6;color:var(--ink-2)!important;margin-bottom:8px}
+#ks-art .sources a{color:var(--brick);text-decoration:none;border-bottom:1px solid rgba(164,30,58,.3)}
+
+#ks-art .sign{font-family:var(--fd)!important;font-style:italic;font-size:21px;color:var(--ink)!important;margin-top:32px}
+#ks-art .sign .han{font-family:var(--fh)!important;font-style:normal;color:var(--brick)}
+#ks-art .tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+#ks-art .tags span{font-size:12.5px;color:var(--taupe)!important;background:var(--surface);border:1px solid var(--hairline-2);border-radius:var(--r-pill);padding:5px 13px}
+
+#ks-art .author-card{display:flex;gap:20px;align-items:flex-start;margin-top:40px;padding:26px 28px;background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg)}
+#ks-art .author-card img{width:88px;height:88px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .author-card>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .author-card>div{min-width:0}
+#ks-art .author-card .lbl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);margin:0 0 6px}
+#ks-art .author-card h3{font-family:var(--fd)!important;font-size:24px;margin:0 0 8px;color:var(--ink)!important}
+#ks-art .author-card p{font-size:14.5px;line-height:1.6;color:var(--ink-2)!important;margin:0 0 10px}
+#ks-art .author-card a{color:var(--brick);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(164,30,58,.35)}
+
+#ks-art .ok{color:#1E7A46!important;font-weight:700}
+#ks-art .bad{color:var(--brick)!important;font-weight:700;text-decoration:line-through}
+@media(max-width:900px){#ks-wrap{flex-direction:column;gap:0;padding:24px 16px 44px;overflow-x:hidden;align-items:stretch}#ks-art{width:100%;max-width:100%}#ks-side{position:static!important;top:auto;flex:1 1 auto;width:100%;order:2;margin-top:8px;padding-top:0}}
+@media(max-width:600px){#ks-art h1{font-size:29px}#ks-art h2{font-size:24px}#ks-art .author-card{flex-direction:column}}
+#ks-art .han{font-family:var(--fh)!important;white-space:nowrap;font-weight:600}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kitai-school.ru/article/yazykovoy-god-v-kitae-posle-9-klassa#article",
+      "headline": "Языковой год в Китае после 9 класса: аттестат не нужен, а возраст решает",
+      "description": "Разбор одного узкого вопроса: что именно закрывает дорогу на языковую программу в Китае сразу после девятого класса. Аттестат о полном среднем образовании там не требуют — его спрашивают на бакалавриате и в колледже, а языковая программа к ступеням высшего образования не относится. Решает другое: нижняя возрастная граница приёма в шестнадцать лет, тогда как девятый класс заканчивают обычно в пятнадцать. Отдельно разобрано, на какую дату вузы считают возраст — на день подачи заявки или на день начала занятий, — потому что для тех, у кого день рождения приходится на осень, это определяет, в какой набор подавать. Показано, что открыто в каждом возрасте от пятнадцати до восемнадцати, что спросить у приёмной комиссии и почему аттестат всё равно понадобится после курса.",
+      "image": "assets/d9-hero.png",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {"@id": "https://kitai-school.ru/#yulia-goryaina"},
+      "publisher": {"@id": "https://kitai-school.ru/#org"},
+      "mainEntityOfPage": "https://kitai-school.ru/article/yazykovoy-god-v-kitae-posle-9-klassa",
+      "about": {
+        "@type": "Thing",
+        "name": "Языковые программы в Китае для несовершеннолетних"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kitai-school.ru/#yulia-goryaina",
+      "name": "Юлия Горяина",
+      "url": "https://kitai-school.ru/about",
+      "jobTitle": "Китаист, лингвокоуч, основатель Kitai School",
+      "worksFor": {"@id": "https://kitai-school.ru/#org"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Шаньдунский университет (山东大学)"},
+      "description": "Китаист и лингвокоуч, докторант Шаньдунского университета (山大), преподаватель МГУ ВШБ, более 20 лет практики. Основатель международной лицензированной онлайн-школы Kitai School.",
+      "image": "https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://kitai-school.ru/#org",
+      "name": "Kitai School",
+      "url": "https://kitai-school.ru",
+      "description": "Международная лицензированная онлайн-школа китайского языка: групповые и индивидуальные занятия, подготовка к HSK и HSKK.",
+      "sameAs": ["https://t.me/kitai_school"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://kitai-school.ru/article/yazykovoy-god-v-kitae-posle-9-klassa#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "Можно ли поехать на языковой год в Китай после 9 класса?", "acceptedAnswer": {"@type": "Answer", "text": "Можно, но не сразу. Языковую программу часть вузов открывает с шестнадцати лет, а девятый класс заканчивают обычно в пятнадцать. Получается пауза от нескольких месяцев до года — в зависимости от того, когда у вас день рождения и на какую дату вуз считает возраст."}},
+        {"@type": "Question", "name": "Нужен ли аттестат для языковой программы?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Аттестат о полном среднем образовании требуют для бакалавриата и колледжа, а языковая программа к ступеням высшего образования не относится — её проходят отдельно. Обычно просят документ об основном общем образовании и справку из школы, если вы ещё учитесь."}},
+        {"@type": "Question", "name": "Что делать, если шестнадцать исполняется осенью?", "acceptedAnswer": {"@type": "Answer", "text": "Выяснить у вуза, на какую дату он считает возраст: на день подачи заявки или на день начала занятий. Это разные вещи, и у разных вузов по-разному. Если смотрят на начало занятий, иногда выручает весенний набор вместо осеннего."}},
+        {"@type": "Question", "name": "Берут ли на языковой год всех шестнадцатилетних?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, и это важно. Шестнадцать лет — нижняя граница у части вузов, но не у всех: многие принимают только совершеннолетних. Поэтому первый вопрос приёмной комиссии не про документы, а про то, берут ли они несовершеннолетних вообще."}},
+        {"@type": "Question", "name": "Можно ли после языкового года сразу на бакалавриат?", "acceptedAnswer": {"@type": "Answer", "text": "Не в обход аттестата. Языковой год не выдаёт документ об образовании и не заменяет его: на бакалавриат без аттестата о полном среднем не возьмут ни с каким уровнем языка. Школу придётся закончить — дома, дистанционно или экстерном."}},
+        {"@type": "Question", "name": "Чем заняться, пока ждёшь шестнадцати?", "acceptedAnswer": {"@type": "Answer", "text": "Учить язык дома: это единственное, что потом не придётся наверстывать. Разница между приездом с нуля и приездом со вторым-третьим уровнем огромная, и первый семестр на месте у подготовленного уходит не на алфавит, а на речь."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kitai-school.ru/article/yazykovoy-god-v-kitae-posle-9-klassa#breadcrumbs",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://kitai-school.ru"},
+        {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://kitai-school.ru/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Языковой год в Китае после 9 класса: аттестат не нужен, а возраст решает", "item": "https://kitai-school.ru/article/yazykovoy-god-v-kitae-posle-9-klassa"}
+      ]
+    }
+  ]
+}
+</script>
+<div id="ks-wrap">
+<main id="ks-art">
+<article>
+<p class="eyebrow">Учёба в Китае</p>
+<h1>Языковой год в Китае после 9 класса: <span class="italic">аттестат не нужен, а возраст решает</span></h1>
+
+<div class="byline">
+  <a href="https://kitai-school.ru/about" target="_blank" rel="noopener"><img src="https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg" alt="Юлия Горяина, основатель Kitai School"></a>
+  <div>
+    <div class="n">Юлия Горяина</div>
+    <div class="r">Китаист, докторант Шаньдунского университета (山大), основатель Kitai School</div>
+    <time datetime="2026-12-01">1 декабря 2026</time>
+  </div>
+</div>
+
+<figure class="ks-hero"><img src="assets/d9-hero.png" alt="Два шлагбаума на входе в языковую программу: шлагбаум с надписью «аттестат» поднят, шлагбаум «возраст: шестнадцать» опущен" width="1200" height="630"></figure>
+
+<p class="lead">Про аттестат волнуются зря. <b>На языковую программу его не спрашивают</b> — это не ступень высшего образования, и документ о полном среднем там не нужен. Дорогу закрывает совсем другое: нижняя граница приёма.</p>
+
+<p>Разберу оба барьера по отдельности, покажу, что открыто в пятнадцать, шестнадцать и семнадцать, и назову деталь, из-за которой семьи теряют полгода, — дату, на которую вуз считает возраст.</p>
+
+<h2>Короткий ответ: <span class="italic">дело не в аттестате</span></h2>
+
+<p>Запрос звучит как «можно ли без аттестата», и отвечу на него сразу: <b>да, можно.</b> Языковая программа не относится к ступеням высшего образования, и документ о полном среднем для неё не требуется.</p>
+
+<p>Обычно у вас попросят другое: документ об основном общем образовании — тот, что выдают после девятого, — и справку из школы, если вы продолжаете учиться.</p>
+
+<p><b>А теперь плохая часть.</b> Нижняя граница приёма на языковую программу у части вузов — шестнадцать лет, а девятый класс заканчивают обычно в пятнадцать.</p>
+
+<p>Получается пауза: от нескольких месяцев до года, в зависимости от того, когда у вас день рождения. Не из-за документов, не из-за языка и не из-за денег.</p>
+
+<h2>Два барьера, <span class="italic">и работает только один</span></h2>
+
+<p>Эти две вещи постоянно сваливают в кучу, хотя они устроены по-разному и проверяются в разных местах.</p>
+
+<table class="ks-tab ks-barriers">
+  <caption>Чем отличаются документ и возраст как условия приёма.</caption>
+  <thead><tr><th>Барьер</th><th>Что это</th><th>Где работает</th><th>Языковая программа</th></tr></thead>
+  <tbody>
+    <tr class="open"><td><b>Документ об образовании</b></td><td>аттестат о полном среднем</td><td>для бакалавриата и колледжа</td><td class="yes">для языковой программы не нужен</td></tr>
+    <tr><td><b>Возраст</b></td><td>нижняя граница приёма</td><td>для всех программ</td><td class="no">для языковой это шестнадцать</td></tr>
+  </tbody>
+</table>
+
+<p><b>Верхняя строка снимается сама.</b> Документ об образовании нужен там, где вы поступаете на ступень: в колледж или на бакалавриат. Язык — не ступень, и аттестат здесь ни при чём.</p>
+
+<p>Нижняя строка не снимается ничем, кроме времени. Возраст — единственное условие, которое нельзя закрыть ни справкой, ни подготовкой, ни хорошим сертификатом по языку.</p>
+
+<p>Путаница между ними стоит дорого именно потому, что барьеры проверяются в разных местах. Документы смотрит приёмная комиссия, когда заявка уже подана, а возраст отсекается на первом же шаге — часто автоматически, формой на сайте.</p>
+
+<p>Отсюда и типичная картина: семья полгода собирает бумаги, переводит и заверяет, а заявка не проходит дальше первой проверки. Причём по причине, которую можно было выяснить за одно письмо.</p>
+
+<p>Что требует вуз вместо экзаменов и почему аттестат так важен на других ступенях, разобрано отдельно: <a href="https://kitai-school.ru/article/postuplenie-v-kitaj-bez-egeh-chto-trebuet-vuz" target="_blank" rel="noopener">какие документы заменяют вступительные экзамены</a>.</p>
+
+<h2>Что открыто <span class="italic">в пятнадцать, шестнадцать и семнадцать</span></h2>
+
+<p>Картина по годам выглядит так. В правой колонке то, чем имеет смысл заниматься в этом возрасте.</p>
+
+<table class="ks-tab ks-ages">
+  <caption>Что открывается в каждом возрасте и что делать сейчас.</caption>
+  <thead><tr><th>Возраст</th><th>Что открыто</th><th>Что делать</th></tr></thead>
+  <tbody>
+    <tr><td><b>Пятнадцать лет</b></td><td>ничего из длинных программ</td><td>учить язык дома и заканчивать школу</td></tr>
+    <tr class="key"><td><b>Шестнадцать лет</b></td><td>языковая программа в части вузов</td><td>искать вуз, который берёт несовершеннолетних</td></tr>
+    <tr><td><b>Семнадцать лет</b></td><td>языковая программа шире, выбор больше</td><td>сверять сроки с окончанием школы</td></tr>
+    <tr><td><b>Восемнадцать лет</b></td><td>языковая программа и ступени с аттестатом</td><td>выбирать между языком и сразу программой</td></tr>
+  </tbody>
+</table>
+
+<p><b>Первая строка самая обидная.</b> В пятнадцать не открыто ничего из длинных программ — и это не придирка отдельного вуза, а общая нижняя граница, ниже которой приём просто не предусмотрен.</p>
+
+<p>Выделенная строка — та, ради которой всё и затевается. В шестнадцать языковая программа действительно открывается, но не везде: часть вузов принимает только совершеннолетних, и это надо выяснять поимённо.</p>
+
+<figure class="ks-fig"><img src="assets/d9-info.png" alt="Линейка возрастов от пятнадцати до восемнадцати лет и отметки, что открывается на каждом году" width="1200" height="520"><figcaption>Между выпуском из девятого класса и правом подать заявку лежит от нескольких месяцев до года.</figcaption></figure>
+
+<p>Перечня вузов, которые берут с шестнадцати, я не приведу: он меняется от набора к набору, а проверяется одним письмом в приёмную комиссию.</p>
+
+<p>Подробный разбор того, что вообще возможно в пятнадцать и шестнадцать лет — от школьной ступени до коротких поездок, — у нас отдельно: <a href="https://kitai-school.ru/article/obuchenie-v-kitae-posle-9-klassa-chto-realno-vozmozhno" target="_blank" rel="noopener">полный разбор возможностей для подростка</a>.</p>
+
+<h2>Дата, <span class="italic">на которую считают возраст</span></h2>
+
+<p>Вот деталь, из-за которой теряют целый набор. Шестнадцать лет — это понятно. Непонятно другое: <b>на какой день вуз смотрит.</b></p>
+
+<p>Вариантов два, и оба встречаются:</p>
+
+<ul class="ks-list">
+  <li><b>На день начала занятий.</b> Тогда можно подать заявку пятнадцатилетним, если к сентябрю вам уже исполнится шестнадцать.</li>
+  <li><b>На день подачи заявки.</b> Тогда подавать до дня рождения бесполезно, даже если к занятиям вы станете старше.</li>
+</ul>
+
+<p>Разница в несколько месяцев решает, в какой набор вы попадаете. Для тех, у кого день рождения летом или осенью, это и есть главный вопрос ко всей затее.</p>
+
+<p><b>Спрашивать нужно прямо и письмом</b>, одной фразой: на какую дату вы считаете возраст поступающего. Ответ приходит обычно коротким и однозначным.</p>
+
+<p>И ещё одно, что стоит знать заранее: наборов в году обычно не один, и если вы не проходите по возрасту в осенний, иногда выручает следующий. Как устроены наборы и сроки подачи: <a href="https://kitai-school.ru/article/kak-postupit-na-yazykovye-kursy-v-kitaj-kalendar-podachi" target="_blank" rel="noopener">календарь подачи и что приходит в ответ</a>.</p>
+
+<div class="story">
+  <b>Из личного опыта</b>
+  <p>Мама написала мне в июне, сразу после выпускного девятого класса. Дочь выучила язык до второго уровня, документы собраны, вуз выбран — оставалось отправить заявку.</p>
+  <p>Я спросила дату рождения. Шестнадцать исполнялось в ноябре, а занятия начинались в сентябре, и на дату начала девочке было пятнадцать.</p>
+  <p><b>Это и решило всё.</b> Вуз считал возраст на день начала занятий, и заявку отклонили бы ещё на первой проверке — не из-за документов и не из-за языка.</p>
+  <p>Мы написали в приёмную комиссию и спросили прямо, на какую дату они смотрят. Ответ пришёл через неделю и был коротким: на день начала семестра.</p>
+  <p>Значит, подавать имело смысл на весенний набор, а не на осенний. Полгода ожидания вместо года — и это уже совсем другая новость.</p>
+  <p><b>Самое досадное в этой истории</b> — что про аттестат они волновались всю весну. Собирали справки, искали, чем его заменить. А спрашивать надо было не про бумаги, а про дату.</p>
+  <p>Второй случай был ровно обратный. Мальчику исполнялось шестнадцать в августе, и он успевал на осенний набор впритык.</p>
+  <p>Там мы наоборот проверили, не смотрит ли вуз на дату подачи — потому что в апреле ему было пятнадцать. Оказалось, смотрит на начало занятий, и он прошёл.</p>
+</div>
+
+<h2>Что спросить у вуза, <span class="italic">если вам шестнадцать</span></h2>
+
+<p>Четыре вопроса, которые экономят месяцы. Задавать их лучше письмом и до того, как вы начали собирать документы.</p>
+
+<ul class="ks-list">
+  <li><b>Берёте ли вы несовершеннолетних на языковую программу?</b> это первый вопрос, и ответ бывает отрицательным.</li>
+  <li><b>Какие документы вы просите вместо аттестата?</b> обычно справка из школы и документ об основном общем образовании.</li>
+  <li><b>Нужен ли взрослый на месте и в каком виде?</b> у каждого вуза свой порядок, и он прописан заранее.</li>
+  <li><b>Что будет, если мне исполнится шестнадцать после начала занятий?</b> границу считают на дату, и дата у каждого своя.</li>
+</ul>
+
+<p><b>Первый вопрос отсеивает половину вариантов сразу.</b> «Берёте ли вы несовершеннолетних» — короткий вопрос с коротким ответом, и начинать стоит с него, а не с программы и не со стоимости.</p>
+
+<p>Второй вопрос снимает тревогу про аттестат окончательно: вам назовут конкретный список, и он окажется короче, чем вы думали.</p>
+
+<p>Третий вопрос я задаю осторожно и без подробностей: порядок сопровождения несовершеннолетнего у каждого вуза свой и прописан заранее. Это отдельная тема, и разбирают её в статье про учёбу после девятого класса.</p>
+
+<h2>Если шестнадцать уже есть, <span class="italic">а школа не закончена</span></h2>
+
+<p>Самая частая развилка у тех, кто прошёл по возрасту: ехать сейчас или сначала доучиться. Школу бросать нельзя — аттестат понадобится, — но и ждать выпуска не обязательно.</p>
+
+<p><b>Рабочий вариант обычно такой:</b> перевестись на дистанционную или заочную форму и закрывать школьную программу параллельно с языковой. Нагрузка получается двойная, и это надо честно взвесить до отъезда.</p>
+
+<p>Что стоит продумать заранее: как сдавать школьные аттестации из другой страны, кто подписывает заявления, пока вы несовершеннолетний, и совпадают ли школьные сроки с учебным календарём вуза.</p>
+
+<p>Второй вариант — доучиться дома и уехать уже с аттестатом. Он проще и спокойнее, но год языка тогда сдвигается, а вместе с ним и поступление.</p>
+
+<p><b>Третьего варианта нет.</b> Отучиться год на языке и подать документы в вуз без школьного аттестата не выйдет: этот документ не заменяется ни сертификатом по языку, ни справкой с курсов.</p>
+
+<p>Выбор между первым и вторым — про выносливость, а не про хитрость. Я видела, как вытягивают оба, и видела, как бросают школу на полпути, рассчитывая «разобраться потом».</p>
+
+<h2>Чем занять время <span class="italic">до шестнадцати</span></h2>
+
+<p>Короткий раздел, потому что ответ короткий: <b>языком.</b> Это единственное, что потом не придётся наверстывать на месте.</p>
+
+<p>Разница между приездом с нуля и приездом со вторым-третьим уровнем огромная. У подготовленного первый семестр уходит на речь, у неподготовленного — на то, что спокойно учится дома.</p>
+
+<p>Что успевает дать год домашних занятий и какой уровень считается рабочим на входе: <a href="https://kitai-school.ru/article/hsk-3-kak-sdat-bez-pininya-vyuchit-600-slov-i-ne-soyti-s-uma" target="_blank" rel="noopener">разбор третьего уровня</a>. Маршрут по возрастам, если ребёнок младше: <a href="https://kitai-school.ru/article/kitayskiy-yazyk-dlya-detey-marshrut-po-vozrastam" target="_blank" rel="noopener">маршрут по возрастам для детей</a>.</p>
+
+<p>Если хочется посмотреть страну раньше шестнадцати, существуют короткие форматы с другими правилами приёма — но и пороги там свои, и проверять их надо у организатора: <a href="https://kitai-school.ru/article/lager-v-kitae-s-izucheniem-kitajskogo-chem-on-otlichaetsya" target="_blank" rel="noopener">чем лагерь отличается от курсов</a>.</p>
+
+<h2>После курса аттестат <span class="italic">всё равно понадобится</span></h2>
+
+<p>Это то, о чём думают в последнюю очередь, а стоило бы в первую. Языковой год — не замена школе.</p>
+
+<ul class="ks-list">
+  <li>языковой год аттестат не заменяет и не выдаёт;</li>
+  <li>на бакалавриат без аттестата не возьмут ни с каким уровнем языка;</li>
+  <li>школу придётся закончить — дома, дистанционно или экстерном;</li>
+  <li>сертификат об окончании курсов документом об образовании не является.</li>
+</ul>
+
+<p><b>Вывод короткий:</b> через год вы окажетесь с хорошим китайским и без права подать документы в вуз, если школьный вопрос не решён заранее. Бумага, которую выдают по итогам курсов, подтверждает только посещение занятий.</p>
+
+<p>Отдельно скажу про соблазн «сначала язык, потом разберёмся». Он понятен: уехать хочется сейчас, а школа кажется делом, которое подождёт. Подождать она действительно может, но не исчезнет, и возвращаться к ней придётся с худшими условиями — без расписания, без класса и без привычки.</p>
+
+<p>Как устроена сама ступень бакалавриата и что для неё требуется, разобрано отдельно: <a href="https://kitai-school.ru/article/bakalavriat-v-kitae" target="_blank" rel="noopener">как устроен бакалавриат в Китае</a>. Какие бывают форматы языковых программ и чем они различаются: <a href="https://kitai-school.ru/article/yazykovye-kursy-v-kitae-kakie-byvayut" target="_blank" rel="noopener">три формата языковых курсов</a>.</p>
+
+<p>И последнее, что скажу от себя. Пауза между девятым классом и шестнадцатью годами — не потерянное время, а фора: её хватает, чтобы приехать не новичком. Не знаете, с чего начать эту паузу, — <a href="#popup:zayavka">запишитесь на пробный урок</a>: разберём ваш случай по датам и наметим, до какой ступени реально дойти к отъезду.</p>
+
+<h2>Частые вопросы <span class="italic">(FAQ)</span></h2>
+
+<div class="ksfaq">
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Можно ли поехать на языковой год в Китай после 9 класса?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Можно, но не сразу. Языковую программу часть вузов открывает с шестнадцати лет, а девятый класс заканчивают обычно в пятнадцать. Получается пауза от нескольких месяцев до года — в зависимости от того, когда у вас день рождения и на какую дату вуз считает возраст.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Нужен ли аттестат для языковой программы?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Нет. Аттестат о полном среднем образовании требуют для бакалавриата и колледжа, а языковая программа к ступеням высшего образования не относится — её проходят отдельно. Обычно просят документ об основном общем образовании и справку из школы, если вы ещё учитесь.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Что делать, если шестнадцать исполняется осенью?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Выяснить у вуза, на какую дату он считает возраст: на день подачи заявки или на день начала занятий. Это разные вещи, и у разных вузов по-разному. Если смотрят на начало занятий, иногда выручает весенний набор вместо осеннего.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Берут ли на языковой год всех шестнадцатилетних?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Нет, и это важно. Шестнадцать лет — нижняя граница у части вузов, но не у всех: многие принимают только совершеннолетних. Поэтому первый вопрос приёмной комиссии не про документы, а про то, берут ли они несовершеннолетних вообще.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Можно ли после языкового года сразу на бакалавриат?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Не в обход аттестата. Языковой год не выдаёт документ об образовании и не заменяет его: на бакалавриат без аттестата о полном среднем не возьмут ни с каким уровнем языка. Школу придётся закончить — дома, дистанционно или экстерном.</p></div>
+  </details>
+  <details class="ksfaq-i">
+    <summary class="ksfaq-q"><span>Чем заняться, пока ждёшь шестнадцати?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Учить язык дома: это единственное, что потом не придётся наверстывать. Разница между приездом с нуля и приездом со вторым-третьим уровнем огромная, и первый семестр на месте у подготовленного уходит не на алфавит, а на речь.</p></div>
+  </details>
+</div>
+
+<h2>Источники</h2>
+
+<ul class="ks-list ks-src">
+  <li><b>Требования вузов к поступающим на языковые программы</b> — какие документы просят и с какого возраста принимают.</li>
+  <li><b>Практика Kitai School</b> — переписка с приёмными комиссиями и сопровождение семей с подростками.</li>
+  <li><b>Дата, на которую считают возраст,</b> приведена как наблюдение из этой переписки: единого правила здесь нет, у каждого вуза свой порядок.</li>
+  <li><b>Перечня вузов, которые принимают с шестнадцати, не привожу</b> — он меняется от набора к набору и проверяется одним письмом.</li>
+  <li><b>Опекунство, согласия родителей и план на два года</b> разобраны в отдельной статье и здесь намеренно не повторяются.</li>
+</ul>
+
+<p class="ks-end">Пусть ожидание окажется коротким! <span class="han">厚积薄发</span>！</p>
+
+</article>
+<aside id="ks-side">
+  <div class="side-card">
+    <div class="side-h">Разделы</div>
+    <a class="side-link" href="https://kitai-school.ru/onlayn-kursy-kitayskogo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Онлайн-курсы</a>
+    <a class="side-link" href="https://kitai-school.ru/hsk-exam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>Экзамены HSK</a>
+    <a class="side-link" href="https://kitai-school.ru/kitayskiy-dlya-detey" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M8.5 15a4 4 0 0 0 7 0"/></svg>Китайский детям</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-indiv" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>Индивидуально</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-university" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>Учёба в Китае</a>
+    <p class="side-note">Аттестат на языковую программу не спрашивают. Возраст спрашивают всегда</p>
+    <a class="side-btn" href="#popup:zayavka">Пробный урок →</a>
+  </div>
+</aside>
+</main>
+<script>
+/* Kitai School — sticky-сайдбар (как на «Сроки», но самовосстанавливающийся):
+   снимаем overflow/transform/filter у ВСЕХ предков (до <html>), которые ломают
+   position:sticky. Повторяем несколько раз, т.к. Tilda применяет стили после
+   загрузки. Работает только на ПК; на мобиле сайдбар обычный. */
+(function(){
+  function fix(){
+    if (window.innerWidth <= 900) return;
+    var side = document.getElementById('ks-side'); if (!side) return;
+    var el = side.parentElement;
+    while (el) {
+      var s = getComputedStyle(el);
+      if (/(auto|hidden|scroll|clip)/.test(s.overflow + s.overflowX + s.overflowY)) {
+        el.style.setProperty('overflow','visible','important');
+        el.style.setProperty('overflow-x','visible','important');
+        el.style.setProperty('overflow-y','visible','important');
+      }
+      if (s.transform !== 'none') el.style.setProperty('transform','none','important');
+      if (s.filter !== 'none') el.style.setProperty('filter','none','important');
+      if (s.perspective !== 'none') el.style.setProperty('perspective','none','important');
+      el = el.parentElement;
+    }
+  }
+  fix();
+  document.addEventListener('DOMContentLoaded', fix);
+  window.addEventListener('load', fix);
+  [150,500,1200,2500].forEach(function(t){ setTimeout(fix, t); });
+  window.addEventListener('resize', fix);
+})();
+</script>
+</div>
