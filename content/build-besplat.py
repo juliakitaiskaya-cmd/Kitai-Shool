@@ -11,8 +11,8 @@ OUT = "besplatnyj-yazykovoj-god-v-kitae.html"
 SLUG = "besplatnyj-yazykovoj-god-v-kitae"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/bs-hero.png"
-FIG = "assets/bs-info.png"
+HERO = "https://static.tildacdn.com/tila3934-3064-4032-a366-653765363039/bs-hero.png"
+FIG = "https://static.tildacdn.com/tila6265-6237-4631-b233-363663366565/bs-info.png"
 HERO_ALT = ("Две строки поиска: запрос «какие вузы дают бесплатный языковой год» "
             "перечёркнут, запрос «кто подаёт заявку за меня» отмечен")
 FIG_ALT = ("Лестница из четырёх ступеней поиска: рекомендатель, страница приёма, "
