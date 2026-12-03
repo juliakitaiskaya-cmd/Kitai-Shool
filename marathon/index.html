@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Китайский адвент-марафон «Секретная экспедиция в Китай»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Nunito:wght@500;700;800&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#e60f2d; --deep:#7a0720; --gold:#ffc83d; --orange:#ff7a1a;
+  --pink:#ff4f8b; --teal:#10c6b0; --ink:#2a0a14; --cream:#fff6e4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;color:var(--ink);background:var(--cream);overflow-x:hidden;line-height:1.5}
+h1,h2,h3{font-family:'Unbounded',sans-serif;line-height:1.1}
+.zh{font-family:'Ma Shan Zheng',serif}
+section{padding:72px 20px;position:relative}
+.wrap{max-width:1040px;margin:0 auto;position:relative;z-index:2}
+h2{font-size:clamp(26px,4.4vw,42px);text-align:center;margin-bottom:12px}
+.lead{text-align:center;max-width:640px;margin:0 auto 40px;font-size:18px;opacity:.85}
+.btn{display:inline-block;border:0;cursor:pointer;font:800 18px 'Nunito',sans-serif;color:#5a0010;
+  background:linear-gradient(180deg,#ffe27a,var(--gold));padding:18px 34px;border-radius:60px;text-decoration:none;
+  box-shadow:0 6px 0 #c98b00,0 14px 30px rgba(0,0,0,.25);transition:.15s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 9px 0 #c98b00,0 18px 34px rgba(0,0,0,.3)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #c98b00}
+.pulse{animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 6px 0 #c98b00,0 0 0 0 rgba(255,200,61,.7)}50%{box-shadow:0 6px 0 #c98b00,0 0 0 18px rgba(255,200,61,0)}}
+
+/* HERO */
+.hero{background:radial-gradient(circle at 20% 10%,#ff3a55 0,transparent 45%),radial-gradient(circle at 85% 80%,#ff7a1a 0,transparent 40%),linear-gradient(160deg,#c2061f,#7a0720);
+  color:#fff;text-align:center;padding:40px 20px 110px;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--cream);
+  clip-path:polygon(0 100%,0 60%,5% 40%,10% 60%,15% 40%,20% 60%,25% 40%,30% 60%,35% 40%,40% 60%,45% 40%,50% 60%,55% 40%,60% 60%,65% 40%,70% 60%,75% 40%,80% 60%,85% 40%,90% 60%,95% 40%,100% 60%,100% 100%)}
+.lanterns{position:absolute;top:0;left:0;right:0;height:170px;pointer-events:none}
+.lantern{position:absolute;top:-10px;width:62px;transform-origin:top center;animation:sway 4s ease-in-out infinite}
+.lantern::before{content:"";position:absolute;left:50%;top:-60px;width:2px;height:70px;background:var(--gold)}
+.lantern .body{height:72px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff6a6a,#d90a2c 60%,#9b0018);
+  box-shadow:0 0 36px rgba(255,200,61,.6);display:grid;place-items:center;color:var(--gold);font-size:30px;margin-top:10px;border-top:6px solid var(--gold);border-bottom:6px solid var(--gold)}
+.lantern::after{content:"";display:block;margin:0 auto;width:4px;height:26px;background:var(--gold);border-radius:3px}
+@keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:2px dashed var(--gold);color:var(--gold);padding:8px 20px;border-radius:40px;font-weight:800;margin-top:120px;backdrop-filter:blur(4px)}
+.hero h1{font-size:clamp(34px,7vw,74px);margin:22px 0 10px;text-shadow:0 4px 0 rgba(0,0,0,.25)}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .sub{font-size:clamp(17px,2.4vw,22px);max-width:660px;margin:0 auto 26px;opacity:.95}
+.bigzh{position:absolute;font-size:340px;color:rgba(255,255,255,.07);right:-40px;bottom:-60px;line-height:1;pointer-events:none;user-select:none}
+.bigzh.l{left:-60px;right:auto;top:140px;bottom:auto;font-size:260px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px}
+.chip{background:#fff;color:var(--red);font-weight:800;padding:8px 16px;border-radius:30px;font-size:15px;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.timer{display:flex;gap:12px;justify-content:center;margin:34px 0 8px}
+.tbox{background:rgba(0,0,0,.28);border:2px solid rgba(255,200,61,.5);border-radius:18px;padding:12px 8px;min-width:78px}
+.tbox b{display:block;font:800 34px 'Unbounded';color:var(--gold)}
+.tbox small{font-size:12px;text-transform:uppercase;letter-spacing:1px;opacity:.8}
+.timer-cap{font-size:14px;opacity:.85}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.snow i{position:absolute;top:-20px;color:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(105vh) rotate(360deg)}}
+
+/* ADVENT */
+.advent{background:var(--cream)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.door{perspective:900px;height:210px;cursor:pointer}
+.door .in{position:relative;width:100%;height:100%;transition:transform .7s cubic-bezier(.3,1.4,.5,1);transform-style:preserve-3d}
+.door.open .in{transform:rotateY(180deg)}
+.door .f,.door .b{position:absolute;inset:0;border-radius:24px;backface-visibility:hidden;padding:18px;display:flex;flex-direction:column;justify-content:center}
+.door .f{align-items:center;text-align:center;color:#fff;box-shadow:0 8px 0 rgba(0,0,0,.18);overflow:hidden}
+.door .f .n{font:800 66px 'Unbounded';text-shadow:0 4px 0 rgba(0,0,0,.2)}
+.door .f .d{font-weight:800;opacity:.95}
+.door .f .ico{font-size:34px;position:absolute;top:12px;right:16px}
+.door .b{transform:rotateY(180deg);background:#fff;border:3px solid var(--c);font-size:14px;box-shadow:0 8px 0 rgba(0,0,0,.12)}
+.door .b h3{font-size:16px;color:var(--c);margin-bottom:8px}
+.door .b .w{font-weight:800;margin-top:8px;background:var(--cream);border-radius:10px;padding:6px 10px;font-size:13px}
+.door:hover .in{transform:translateY(-6px)}
+.door.open:hover .in{transform:rotateY(180deg) translateY(-6px)}
+.door.final{grid-column:span 2}
+@media(max-width:520px){.door.final{grid-column:auto}}
+.hint{text-align:center;margin-top:24px;font-weight:700;opacity:.7}
+
+/* INSIDE each day */
+.inside{background:linear-gradient(180deg,#fff0c9,#ffe0a3)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#fff;border-radius:26px;padding:26px 22px;box-shadow:0 8px 0 rgba(0,0,0,.1);transition:.2s}
+.card:hover{transform:translateY(-6px) rotate(-1deg)}
+.card .e{font-size:44px;display:block;margin-bottom:8px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{font-size:15px;opacity:.85}
+
+/* GAME */
+.game{background:linear-gradient(160deg,#5b1fa8,#2a0a5e);color:#fff}
+.game h2{color:var(--gold)}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:460px;margin:0 auto}
+.mc{aspect-ratio:1;perspective:600px;cursor:pointer}
+.mc .in{position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.mc.flip .in{transform:rotateY(180deg)}
+.mc .f,.mc .b{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;display:grid;place-items:center}
+.mc .f{background:linear-gradient(135deg,var(--pink),var(--orange));font-size:34px;box-shadow:0 5px 0 rgba(0,0,0,.3)}
+.mc .b{background:#fff;color:var(--deep);transform:rotateY(180deg);font-weight:800;text-align:center;font-size:15px}
+.mc .b.z{font:44px 'Ma Shan Zheng'}
+.mc.done .b{background:var(--teal);color:#fff}
+.mem-msg{text-align:center;margin-top:20px;min-height:30px;font-weight:800;color:var(--gold);font-size:18px}
+
+/* FINAL */
+.finale{background:linear-gradient(135deg,#ff4f8b,#ff7a1a);color:#fff;overflow:hidden}
+.finale .box{background:rgba(255,255,255,.15);backdrop-filter:blur(6px);border:3px solid rgba(255,255,255,.5);border-radius:36px;padding:44px 28px;text-align:center}
+.song{font:clamp(48px,10vw,96px) 'Ma Shan Zheng';color:var(--gold);text-shadow:0 5px 0 rgba(0,0,0,.25)}
+.pin{font-size:20px;letter-spacing:2px;font-weight:800;margin-bottom:14px}
+.finale p{max-width:620px;margin:10px auto;font-size:18px}
+
+/* PRICE */
+.price{background:var(--cream)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;align-items:stretch}
+.plan{background:#fff;border-radius:30px;padding:32px 26px;text-align:center;box-shadow:0 8px 0 rgba(0,0,0,.1);position:relative;display:flex;flex-direction:column}
+.plan.hot{background:linear-gradient(160deg,var(--red),var(--deep));color:#fff;transform:scale(1.04);box-shadow:0 12px 0 rgba(0,0,0,.25)}
+.plan .tag{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--gold);color:#5a0010;font-weight:800;padding:6px 18px;border-radius:30px;font-size:14px;white-space:nowrap}
+.plan h3{font-size:18px;margin-bottom:6px}
+.plan .p{font:800 54px 'Unbounded';margin:12px 0 2px}
+.plan .p small{font-size:22px}
+.plan .old{text-decoration:line-through;opacity:.6;min-height:24px}
+.plan ul{list-style:none;text-align:left;margin:18px 0 24px;flex:1}
+.plan li{padding:6px 0 6px 30px;position:relative;font-size:15px}
+.plan li::before{content:"✓";position:absolute;left:0;top:5px;width:22px;height:22px;border-radius:50%;background:var(--teal);color:#fff;font-size:13px;display:grid;place-items:center;font-weight:800}
+.plan .btn{font-size:16px;padding:15px 22px}
+.plan:not(.hot) .btn{background:var(--red);color:#fff;box-shadow:0 6px 0 var(--deep)}
+
+/* BONUS */
+.bonus{background:linear-gradient(135deg,#10c6b0,#0a8fa6);color:#fff}
+.bonus .row{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:center}
+.chest{font-size:120px;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-14px) rotate(4deg)}}
+.bonus .txt{max-width:540px}
+.bonus h2{text-align:left}
+.bonus li{margin:8px 0 8px 22px;font-weight:700}
+
+/* FAQ */
+.faq{background:#fff}
+.q{max-width:760px;margin:0 auto 12px;border:3px solid var(--cream);border-radius:20px;overflow:hidden}
+.q button{width:100%;text-align:left;font:800 17px 'Nunito';background:none;border:0;padding:18px 22px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;color:var(--ink)}
+.q button::after{content:"+";font-size:26px;color:var(--red);transition:.2s;line-height:1}
+.q.open button::after{transform:rotate(45deg)}
+.q .a{max-height:0;overflow:hidden;transition:max-height .35s;padding:0 22px}
+.q.open .a{max-height:240px;padding-bottom:18px}
+
+/* SIGNUP */
+.signup{background:linear-gradient(160deg,#c2061f,#7a0720);color:#fff;text-align:center;overflow:hidden}
+.signup h2{color:var(--gold)}
+.form{max-width:520px;margin:30px auto 0;background:#fff;color:var(--ink);border-radius:30px;padding:30px 26px;box-shadow:0 10px 0 rgba(0,0,0,.25);text-align:left}
+.form label{display:block;font-weight:800;font-size:14px;margin:14px 0 6px}
+.form input,.form select{width:100%;padding:14px 16px;border-radius:14px;border:3px solid #f1dcc0;font:700 16px 'Nunito';background:var(--cream);outline:0}
+.form input:focus,.form select:focus{border-color:var(--red)}
+.form .btn{width:100%;margin-top:22px}
+.ok{display:none;text-align:center}
+.ok .code{font:800 30px 'Unbounded';color:var(--red);background:var(--cream);border:3px dashed var(--gold);border-radius:16px;padding:14px;margin:16px 0}
+.ok .small{font-size:14px;opacity:.75}
+footer{background:#2a0a14;color:#fff;text-align:center;padding:30px 20px;font-size:14px;opacity:.95}
+footer span{color:var(--gold)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(122,7,32,.96);color:#fff;padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:14px;transform:translateY(110%);transition:.35s;font-weight:800}
+.sticky.show{transform:none}
+.sticky .btn{padding:10px 22px;font-size:15px;box-shadow:0 4px 0 #c98b00}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:99}
+@media(max-width:600px){section{padding:56px 16px}.tbox{min-width:66px}.tbox b{font-size:26px}.plan.hot{transform:none}.sticky span{display:none}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="snow" id="snow"></div>
+  <div class="lanterns">
+    <div class="lantern" style="left:6%;animation-delay:0s"><div class="body zh">福</div></div>
+    <div class="lantern" style="left:24%;animation-delay:-1s;top:-40px"><div class="body zh">春</div></div>
+    <div class="lantern" style="right:24%;animation-delay:-2s;top:-30px"><div class="body zh">喜</div></div>
+    <div class="lantern" style="right:6%;animation-delay:-3s"><div class="body zh">龙</div></div>
+  </div>
+  <div class="bigzh zh">新年</div><div class="bigzh l zh">好</div>
+  <div class="wrap">
+    <span class="badge">🎁 Онлайн-марафон для детей 7–15 лет · 7 дней · 12 декабря — финал</span>
+    <h1>Секретная <em>экспедиция</em><br>в Китай</h1>
+    <p class="sub">Каждый день — новое «окошко» с видео, игрой и творческим заданием. А в финале ребёнок споёт <b>«新年好!»</b> и поздравит всю семью по-китайски. Знать язык не нужно!</p>
+    <div class="chips">
+      <span class="chip">🎬 Видео 3–7 минут</span><span class="chip">🎮 Игры каждый день</span>
+      <span class="chip">🎨 Творческие задания</span><span class="chip">🗣 Слова на китайском</span><span class="chip">🎁 Подарок каждому</span>
+    </div>
+    <a href="#signup" class="btn pulse">Хочу в экспедицию → от 499 ₽</a>
+    <div class="timer" id="timer">
+      <div class="tbox"><b id="d">00</b><small>дней</small></div>
+      <div class="tbox"><b id="h">00</b><small>часов</small></div>
+      <div class="tbox"><b id="m">00</b><small>минут</small></div>
+      <div class="tbox"><b id="s">00</b><small>секунд</small></div>
+    </div>
+    <div class="timer-cap">до старта экспедиции · 6 декабря</div>
+  </div>
+</header>
+
+<!-- ADVENT -->
+<section class="advent" id="days">
+  <div class="wrap">
+    <h2>Открой <span style="color:var(--red)">7 окошек</span> экспедиции</h2>
+    <p class="lead">Нажимай на окошки и подглядывай, что ждёт ребёнка в каждый из дней. Настоящие откроются по одному — в одно и то же время.</p>
+    <div class="grid" id="grid"></div>
+    <p class="hint">👆 Нажми на окошко, чтобы заглянуть внутрь</p>
+  </div>
+</section>
+
+<!-- INSIDE -->
+<section class="inside">
+  <div class="wrap">
+    <h2>Что внутри каждого дня</h2>
+    <p class="lead">Всё занимает 20–30 минут. Можно проходить самостоятельно — родитель не нужен.</p>
+    <div class="cards">
+      <div class="card"><span class="e">🎬</span><h3>Мини-видео</h3><p>3–7 минут про традиции и удивительные факты о Китае: драконы, фонарики, панды и новогодний стол.</p></div>
+      <div class="card"><span class="e">🎮</span><h3>Игра-квиз</h3><p>«Найди пару», пазлы и викторины. Баллы копятся в общий зачёт — кто станет главным исследователем?</p></div>
+      <div class="card"><span class="e">✂️</span><h3>Творческое задание</h3><p>Вырезаем фонарик, раскрашиваем дракона, рисуем иероглиф. Фото — в чат, лучшие работы на стене славы.</p></div>
+      <div class="card"><span class="e">🈶</span><h3>3 китайских слова</h3><p>Короткие, звучные и запоминающиеся. К финалу в копилке уже 21 слово и новогодняя песенка.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GAME -->
+<section class="game" id="game">
+  <div class="wrap">
+    <h2>Попробуй игру прямо сейчас!</h2>
+    <p class="lead" style="color:#fff">Найди пары: иероглиф и его значение. Такие игры ждут ребёнка каждый день.</p>
+    <div class="mem" id="mem"></div>
+    <div class="mem-msg" id="memmsg">Ходов: 0</div>
+    <div style="text-align:center;margin-top:10px"><button class="btn" id="again" style="font-size:15px;padding:12px 26px">Перемешать ещё раз 🔀</button></div>
+  </div>
+</section>
+
+<!-- FINALE -->
+<section class="finale">
+  <div class="wrap">
+    <div class="box">
+      <div class="pin">12 ДЕКАБРЯ · ЖИВОЙ ЭФИР В ZOOM</div>
+      <div class="song">新年好!</div>
+      <h2 style="margin:12px 0">Финальный квест и общая песня</h2>
+      <p>40–60 минут живого квеста с преподавателем: соревнуемся командами, разгадываем загадки, получаем призы — и все вместе поём «Синьнянь хао!».</p>
+      <p><b>Ребёнок поздравит бабушку и дедушку по-китайски</b> — и вы это снимете на видео 🎥</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section class="price" id="price">
+  <div class="wrap">
+    <h2>Выбери свой билет</h2>
+    <p class="lead">Цена растёт по ступенькам — чем раньше, тем выгоднее. Подарок получает каждый участник.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Для учеников школы</h3>
+        <div class="old">&nbsp;</div>
+        <div class="p">499<small> ₽</small></div>
+        <p>для своих, по кодовому слову</p>
+        <ul><li>7 дней экспедиции</li><li>Финал в Zoom</li><li>Подарок и сертификат</li><li>Секретная экспедиция сразу</li></ul>
+        <a href="#signup" class="btn" data-plan="Ученик школы · 499 ₽">Я наш ученик</a>
+      </div>
+      <div class="plan hot">
+        <span class="tag">🔥 Ранняя цена до 5 декабря</span>
+        <h3>Стандарт</h3>
+        <div class="old">899 ₽</div>
+        <div class="p">699<small> ₽</small></div>
+        <p>для всех, кто записался вовремя</p>
+        <ul><li>7 дней экспедиции</li><li>Финальный квест в Zoom</li><li>Цифровой подарок каждому</li><li>Мгновенный доступ к «Секретной экспедиции»</li><li>Скидка на январский старт групп</li></ul>
+        <a href="#signup" class="btn pulse" data-plan="Стандарт · 699 ₽">Занять место</a>
+      </div>
+      <div class="plan">
+        <h3>После 5 декабря</h3>
+        <div class="old">&nbsp;</div>
+        <div class="p">899<small> ₽</small></div>
+        <p>последние места</p>
+        <ul><li>7 дней экспедиции</li><li>Финальный квест в Zoom</li><li>Цифровой подарок каждому</li></ul>
+        <a href="#signup" class="btn" data-plan="После 5 декабря · 899 ₽">Записаться</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUS -->
+<section class="bonus">
+  <div class="wrap">
+    <div class="row">
+      <div class="chest">🧧</div>
+      <div class="txt">
+        <h2>Бонус сразу после оплаты</h2>
+        <p style="font-size:18px;margin-bottom:10px">Не нужно ждать старта — ребёнок получает первое задание в тот же день:</p>
+        <ul>
+          <li>🗺 Секретная экспедиция: карта и первая загадка</li>
+          <li>🎴 Паспорт юного путешественника (распечатать и заполнять)</li>
+          <li>🎁 Подарок участнику: сертификат, открытка и скидка на курс</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <h2>Частые вопросы</h2>
+    <p class="lead">Если не нашли ответ — напишите администратору, мы на связи.</p>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<!-- SIGNUP -->
+<section class="signup" id="signup">
+  <div class="snow" id="snow2"></div>
+  <div class="wrap">
+    <h2>Готовы отправиться в Китай?</h2>
+    <p class="lead" style="color:#fff">Оставьте данные — администратор свяжется, поможет с оплатой и откроет доступ в чат.</p>
+    <div class="form">
+      <form id="form">
+        <label for="name">Имя родителя</label>
+        <input id="name" required placeholder="Анна">
+        <label for="age">Возраст ребёнка</label>
+        <select id="age" required><option value="">Выберите…</option><option>7–8 лет</option><option>9–10 лет</option><option>11–12 лет</option><option>13–15 лет</option></select>
+        <label for="plan">Билет</label>
+        <select id="plan"><option>Стандарт · 699 ₽</option><option>Ученик школы · 499 ₽</option><option>После 5 декабря · 899 ₽</option></select>
+        <label for="contact">Telegram или MAX</label>
+        <input id="contact" required placeholder="@username или номер">
+        <label for="promo">Кодовое слово (если есть)</label>
+        <input id="promo" placeholder="Например: ДРАКОН">
+        <button class="btn pulse" type="submit">Забронировать место 🐉</button>
+      </form>
+      <div class="ok" id="ok">
+        <div style="font-size:60px">🎉</div>
+        <h3 style="font-size:22px">Заявка принята!</h3>
+        <p id="okt" style="margin-top:8px"></p>
+        <div class="code" id="code">ДРАКОН-2026</div>
+        <p class="small">Покажите это кодовое слово администратору, чтобы получить доступ.</p>
+        <button class="btn" id="copy" type="button" style="margin-top:14px;font-size:15px;padding:12px 26px">Скопировать код</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>🏮 <b>Китайская школа</b> · Секретная экспедиция в Китай · <span>新年好!</span></div>
+  <div style="margin-top:6px;opacity:.65">Контакты администратора: добавьте ссылку на Telegram / MAX</div>
+</footer>
+
+<div class="sticky" id="sticky"><span>🐉 Ранняя цена 699 ₽ до 5 декабря</span><a class="btn" href="#signup">Записаться</a></div>
+<canvas class="confetti" id="cf"></canvas>
+
+<script>
+/* ---------- Timer ---------- */
+(function(){
+  var target=new Date('2026-12-06T10:00:00+03:00').getTime();
+  var ids=['d','h','m','s'].map(function(i){return document.getElementById(i)});
+  function p(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var t=Math.max(0,target-Date.now());
+    var v=[Math.floor(t/864e5),Math.floor(t%864e5/36e5),Math.floor(t%36e5/6e4),Math.floor(t%6e4/1e3)];
+    v.forEach(function(x,i){ids[i].textContent=p(x)});
+  }
+  tick();setInterval(tick,1000);
+})();
+
+/* ---------- Snow / petals ---------- */
+function snow(id,n){
+  var el=document.getElementById(id),sym=['✨','🌸','❄️','🏮','⭐'];
+  for(var i=0;i<n;i++){
+    var s=document.createElement('i');
+    s.textContent=sym[i%sym.length];
+    s.style.left=Math.random()*100+'%';
+    s.style.fontSize=(10+Math.random()*16)+'px';
+    s.style.animationDuration=(7+Math.random()*9)+'s';
+    s.style.animationDelay=(-Math.random()*12)+'s';
+    el.appendChild(s);
+  }
+}
+snow('snow',22);snow('snow2',14);
+
+/* ---------- Advent windows ---------- */
+var days=[
+ {n:1,d:'6 дек',c:'#e60f2d',i:'🐉',t:'Дракон приглашает',v:'Как в Китае встречают Новый год и почему там дракон — добрый.',g:'Найди пару: животные',a:'Раскрась дракона',w:'龙 · лун · дракон'},
+ {n:2,d:'7 дек',c:'#ff7a1a',i:'🏮',t:'Тайна фонариков',v:'Зачем в Китае вешают красные фонарики и что на них пишут.',g:'Пазл «Фонарик»',a:'Вырежи бумажный фонарик',w:'红 · хун · красный'},
+ {n:3,d:'8 дек',c:'#ff4f8b',i:'🐼',t:'Панда-путешественник',v:'Где живут панды и чем они питаются весь день.',g:'Викторина о пандах',a:'Нарисуй панду',w:'熊猫 · сюнмао · панда'},
+ {n:4,d:'9 дек',c:'#10c6b0',i:'🥟',t:'Новогодний стол',v:'Пельмени, лапша и рыба: что едят и почему.',g:'Собери праздничный стол',a:'Слепи «пельмень» из пластилина',w:'饺子 · цзяоцзы · пельмени'},
+ {n:5,d:'10 дек',c:'#7a3cff',i:'🧧',t:'Красные конверты',v:'Хунбао: кто, кому и зачем дарит красные конверты.',g:'Найди пары: иероглиф и слово',a:'Сделай свой хунбао',w:'福 · фу · счастье'},
+ {n:6,d:'11 дек',c:'#2a8cff',i:'🖌',t:'Магия иероглифов',v:'Как рисуют иероглифы и почему каждый — маленькая картинка.',g:'Угадай иероглиф',a:'Нарисуй иероглиф «человек»',w:'人 · жэнь · человек'},
+ {n:7,d:'12 дек',c:'#d4a000',i:'🎤',t:'ФИНАЛ: квест в Zoom',v:'Живой эфир 40–60 минут: командный квест, призы и песня «新年好».',g:'Командная игра с преподавателем',a:'Поздравление родным на видео',w:'新年好 · синьнянь хао · с Новым годом!',f:1}
+];
+var grid=document.getElementById('grid');
+days.forEach(function(x){
+  var el=document.createElement('div');el.className='door'+(x.f?' final':'');
+  el.style.setProperty('--c',x.c);
+  el.innerHTML='<div class="in"><div class="f" style="background:linear-gradient(145deg,'+x.c+',#00000033 180%),'+x.c+'"><span class="ico">'+x.i+'</span><div class="n">'+x.n+'</div><div class="d">'+x.d+(x.f?' · ФИНАЛ':'')+'</div></div>'+
+   '<div class="b"><h3>'+x.t+'</h3>🎬 '+x.v+'<br>🎮 '+x.g+'<br>✂️ '+x.a+'<div class="w">🈶 '+x.w+'</div></div></div>';
+  el.addEventListener('click',function(){
+    el.classList.toggle('open');
+    if(el.classList.contains('open')){burst(el)}
+  });
+  grid.appendChild(el);
+});
+
+/* ---------- Memory game ---------- */
+var pairs=[['龙','дракон'],['福','счастье'],['猫','кот'],['月','луна'],['山','гора'],['水','вода']];
+var mem=document.getElementById('mem'),msg=document.getElementById('memmsg');
+var first=null,lock=false,moves=0,found=0;
+function buildMem(){
+  mem.innerHTML='';moves=0;found=0;first=null;lock=false;msg.textContent='Ходов: 0';
+  var cards=[];
+  pairs.slice(0,6).forEach(function(p,i){cards.push({k:i,t:p[0],z:1});cards.push({k:i,t:p[1],z:0})});
+  cards.sort(function(){return Math.random()-.5});
+  cards=cards.slice(0,12);
+  cards.forEach(function(c){
+    var el=document.createElement('div');el.className='mc';
+    el.innerHTML='<div class="in"><div class="f">🏮</div><div class="b '+(c.z?'z':'')+'">'+c.t+'</div></div>';
+    el.addEventListener('click',function(){
+      if(lock||el.classList.contains('flip'))return;
+      el.classList.add('flip');
+      if(!first){first={el:el,k:c.k};return}
+      moves++;msg.textContent='Ходов: '+moves;
+      if(first.k===c.k){
+        first.el.classList.add('done');el.classList.add('done');first=null;found++;
+        if(found===6){msg.textContent='🎉 Ура! Все пары найдены за '+moves+' ходов!';confetti()}
+      }else{
+        lock=true;var a=first.el;first=null;
+        setTimeout(function(){a.classList.remove('flip');el.classList.remove('flip');lock=false},800);
+      }
+    });
+    mem.appendChild(el);
+  });
+}
+mem.style.gridTemplateColumns='repeat(4,1fr)';
+buildMem();document.getElementById('again').onclick=buildMem;
+
+/* ---------- FAQ ---------- */
+var faq=[
+ ['Нужно ли знать китайский?','Нет. Марафон создан для новичков: всё объясняем простыми словами, слова и песенка даются шаг за шагом.'],
+ ['Для какого возраста?','7–15 лет. Задания подходят и младшим, и подросткам: каждый выбирает свой уровень сложности.'],
+ ['Сколько времени занимает день?','20–30 минут: короткое видео, игра, творческое задание и три слова. Всё можно пройти в удобное время.'],
+ ['Что если пропущу день?','Ничего страшного: все «окошки» остаются в чате до конца марафона, их можно открыть позже.'],
+ ['Нужен ли Zoom заранее?','Нет, ссылку на финал отправим в чат накануне. Достаточно телефона, планшета или компьютера.'],
+ ['Что такое кодовое слово?','Это слово из нашей рекламы или от администратора. Оно даёт особые условия и помогает нам понять, откуда вы узнали о марафоне.']
+];
+var fe=document.getElementById('faq');
+faq.forEach(function(x){
+  var q=document.createElement('div');q.className='q';
+  q.innerHTML='<button type="button">'+x[0]+'</button><div class="a">'+x[1]+'</div>';
+  q.querySelector('button').onclick=function(){q.classList.toggle('open')};
+  fe.appendChild(q);
+});
+
+/* ---------- Signup ---------- */
+document.querySelectorAll('[data-plan]').forEach(function(a){
+  a.addEventListener('click',function(){document.getElementById('plan').value=a.dataset.plan});
+});
+document.getElementById('form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var promo=document.getElementById('promo').value.trim().toUpperCase()||'ДРАКОН';
+  document.getElementById('form').style.display='none';
+  document.getElementById('ok').style.display='block';
+  document.getElementById('okt').textContent=document.getElementById('name').value+', ждём вас в экспедиции! Администратор напишет в ближайшее время.';
+  document.getElementById('code').textContent=promo+'-2026';
+  confetti();
+});
+document.getElementById('copy').onclick=function(){
+  var b=this;
+  try{navigator.clipboard.writeText(document.getElementById('code').textContent).then(function(){b.textContent='Скопировано ✓'},function(){})}catch(e){}
+};
+
+/* ---------- Sticky bar ---------- */
+var st=document.getElementById('sticky'),su=document.getElementById('signup');
+window.addEventListener('scroll',function(){
+  var show=scrollY>600&&su.getBoundingClientRect().top>innerHeight*0.6;
+  st.classList.toggle('show',show);
+});
+
+/* ---------- Confetti ---------- */
+var cv=document.getElementById('cf'),cx=cv.getContext('2d'),parts=[],raf=0;
+function rs(){cv.width=innerWidth;cv.height=innerHeight}rs();addEventListener('resize',rs);
+function addParts(x,y,n){
+  var col=['#ffc83d','#e60f2d','#ff4f8b','#10c6b0','#ff7a1a','#7a3cff'];
+  for(var i=0;i<n;i++)parts.push({x:x,y:y,vx:(Math.random()-.5)*12,vy:Math.random()*-12-3,r:4+Math.random()*6,c:col[i%col.length],life:90+Math.random()*40});
+  if(!raf)loop();
+}
+function loop(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  parts=parts.filter(function(p){return p.life>0});
+  parts.forEach(function(p){
+    p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.life--;
+    cx.fillStyle=p.c;cx.fillRect(p.x,p.y,p.r,p.r*.6);
+  });
+  raf=parts.length?requestAnimationFrame(loop):0;
+}
+function confetti(){addParts(innerWidth/2,innerHeight/3,160)}
+function burst(el){var r=el.getBoundingClientRect();addParts(r.left+r.width/2,r.top+r.height/2,40)}
+</script>
+</body>
+</html>
