@@ -10,8 +10,8 @@ OUT = "dokumenty-na-yazykovoj-god-v-kitae.html"
 SLUG = "dokumenty-na-yazykovoj-god-v-kitae"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/dk-hero.png"
-FIG = "assets/dk-info.png"
+HERO = "https://static.tildacdn.com/tila3635-6237-4936-b132-666230396438/dk-hero.png"
+FIG = "https://static.tildacdn.com/tila3534-3432-4662-a630-613863383231/dk-info.png"
 HERO_ALT = ("Две стопки бумаг рядом: высокая с подписью «на ступень» и низкая "
             "с подписью «на языковой год»")
 FIG_ALT = ("Чек-лист из шести позиций: четыре строки зачёркнуты, две отмечены "
