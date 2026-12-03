@@ -10,8 +10,8 @@ OUT = "magistratura-v-kitae-kak-ustroena-uchyoba.html"
 SLUG = "magistratura-v-kitae-kak-ustroena-uchyoba"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/mg-hero.png"
-FIG = "assets/mg-info.png"
+HERO = "https://static.tildacdn.com/tila6639-3465-4966-a463-396130333334/mg-hero.png"
+FIG = "https://static.tildacdn.com/tila6161-3630-4063-a639-303065666566/mg-info.png"
 HERO_ALT = ("Две схемы подчинения рядом: слева пирамида «факультет — кафедра — "
             "студент», справа студент и один научный руководитель")
 FIG_ALT = ("Лента из трёх лет магистратуры: чем занят каждый год и какая "
