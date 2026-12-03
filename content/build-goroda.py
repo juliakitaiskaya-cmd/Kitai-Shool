@@ -10,8 +10,8 @@ OUT = "yazykovoj-god-po-gorodam-kitaya.html"
 SLUG = "yazykovoj-god-po-gorodam-kitaya"
 U = "https://kitai-school.ru/article/"
 
-HERO = "assets/gr-hero.png"
-FIG = "assets/gr-info.png"
+HERO = "https://static.tildacdn.com/tila3730-3266-4634-a238-343337333737/gr-hero.png"
+FIG = "https://static.tildacdn.com/tila3065-6435-4562-b835-633137346432/gr-info.png"
 HERO_ALT = ("Шкала речевой среды: слева города, где улица подтверждает учебник, "
             "справа — где на улице звучит свой язык")
 FIG_ALT = ("Четыре речевых пояса Китая сверху вниз: северо-восток, столичный "
