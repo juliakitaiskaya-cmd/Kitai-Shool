@@ -1,0 +1,473 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&display=swap');
+
+#ks-wrap{
+  --brick:#A41E3A;--brick-deep:#841630;--brick-soft:#F7E6EB;
+  --ink:#2C2420;--ink-2:#5A4F45;--taupe:#8B7D6B;--taupe-soft:#B8AC9C;
+  --cream:#FAF7F2;--cream-2:#F3EDE3;--surface:#FFFFFF;--highlight:#FCF6E2;
+  --hairline:#EAE3D8;--hairline-2:#DED5C6;--shadow-card:0 2px 14px rgba(44,36,32,.06);
+  --r-sm:12px;--r-md:16px;--r-lg:22px;--r-btn:14px;--r-pill:999px;
+  --fd:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --fs:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --fh:'Noto Serif SC','Songti SC','SimSun',serif;
+  max-width:1120px;margin:0 auto;padding:28px 22px 48px;
+  display:flex;gap:44px;align-items:flex-start;background:var(--cream);
+  font-family:var(--fs)!important;color:var(--ink-2);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;
+}
+#ks-wrap *{box-sizing:border-box}
+#ks-art{flex:1 1 auto;min-width:0}
+#ks-side{flex:0 0 300px;align-self:flex-start;height:fit-content;position:sticky!important;top:90px;padding-top:12px}
+#ks-side .side-card{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);padding:20px 22px;margin-bottom:18px;box-shadow:var(--shadow-card)}
+#ks-side .side-h{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe)!important;margin:0 0 12px}
+#ks-side .side-note{font-family:var(--fs)!important;font-size:13px;line-height:1.45;color:var(--taupe)!important;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--hairline)}
+#ks-side .side-link{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--hairline);color:var(--ink)!important;text-decoration:none;font-family:var(--fs)!important;font-size:14.5px;font-weight:500}
+#ks-side .side-link:last-of-type{border-bottom:0}
+#ks-side .side-link:hover{color:var(--brick)!important}
+#ks-side .side-link svg{flex:0 0 auto;width:15px;height:15px;color:var(--brick)}
+#ks-side .side-btn{display:block!important;text-align:center;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:14.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:12px 18px!important;margin-top:14px}
+#ks-side .side-btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .crumbs{font-size:13px;color:var(--taupe);margin-bottom:26px}
+#ks-art .crumbs a{color:var(--taupe);text-decoration:none}#ks-art .crumbs a:hover{color:var(--brick)}
+#ks-art .eyebrow{font-family:var(--fs)!important;font-size:12.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 12px}
+#ks-art h1{font-family:var(--fd)!important;font-weight:600;font-size:44px;line-height:1.1;letter-spacing:-.01em;color:var(--ink)!important;margin:0 0 20px}
+#ks-art h2{font-family:var(--fd)!important;font-weight:600;font-size:33px;line-height:1.14;color:var(--ink)!important;margin:52px 0 16px;padding-top:30px;border-top:1px solid var(--hairline)}
+#ks-art h3{font-family:var(--fd)!important;font-weight:600;font-size:23px;line-height:1.22;color:var(--ink)!important;margin:30px 0 8px}
+#ks-art .italic{font-style:italic!important;font-weight:600;color:var(--brick)!important}
+#ks-art p{font-family:var(--fs)!important;margin:0 0 16px;color:var(--ink-2)}
+#ks-art a{color:var(--brick)}
+#ks-art .passport{font-size:19px;line-height:1.55;color:var(--ink)!important}
+#ks-art .hanline{font-family:var(--fh)!important;color:var(--brick);font-weight:500}
+#ks-art .ks-hero{margin:6px 0 8px}
+#ks-art .ks-hero img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig{margin:30px 0}
+#ks-art figure.ks-fig img{width:100%;height:auto;display:block;border-radius:var(--r-md);border:1px solid var(--hairline);box-shadow:var(--shadow-card)}
+#ks-art figure.ks-fig figcaption{font-size:13.5px;line-height:1.5;color:var(--taupe)!important;margin:12px 0 0;text-align:center}
+
+#ks-art .byline{display:flex;align-items:center;gap:14px;margin:0 0 30px;padding:14px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+#ks-art .byline img{width:52px;height:52px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .byline>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .byline>div{min-width:0}
+#ks-art .byline .n{font-weight:600;color:var(--ink)!important;font-size:15.5px}
+#ks-art .byline .r{font-size:13px;color:var(--taupe)!important;line-height:1.4}
+#ks-art .byline time{font-size:13px;color:var(--taupe)!important}
+
+#ks-art .tldr{background:var(--brick-soft);border-left:4px solid var(--brick);padding:20px 24px;margin:28px 0;border-radius:0 var(--r-md) var(--r-md) 0}
+#ks-art .tldr>b{display:block;font-family:var(--fs)!important;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin-bottom:8px}
+#ks-art .tldr p{margin:0;color:var(--ink)!important}
+#ks-art .tldr p b{font-weight:700;color:var(--ink)!important}
+
+#ks-art .ks-quote{margin:24px 0;padding:20px 24px;background:var(--surface);border:1px solid var(--hairline);border-left:4px solid var(--brick);border-radius:0 var(--r-md) var(--r-md) 0;font-family:var(--fd)!important;font-size:22px;line-height:1.35;color:var(--ink)!important}
+#ks-art .ks-quote p{margin:0 0 10px;font-family:var(--fd)!important;color:var(--ink)!important}
+#ks-art .ks-quote cite{display:block;font-family:var(--fs)!important;font-style:normal;font-size:13.5px;color:var(--taupe)!important}
+
+#ks-art .table-wrap{overflow-x:auto;margin:20px 0}
+#ks-art table{border-collapse:separate;border-spacing:0;width:100%;font-size:15.5px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+#ks-art caption{text-align:left;font-family:var(--fs)!important;font-size:13.5px;color:var(--taupe)!important;margin-bottom:10px;line-height:1.45}
+#ks-art th,#ks-art td{border-bottom:1px solid var(--hairline);padding:11px 15px;text-align:left;vertical-align:top}
+#ks-art thead th{background:var(--cream-2);color:var(--ink)!important;font-weight:600;font-size:13px;border-bottom:1px solid var(--hairline-2)}
+#ks-art thead th:first-child{border-top-left-radius:var(--r-md)}#ks-art thead th:last-child{border-top-right-radius:var(--r-md)}
+#ks-art tbody tr:last-child td{border-bottom:0}
+#ks-art tbody tr:last-child td:first-child{border-bottom-left-radius:var(--r-md)}#ks-art tbody tr:last-child td:last-child{border-bottom-right-radius:var(--r-md)}
+#ks-art tbody td:first-child{font-weight:600;color:var(--ink)!important}
+#ks-art .han-cell{font-family:var(--fh)!important;font-size:19px;color:var(--brick)!important;font-weight:700}
+#ks-art .note{font-size:14.5px;line-height:1.55;color:var(--ink-2)!important;background:var(--highlight);border:1px solid var(--hairline);border-radius:var(--r-sm);padding:14px 18px;margin:18px 0}
+#ks-art .han-big{font-family:var(--fh)!important;color:var(--brick)!important;font-weight:700}
+
+#ks-art .story{background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:24px 28px;margin:28px 0}
+#ks-art .story .lbl{font-family:var(--fs)!important;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)!important;margin:0 0 10px}
+#ks-art .story p:last-child{margin:0}
+
+#ks-art .ksfaq__list{margin:8px 0 0;padding:0}
+#ks-art .ksfaq-item{border-top:1px solid var(--hairline)}#ks-art .ksfaq-item:last-child{border-bottom:1px solid var(--hairline)}
+#ks-art .ksfaq-q{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;padding:20px 4px;font-family:var(--fd)!important;font-weight:600;font-size:21px;line-height:1.3;color:var(--ink)!important}
+#ks-art .ksfaq-q::-webkit-details-marker{display:none}#ks-art .ksfaq-q:hover{color:var(--brick)!important}
+#ks-art .ksfaq-chev{flex:0 0 auto;width:9px;height:9px;margin:0 6px 4px 0;border-right:2px solid var(--taupe-soft);border-bottom:2px solid var(--taupe-soft);transform:rotate(45deg);transition:.22s}
+#ks-art .ksfaq-item[open] .ksfaq-chev{transform:rotate(225deg);border-color:var(--brick)}
+#ks-art .ksfaq-a{padding:0 4px 22px}#ks-art .ksfaq-a p{font-size:16px;line-height:1.7;color:var(--ink-2)!important;margin:0}
+
+#ks-art .cta{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-lg);padding:28px 30px;margin:34px 0;box-shadow:var(--shadow-card)}
+#ks-art .cta p{color:var(--ink-2)!important}#ks-art .cta p:last-child{margin:0}
+#ks-art .btn{display:inline-block!important;background:var(--brick)!important;color:#fff!important;font-family:var(--fs)!important;font-weight:600!important;font-size:15.5px!important;text-decoration:none!important;border:0!important;border-radius:var(--r-btn)!important;padding:13px 26px!important;margin:6px 0 2px}
+#ks-art .btn:hover{background:var(--brick-deep)!important}
+
+#ks-art .sources{margin:34px 0 0;padding:22px 24px;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-md)}
+#ks-art .sources h2{font-size:22px;margin:0 0 12px;padding:0;border:0}
+#ks-art .sources ol{margin:0;padding-left:20px}#ks-art .sources li{font-size:14px;line-height:1.6;color:var(--ink-2)!important;margin-bottom:8px}
+#ks-art .sources a{color:var(--brick);text-decoration:none;border-bottom:1px solid rgba(164,30,58,.3)}
+
+#ks-art .sign{font-family:var(--fd)!important;font-style:italic;font-size:21px;color:var(--ink)!important;margin-top:32px}
+#ks-art .sign .han{font-family:var(--fh)!important;font-style:normal;color:var(--brick)}
+#ks-art .tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+#ks-art .tags span{font-size:12.5px;color:var(--taupe)!important;background:var(--surface);border:1px solid var(--hairline-2);border-radius:var(--r-pill);padding:5px 13px}
+
+#ks-art .author-card{display:flex;gap:20px;align-items:flex-start;margin-top:40px;padding:26px 28px;background:var(--cream-2);border:1px solid var(--hairline);border-radius:var(--r-lg)}
+#ks-art .author-card img{width:88px;height:88px;border-radius:var(--r-pill);object-fit:cover;flex:0 0 auto}
+#ks-art .author-card>a{flex:0 0 auto;display:block;line-height:0}
+#ks-art .author-card>div{min-width:0}
+#ks-art .author-card .lbl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);margin:0 0 6px}
+#ks-art .author-card h3{font-family:var(--fd)!important;font-size:24px;margin:0 0 8px;color:var(--ink)!important}
+#ks-art .author-card p{font-size:14.5px;line-height:1.6;color:var(--ink-2)!important;margin:0 0 10px}
+#ks-art .author-card a{color:var(--brick);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(164,30,58,.35)}
+
+#ks-art .ok{color:#1E7A46!important;font-weight:700}
+#ks-art .bad{color:var(--brick)!important;font-weight:700;text-decoration:line-through}
+@media(max-width:900px){#ks-wrap{flex-direction:column;gap:0;padding:24px 16px 44px;overflow-x:hidden;align-items:stretch}#ks-art{width:100%;max-width:100%}#ks-side{position:static!important;top:auto;flex:1 1 auto;width:100%;order:2;margin-top:8px;padding-top:0}}
+@media(max-width:600px){#ks-art h1{font-size:29px}#ks-art h2{font-size:24px}#ks-art .author-card{flex-direction:column}}
+#ks-art .han{font-family:var(--fh)!important;white-space:nowrap;font-weight:600}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kitai-school.ru/article/grant-na-yazykovoy-god-v-kitae#article",
+      "headline": "Грант на языковой год в Китае: какие бывают, кому дают и как подать заявку",
+      "description": "Разбор того, откуда берутся деньги на языковой год в Китае и почему их часто не находят. Правительственная стипендия на высшее образование язык отдельно не финансирует, поэтому поиск по ней заканчивается выводом, что грантов нет. На сам язык деньги идут из трёх источников: стипендия для преподавателей китайского, провинциальные и городские программы и программы самих институтов. Внутри главной программы четыре формата — от четырёх недель до степени — и несколько направлений с разными порогами по языку: на языковую стажировку хватает третьего уровня от 210 баллов. Отдельно разобрано условие, о котором узнают последним: заявку подтверждает рекомендующая организация, и искать её нужно раньше, чем заполнять анкету. Суммы, пороги и сроки приведены по методичкам приёмных комиссий на текущий учебный год и подлежат проверке в год подачи.",
+      "image": "https://static.tildacdn.com/tila3630-6432-4136-b961-326463646136/yazgod-hero.png",
+      "inLanguage": "ru",
+      "datePublished": "2026-09-29",
+      "dateModified": "2026-11-29",
+      "author": {"@id": "https://kitai-school.ru/#yulia-goryaina"},
+      "publisher": {"@id": "https://kitai-school.ru/#org"},
+      "mainEntityOfPage": "https://kitai-school.ru/article/grant-na-yazykovoy-god-v-kitae",
+      "about": {
+        "@type": "Thing",
+        "name": "Стипендии на языковые программы в Китае"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kitai-school.ru/#yulia-goryaina",
+      "name": "Юлия Горяина",
+      "url": "https://kitai-school.ru/about",
+      "jobTitle": "Китаист, лингвокоуч, основатель Kitai School",
+      "worksFor": {"@id": "https://kitai-school.ru/#org"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Шаньдунский университет (山东大学)"},
+      "description": "Китаист и лингвокоуч, докторант Шаньдунского университета (山大), преподаватель МГУ ВШБ, более 20 лет практики. Основатель международной лицензированной онлайн-школы Kitai School.",
+      "image": "https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://kitai-school.ru/#org",
+      "name": "Kitai School",
+      "url": "https://kitai-school.ru",
+      "description": "Международная лицензированная онлайн-школа китайского языка: групповые и индивидуальные занятия, подготовка к HSK и HSKK.",
+      "sameAs": ["https://t.me/kitai_school"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://kitai-school.ru/article/grant-na-yazykovoy-god-v-kitae#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "Есть ли вообще гранты на языковой год в Китае?", "acceptedAnswer": {"@type": "Answer", "text": "Есть. Путаница из-за того, что правительственная стипендия язык отдельно не финансирует: она даёт деньги на степень. На сам язык идут деньги из трёх других источников, и главный — стипендия для преподавателей китайского, внутри которой есть направление для тех, кто просто учит язык."}},
+        {"@type": "Question", "name": "Можно ли подать заявку самостоятельно?", "acceptedAnswer": {"@type": "Answer", "text": "Анкету вы заполняете сами, но отправить её в одиночку нельзя: заявку подтверждает рекомендующая организация — институт или класс китайского языка, часть центров приёма экзамена, профильные кафедры, посольство и консульства. Поэтому рекомендателя ищут раньше анкеты."}},
+        {"@type": "Question", "name": "Какой уровень языка нужен на языковой год?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от направления, а не от длины. На языковую стажировку хватает третьего уровня от 210 баллов, на языковое образование нужно от 270, на филологию — четвёртый уровень от 180 и средний уровень устного экзамена от 60. Условия пересматривают каждый год, проверяйте в год подачи."}},
+        {"@type": "Question", "name": "Сколько платят на языковом годе?", "acceptedAnswer": {"@type": "Answer", "text": "Покрывают обучение, общежитие и страховку, плюс платят 2 500 юаней в месяц — столько же, сколько на семестровой программе. На степени выше: 3 000 в магистратуре и 3 500 в докторантуре. Суммы — по методичкам приёмных комиссий на текущий год, их пересматривают."}},
+        {"@type": "Question", "name": "Правда ли, что летние курсы бесплатные?", "acceptedAnswer": {"@type": "Answer", "text": "Не совсем, и это главное исключение в программе. Четырёхнедельным участникам покрывают обучение, жильё и страховку, а денег на жизнь не платят вовсе: питание и транспорт ваши, как и перелёт с визой на любом формате. Поездка получается частично оплаченной."}},
+        {"@type": "Question", "name": "В какие вузы можно поступить по этому гранту?", "acceptedAnswer": {"@type": "Answer", "text": "Списка вузов я не приведу, и это сознательный отказ: набор меняется от сезона к сезону, а прошлогодний перечень уводит в сторону. Действующий есть на странице самой программы — смотреть нужно его вместе с тем, какие направления открывает вуз."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kitai-school.ru/article/grant-na-yazykovoy-god-v-kitae#breadcrumbs",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://kitai-school.ru"},
+        {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://kitai-school.ru/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Грант на языковой год в Китае: какие бывают, кому дают и как подать заявку", "item": "https://kitai-school.ru/article/grant-na-yazykovoy-god-v-kitae"}
+      ]
+    }
+  ]
+}
+</script>
+<div id="ks-wrap">
+<main id="ks-art">
+<article>
+<p class="eyebrow">Учёба в Китае</p>
+<h1>Грант на языковой год в Китае: <span class="italic">какие бывают, кому дают и как подать заявку</span></h1>
+
+<div class="byline">
+  <a href="https://kitai-school.ru/about" target="_blank" rel="noopener"><img src="https://static.tildacdn.com/tild3265-6431-4361-a262-343162663636/DSC01652_1.jpg" alt="Юлия Горяина, основатель Kitai School"></a>
+  <div>
+    <div class="n">Юлия Горяина</div>
+    <div class="r">Китаист, докторант Шаньдунского университета (山大), основатель Kitai School</div>
+    <time datetime="2026-11-29">29 ноября 2026</time>
+  </div>
+</div>
+
+<figure class="ks-hero"><img src="https://static.tildacdn.com/tila3630-6432-4136-b961-326463646136/yazgod-hero.png" alt="Лестница требований по языку: пять направлений одной стипендии от четырёхнедельной программы до филологии, где у каждой ступени свой порог по экзамену" width="1200" height="630"></figure>
+
+<p class="passport"><b>Гранты на языковой год существуют.</b> Их не находят потому, что ищут в правительственной стипендии на высшее образование, а она даёт деньги на степень, а не на год занятий языком. Деньги на сам язык идут из других мест, и требования там ниже, чем для поступления в вуз.</p>
+
+<div class="tldr">
+  <b>Коротко</b>
+  <p><b>Гранты на язык есть</b>, но не в правительственной стипендии: она оплачивает степень, а не год занятий языком. <b>Главная программа</b> — стипендия для преподавателей китайского языка, прежде известная как стипендия института Конфуция. <b>Порог зависит от направления, а не от длины программы:</b> на языковую стажировку нужен третий уровень от 210 баллов, будущим преподавателям — от 270. <b>Форматов четыре:</b> четыре недели, семестр, языковой год и степень. <b>Покрывают</b> обучение, жильё и страховку, а деньги на жизнь дают всем, кроме четырёхнедельной программы. <b>Главное препятствие:</b> заявку нельзя подать самому — её отправляет рекомендующая организация, и искать её нужно раньше, чем заполнять анкету.</p>
+</div>
+
+<p>Разберу, откуда берутся такие деньги, какие бывают форматы — от четырёх недель до языкового года, — какой уровень нужен на каждом направлении и в каком порядке подавать документы. И сразу назову главное препятствие: <b>заявку нельзя подать самому</b>.</p>
+
+<p>Все суммы, пороги и сроки ниже — из методичек приёмных комиссий на текущий учебный год.</p>
+
+<h2>Короткий ответ: <span class="italic">гранты есть, их ищут не там</span></h2>
+
+<p>Человек находит правительственную стипендию и видит в условиях бакалавриат, магистратуру и докторантуру. Языкового года в списке нет, отсюда и вывод, что денег на язык не дают. Отвечу сразу:</p>
+
+<ul>
+  <li><b>Главная программа</b> — стипендия для преподавателей китайского языка, её до сих пор зовут стипендией института Конфуция.</li>
+  <li><b>Порог зависит не от длины программы, а от направления:</b> на языковую стажировку нужен третий уровень от 210 баллов, будущим преподавателям — от 270.</li>
+  <li><b>Покрывают обучение, жильё, страховку и 2 500 юаней в месяц</b> — кроме четырёхнедельных программ, там денег на жизнь нет.</li>
+  <li><b>Заявку подтверждает рекомендующая организация</b>, без неё анкету не примут.</li>
+</ul>
+
+<h2>Почему кажется, <span class="italic">что грантов на языковой год нет</span></h2>
+
+<ul>
+  <li><b>Ищут не ту программу</b> — правительственная стипендия на степень язык отдельно не финансирует.</li>
+  <li><b>Ищут по старому названию</b> — программу передали другому центру, и прежнее имя ведёт на устаревшие страницы.</li>
+  <li><b>Не знают про рекомендателя</b> — заявку нельзя подать в одиночку, и без этого шага её просто не видно.</li>
+  <li><b>Путают «бесплатно» и «покрыто»</b> — перелёт, виза и первый месяц остаются своими в любом случае.</li>
+</ul>
+
+<p><b>Первая причина — самая массовая.</b> Правительственная стипендия язык отдельно не финансирует: её смысл — оплатить степень. Её устройство мы разбирали подробно: <a href="https://kitai-school.ru/article/stipendiya-csc-v-kitae-polnyy-gayd-po-polucheniu-dlya-studentov" target="_blank" rel="noopener">полный разбор правительственной стипендии на степень</a>.</p>
+
+<p><b>Вторая причина — про название.</b> До двадцатого года стипендия называлась по имени института Конфуция. Потом её передали центру языкового образования и сотрудничества, и официальное имя сменилось на <b>стипендию для преподавателей китайского языка</b> — <span class="han">国际中文教师奖学金</span>. По старому названию находятся страницы пятилетней давности с прежними условиями.</p>
+
+<p><b>Третья — главное препятствие всей темы</b>, и ему ниже отдельный раздел: заявку нельзя отправить в одиночку, и тот, кто дошёл до анкеты сам, упирается в стену.</p>
+
+<p>Четвёртая — про слово «бесплатно». Когда выясняется, что перелёт, визу и первый месяц оплачиваете вы, программа записывается в несуществующие. Хотя она существует, просто покрывает не всё.</p>
+
+<p><b>И о самом слове «преподаватель» в названии</b> — оно отсеивает людей зря. Название говорит о цели программы: Китай вкладывается в тех, кто будет учить китайскому за рубежом. Но внутри программы есть <b>направление для тех, кто просто учит язык</b>, и обязательства преподавать оно не накладывает. Именно оно чаще всего и нужно.</p>
+
+<h2>Три источника денег <span class="italic">на языковую программу</span></h2>
+
+<p>Деньги на язык идут из трёх мест, и путать их не стоит: у каждого свои правила, сроки и состав выплат. Условия провинциальных программ иногда выгоднее остальных, но единого списка у них нет: каждая провинция объявляет свои и меняет их от года к году, поэтому смотреть нужно сайт выбранной провинции.</p>
+
+<div class="table-wrap">
+<table>
+  <caption>Откуда берутся деньги на языковую программу.</caption>
+  <thead><tr><th>Источник</th><th>Кто распоряжается</th><th>Что даёт</th></tr></thead>
+  <tbody>
+    <tr><td><b>Стипендия для преподавателей китайского</b></td><td>центр языкового образования и сотрудничества при министерстве</td><td>обучение, общежитие, страховка и деньги на жизнь</td></tr>
+    <tr><td><b>Провинциальные и городские программы</b></td><td>власти провинции или города</td><td>чаще частичное покрытие, условия у каждого региона свои</td></tr>
+    <tr><td><b>Программы самих институтов</b></td><td>конкретный институт и его китайский вуз-партнёр</td><td>обычно короткие летние поездки, набор через сам институт</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p><b>Самый предсказуемый из трёх — первый:</b> общие для всех правила, опубликованные сроки и понятный состав выплат. Дальше речь пойдёт в основном о нём.</p>
+
+<h2>Четыре формата: <span class="italic">от месяца до языкового года</span></h2>
+
+<p>Под общим названием собраны форматы разной длины, и покрытие у них разное — именно здесь живёт недоразумение про бесплатные летние курсы.</p>
+
+<div class="table-wrap">
+<table class="ks-fmt">
+  <caption>Форматы стипендии и что в них входит.</caption>
+  <thead><tr><th>Формат</th><th>Срок</th><th>Обучение и жильё</th><th>Деньги на жизнь</th></tr></thead>
+  <tbody>
+    <tr><td><b>Четыре недели</b></td><td>июль или декабрь</td><td>да, плюс страховка</td><td class="no">нет</td></tr>
+    <tr><td><b>Один семестр</b></td><td>пять месяцев</td><td>да, плюс страховка</td><td>2&nbsp;500 юаней в месяц</td></tr>
+    <tr><td><b>Языковой год</b></td><td>одиннадцать месяцев</td><td>да, плюс страховка</td><td>2&nbsp;500 юаней в месяц</td></tr>
+    <tr><td><b>Степень</b></td><td>от двух лет</td><td>да, плюс страховка</td><td>3&nbsp;000 в магистратуре, 3&nbsp;500 в докторантуре</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p><b>Обратите внимание на первую строку.</b> Четырёхнедельная программа — единственная, где денег на жизнь не дают вовсе, и об этом почти нигде не пишут. Поездка на месяц оказывается не бесплатной, а частично оплаченной: обучение, жильё и страховку покрывают, а еду и транспорт вы оплачиваете сами.</p>
+
+<figure class="ks-fig"><img src="https://static.tildacdn.com/tila6432-3638-4137-b337-336433636563/yazgod-info.png" alt="Четыре полосы форматов стипендии по длине срока — четыре недели, семестр, языковой год и степень; у первой полосы ячейка с деньгами на жизнь отмечена пунктиром: их не платят" width="1200" height="520"><figcaption>Четыре формата по длине срока. Пунктирная ячейка у первой полосы — это и есть разница между «бесплатно» и «частично оплачено».</figcaption></figure>
+
+<p><b>Какой формат выбрать</b>, если подходите по языку сразу к нескольким. Четыре недели — это проверка: подходит ли вам учёба в Китае вообще. Семестр — возможность не выпадать из своей жизни надолго. Языковой год — единственный формат, после которого язык действительно меняет уровень.</p>
+
+<p>Своим студентам я обычно советую не брать семестр, если цель серьёзная. Пять месяцев уходят на привыкание и первые успехи, а настоящий сдвиг начинается как раз тогда, когда программа заканчивается.</p>
+
+<h2>Условие, <span class="italic">о котором узнают последним</span></h2>
+
+<p>Прежде чем считать баллы и сравнивать вузы, стоит узнать главное: <b>подать заявку самостоятельно нельзя</b>. Анкету заполняете вы, но отправить её на рассмотрение может только рекомендующая организация.</p>
+
+<p>Рекомендателем выступает институт или класс китайского языка, часть центров приёма экзамена, профильная кафедра китайского, отраслевое объединение преподавателей или посольство и консульства.</p>
+
+<p>В России такие институты работают при университетах в разных городах, и сеть меняется — действующий список рекомендателей смотрят на момент подачи.</p>
+
+<p><b>Практический вывод простой: рекомендателя ищут раньше, чем заполняют анкету.</b> Не наоборот.</p>
+
+<p>У каждой организации свой внутренний порядок и свои сроки, и они всегда раньше общего: ей нужно время, чтобы заявку рассмотреть и подписать. Разница бывает в два месяца.</p>
+
+<div class="story">
+  <b>Из личного опыта</b>
+  <p>Студентка готовилась к подаче почти год: вышла на третий уровень, выбрала вуз, собрала документы. В конце апреля написала мне с вопросом, куда отправлять анкету, — до крайнего срока оставалось две недели.</p>
+  <p>Выяснилось простое. Рекомендателя она не искала вовсе: в описании программы про него сказано одной строкой, и строку эту легко прочитать как формальность.</p>
+  <p><b>Ближайший институт ответил, что заявки на этот сезон уже рассмотрел</b> и новые не принимает: их внутренний срок закончился в марте. Подать в тот год не вышло.</p>
+  <p>Самое обидное, что по языку она проходила с запасом. Балл был выше порога, документы в порядке — не хватило только организации, которая поставит подпись.</p>
+  <p>На следующий год она начала с обратного конца: сначала написала в институт и спросила про сроки, и только потом села за анкету. Заявку приняли.</p>
+  <p><b>С тех пор я советую этот порядок всем.</b> Сначала рекомендатель и его внутренний срок, потом вуз, потом анкета. Выглядит как мелочь, а решает весь год.</p>
+  <p>Второй случай был короче и обиднее. Человек нашёл рекомендателя, подал вовремя, но заполнил только анкету на сайте программы и не продублировал заявку в системе вуза.</p>
+  <p>Формально он подал. На деле вуз его заявки не увидел, и ответа не пришло ниоткуда — ни отказа, ни приглашения.</p>
+  <p><b>Отсюда вторая привычка:</b> после подачи я прошу студентов показать мне два подтверждения, а не одно. Пока их не два, заявка не отправлена.</p>
+</div>
+
+<h2>Кто проходит <span class="italic">по требованиям</span></h2>
+
+<p>Теперь о баллах — здесь чаще всего и ошибаются. Порог зависит не от длины программы, а от направления внутри неё, и требования у направлений расходятся сильно.</p>
+
+<div class="table-wrap">
+<table class="ks-lvl">
+  <caption>Требования по языку на разных направлениях.</caption>
+  <thead><tr><th>Формат и направление</th><th>Срок</th><th>Письменный экзамен</th><th>Устный</th></tr></thead>
+  <tbody>
+    <tr><td><b>Четыре недели, язык и культура</b></td><td>до четырёх недель</td><td>порог ставит сам вуз</td><td>не требуется</td></tr>
+    <tr><td><b>Семестр, языковое образование</b></td><td>пять месяцев</td><td>третий уровень от 180</td><td>нужен</td></tr>
+    <tr class="pick"><td><b>Языковой год, языковая стажировка</b></td><td>одиннадцать месяцев</td><td>третий уровень от 210</td><td>даёт преимущество</td></tr>
+    <tr><td><b>Языковой год, языковое образование</b></td><td>одиннадцать месяцев</td><td>третий уровень от 270</td><td>нужен</td></tr>
+    <tr><td><b>Языковой год, филология</b></td><td>одиннадцать месяцев</td><td>четвёртый уровень от 180</td><td>средний уровень от 60</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p><b>Выделенная строка и есть самое доступное направление.</b> Языковая стажировка требует 210 баллов за третий уровень — ниже, чем нужно для поступления на бакалавриат, и на шестьдесят баллов ниже, чем спрашивают с будущих преподавателей. Если преподавать вы не собираетесь, подавать стоит именно сюда.</p>
+
+<p>Что подтверждает сертификат и как устроены уровни — в разборе <a href="https://kitai-school.ru/article/sertifikat-hsk-chto-to-za-kzamen" target="_blank" rel="noopener">что подтверждает сертификат HSK</a>, а как дойти до третьего — в статье <a href="https://kitai-school.ru/article/hsk-3-kak-sdat-bez-pininya-vyuchit-600-slov-i-ne-soyti-s-uma" target="_blank" rel="noopener">про третий уровень и объём слов к нему</a>. Устный экзамен обязателен не везде: на стажировке он только даёт преимущество, а готовят его отдельно — <a href="https://kitai-school.ru/article/hskk-kak-podgotovitsya-k-ustnomu-kzamenu" target="_blank" rel="noopener">разбор устной части и как её тренировать</a>.</p>
+
+<p>Про все числа в этом разделе скажу отдельно: они из методичек приёмных комиссий на текущий учебный год. Пороги и направления вузы уточняют каждый набор, поэтому проверяйте их в год подачи на странице выбранной программы, а не по статье.</p>
+
+<p><b>По возрасту рамка простая:</b> от 16 до 35 лет на 1 сентября. Действующим преподавателям китайского верхнюю границу поднимают до 45, а поступающим на бакалавриат обычно опускают до 25. И есть ограничение, о котором забывают: тех, кто получал такую же стипендию в последние три года, как правило не берут.</p>
+
+<h2>Как подать: <span class="italic">порядок, календарь и отсчёт от срока</span></h2>
+
+<p>Порядок такой, и первый шаг здесь важнее остальных.</p>
+
+<ol class="ks-steps">
+  <li><b>Найти рекомендующую организацию и спросить её внутренний срок</b> — это первый шаг, а не последний.</li>
+  <li><b>Выбрать принимающий вуз из тех, кто набирает по этой стипендии</b> — посмотреть при этом, какие направления он открывает.</li>
+  <li><b>Собрать документы</b> — паспорт, справку об образовании, результаты экзаменов, рекомендательные письма, заявление о целях.</li>
+  <li><b>Заполнить анкету на сайте программы и продублировать заявку в системе вуза</b> — заявка идёт сразу в двух системах, и пропустить одну означает не подать вовсе.</li>
+  <li><b>Дождаться проверки</b> — сначала у рекомендателя, потом у принимающего вуза.</li>
+</ol>
+
+<p>Теперь календарь — сроки зависят от того, когда начинается программа.</p>
+
+<div class="table-wrap">
+<table>
+  <caption>Крайние сроки подачи по наборам.</caption>
+  <thead><tr><th>Набор</th><th>До какого числа подать</th><th>Примечание</th></tr></thead>
+  <tbody>
+    <tr><td><b>Сентябрьский набор</b></td><td>10 мая</td><td>рекомендатель и вуз проверяют заявку до 20 мая</td></tr>
+    <tr><td><b>Мартовский набор</b></td><td>31 октября предыдущего года</td><td>—</td></tr>
+    <tr><td><b>Четыре недели, июльская поездка</b></td><td>15 апреля</td><td>—</td></tr>
+    <tr><td><b>Четыре недели, декабрьская поездка</b></td><td>15 сентября</td><td>—</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>Даты в таблице — из методичек на текущий учебный год, и пересматривают их чаще всего остального. Проверяйте в год подачи обязательно.</p>
+
+<p><b>Теперь обратный отсчёт</b> — он нужен тем, у кого сертификата ещё нет. Крайний срок сентябрьского набора — 10 мая, значит результат экзамена должен быть на руках к концу апреля, а сдавать надо в марте или раньше. Отсчитайте от этой точки время на подготовку: для третьего уровня это несколько месяцев регулярных занятий, а не недели.</p>
+
+<p>Сессий в году ограниченное число, и результат приходит не сразу, поэтому даты сводят заранее: <a href="https://kitai-school.ru/article/daty-sdachi-hsk-raspisanie-sessiy" target="_blank" rel="noopener">расписание сессий и сроки регистрации</a>.</p>
+
+<p>Второй вариант, если баллов не хватает, — начать с четырёхнедельной программы: порог там ниже всего, вуз ставит его сам, и она же служит проверкой, подходит ли вам учёба в Китае.</p>
+
+<h2>Что грант <span class="italic">не покрывает</span></h2>
+
+<p>Слово «полная» рядом со стипендией означает покрытие учёбы, а не отсутствие расходов. Своими остаются:</p>
+
+<ul>
+  <li>перелёт в обе стороны;</li>
+  <li>виза и сборы за оформление документов;</li>
+  <li>первый месяц до выплаты: деньги приходят не в день приезда;</li>
+  <li>депозит за общежитие и бытовые расходы на въезде;</li>
+  <li>питание и транспорт на четырёхнедельном формате.</li>
+</ul>
+
+<p>Как считать такие расходы, мы разбирали на примере высшего образования — механика та же: <a href="https://kitai-school.ru/article/besplatnoe-obrazovanie-v-kitae" target="_blank" rel="noopener">что стоит за словом «бесплатно»</a>. Общий обзор стипендий, если нужен взгляд повыше: <a href="https://kitai-school.ru/article/stipendii-v-kitae-dlya-inostrancev" target="_blank" rel="noopener">какие стипендии бывают и что они покрывают</a>. А если смотрите в сторону полной степени, вуз выбирают иначе: <a href="https://kitai-school.ru/article/postuplenie-v-vuz-kitaya" target="_blank" rel="noopener">как выбирают университет в Китае</a>.</p>
+
+
+<div class="cta">
+  <p>Языковой год — единственный формат из четырёх, после которого язык меняет уровень по-настоящему, и ради него стоит пройти всю бумажную часть. Не уверены, что успеете выйти на нужный балл до подачи? Приходите на диагностическое занятие: посмотрим, где вы сейчас, и посчитаем, что реально сдать к сроку. <a href="#popup:zayavka">Оставить заявку</a> или написать в <a href="https://telegram.me/manager_kitai_school" target="_blank" rel="noopener">Telegram</a>.</p>
+</div>
+
+<h2>Частые <span class="italic">вопросы</span> (FAQ)</h2>
+
+<div class="ksfaq__list">
+  <details class="ksfaq-item">
+    <summary class="ksfaq-q"><span>Есть ли вообще гранты на языковой год в Китае?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Есть. Путаница из-за того, что правительственная стипендия язык отдельно не финансирует: она даёт деньги на степень. На сам язык идут деньги из трёх других источников, и главный — стипендия для преподавателей китайского, внутри которой есть направление для тех, кто просто учит язык.</p></div>
+  </details>
+  <details class="ksfaq-item">
+    <summary class="ksfaq-q"><span>Можно ли подать заявку самостоятельно?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Анкету вы заполняете сами, но отправить её в одиночку нельзя: заявку подтверждает рекомендующая организация — институт или класс китайского языка, часть центров приёма экзамена, профильные кафедры, посольство и консульства. Поэтому рекомендателя ищут раньше анкеты.</p></div>
+  </details>
+  <details class="ksfaq-item">
+    <summary class="ksfaq-q"><span>Какой уровень языка нужен на языковой год?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Зависит от направления, а не от длины. На языковую стажировку хватает третьего уровня от 210 баллов, на языковое образование нужно от 270, на филологию — четвёртый уровень от 180 и средний уровень устного экзамена от 60. Условия пересматривают каждый год, проверяйте в год подачи.</p></div>
+  </details>
+  <details class="ksfaq-item">
+    <summary class="ksfaq-q"><span>Сколько платят на языковом годе?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Покрывают обучение, общежитие и страховку, плюс платят 2 500 юаней в месяц — столько же, сколько на семестровой программе. На степени выше: 3 000 в магистратуре и 3 500 в докторантуре. Суммы — по методичкам приёмных комиссий на текущий год, их пересматривают.</p></div>
+  </details>
+  <details class="ksfaq-item">
+    <summary class="ksfaq-q"><span>Правда ли, что летние курсы бесплатные?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Не совсем, и это главное исключение в программе. Четырёхнедельным участникам покрывают обучение, жильё и страховку, а денег на жизнь не платят вовсе: питание и транспорт ваши, как и перелёт с визой на любом формате. Поездка получается частично оплаченной.</p></div>
+  </details>
+  <details class="ksfaq-item">
+    <summary class="ksfaq-q"><span>В какие вузы можно поступить по этому гранту?</span><i class="ksfaq-chev"></i></summary>
+    <div class="ksfaq-a"><p>Набор меняется от сезона к сезону, поэтому смотреть нужно действующий список на странице самой программы — вместе с тем, какие направления открывает вуз.</p></div>
+  </details>
+</div>
+
+<p class="sign">Пусть заявка дойдёт до адресата! <span class="han">一路顺风</span>！</p>
+<div class="sources">
+<h2>Источники</h2>
+<ol>
+  <li><b>Методички приёмных комиссий китайских университетов</b> по стипендии для преподавателей китайского языка на текущий учебный год — состав выплат, пороги по направлениям, возрастные рамки, сроки подачи.</li>
+  <li><b>Страница самой программы</b>, через которую подаётся заявка, и перечни рекомендателей.</li>
+  <li><b>Практика Kitai School</b> — подготовка студентов к экзаменам и сопровождение при подаче заявок.</li>
+  <li><b>Типичная картина, а не строгое правило:</b> условия направлений, пороги, суммы и сроки вузы уточняют каждый год. Проверяйте в год подачи на странице выбранной программы.</li>
+</ol>
+</div>
+
+</article>
+<aside id="ks-side">
+  <div class="side-card">
+    <div class="side-h">Разделы</div>
+    <a class="side-link" href="https://kitai-school.ru/onlayn-kursy-kitayskogo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Онлайн-курсы</a>
+    <a class="side-link" href="https://kitai-school.ru/hsk-exam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>Экзамены HSK</a>
+    <a class="side-link" href="https://kitai-school.ru/kitayskiy-dlya-detey" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M8.5 15a4 4 0 0 0 7 0"/></svg>Китайский детям</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-indiv" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg>Индивидуально</a>
+    <a class="side-link" href="https://kitai-school.ru/ks-university" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>Учёба в Китае</a>
+    <p class="side-note">Гранты на язык есть. Рекомендателя ищут раньше анкеты</p>
+    <a class="side-btn" href="#popup:zayavka">Пробный урок →</a>
+  </div>
+</aside>
+</main>
+<script>
+/* Kitai School — sticky-сайдбар (как на «Сроки», но самовосстанавливающийся):
+   снимаем overflow/transform/filter у ВСЕХ предков (до <html>), которые ломают
+   position:sticky. Повторяем несколько раз, т.к. Tilda применяет стили после
+   загрузки. Работает только на ПК; на мобиле сайдбар обычный. */
+(function(){
+  function fix(){
+    if (window.innerWidth <= 900) return;
+    var side = document.getElementById('ks-side'); if (!side) return;
+    var el = side.parentElement;
+    while (el) {
+      var s = getComputedStyle(el);
+      if (/(auto|hidden|scroll|clip)/.test(s.overflow + s.overflowX + s.overflowY)) {
+        el.style.setProperty('overflow','visible','important');
+        el.style.setProperty('overflow-x','visible','important');
+        el.style.setProperty('overflow-y','visible','important');
+      }
+      if (s.transform !== 'none') el.style.setProperty('transform','none','important');
+      if (s.filter !== 'none') el.style.setProperty('filter','none','important');
+      if (s.perspective !== 'none') el.style.setProperty('perspective','none','important');
+      el = el.parentElement;
+    }
+  }
+  fix();
+  document.addEventListener('DOMContentLoaded', fix);
+  window.addEventListener('load', fix);
+  [150,500,1200,2500].forEach(function(t){ setTimeout(fix, t); });
+  window.addEventListener('resize', fix);
+})();
+</script>
+</div>
