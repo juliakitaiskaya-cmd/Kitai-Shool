@@ -7,11 +7,18 @@
 """
 import re, sys, os
 
+from proverka import proverit
+
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "blog")
 
 
-def build(name):
+def build(name, strogo=True):
     src = open(os.path.join(D, name + ".html"), encoding="utf-8").read()
+
+    # вёрстка должна совпадать с шаблоном: все классы разметки есть в CSS,
+    # обязательные блоки на месте и в правильном порядке. Без этого
+    # оформление молча не применяется — так я ломала статьи с 12 ноября.
+    proverit(src, imya=name, strogo=strogo)
 
     style = re.search(r"<style>.*?</style>", src, re.S).group(0)
     ld = re.search(r'<script type="application/ld\+json">.*?</script>', src, re.S).group(0)
@@ -28,5 +35,7 @@ def build(name):
 
 
 if __name__ == "__main__":
-    for n in sys.argv[1:]:
-        print(build(n))
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    strogo = "--staryj-poryadok" not in sys.argv
+    for n in args:
+        print(build(n, strogo=strogo))
