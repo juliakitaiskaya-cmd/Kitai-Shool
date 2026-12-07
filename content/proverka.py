@@ -112,6 +112,13 @@ def proverit_blocki(s, strogo=False):
         if gde["sources"] < gde["sign"]:
             beda.append("«Источники» стоят перед подписью: в эталоне наоборот")
 
+    # боковая карточка должна стоять ПОСЛЕ </main>, иначе она уезжает
+    # внутрь колонки статьи и на странице её не видно
+    ai = s.find('<aside id="ks-side">')
+    mi = s.find('</main>')
+    if ai > 0 and mi > 0 and ai < mi:
+        beda.append("боковая карточка стоит внутри статьи, а должна после </main>")
+
     # таблица без обёртки .table-wrap — оформление к ней не применяется
     nt = len(re.findall(r"<table", art))
     nw = len(re.findall(r'<div class="table-wrap">', art))
