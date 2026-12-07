@@ -93,7 +93,8 @@ def proverit_blocki(s, strogo=False):
     gde = {}
     imena = dict(NUZHNY)
     for klass, imya in NUZHNY:
-        m = re.search(r'class="[^"]*\b%s\b[^"]*"' % re.escape(klass), art)
+        # класс целиком, а не часть другого: ks-sign не считается за sign
+        m = re.search(r'class="(?:[^"]*\s)?%s(?:\s[^"]*)?"' % re.escape(klass), art)
         if not m:
             beda.append("нет блока: %s (.%s)" % (imya, klass))
         else:
